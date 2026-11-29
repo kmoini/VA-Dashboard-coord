@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-11-29T05:18:47Z"
+  "status": "active",
+  "locked_files": [
+    "terms.html"
+  ],
+  "updated_at": "2026-11-29T05:20:11Z"
 }
