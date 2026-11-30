@@ -8,7 +8,8 @@
     "app/Console/Commands/AiCreditsReconcile.php",
     "app/Http/Controllers/Admin/QuickBooksModeController.php",
     "resources/js/Pages/Admin/QuickBooksMode/Index.jsx",
-    "tests/Feature/Admin/BillingExemptTest.php"
+    "tests/Feature/Admin/BillingExemptTest.php",
+    "docs/TEST-ACCOUNTS-BILLING-OFF-2026-11-30.md"
   ],
-  "updated_at": "2026-11-30T22:53:54Z"
+  "updated_at": "2026-11-30T22:56:04Z"
 }
