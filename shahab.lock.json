@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "database/migrations/2026_11_30_000002_create_billing_exempt_periods.php"
+    "database/migrations/2026_11_30_000002_create_billing_exempt_periods.php",
+    "app/Models/AccountantAccount.php"
   ],
-  "updated_at": "2026-11-30T22:51:57Z"
+  "updated_at": "2026-11-30T22:52:10Z"
 }
