@@ -6,8 +6,9 @@
     "app/Mail/ClientDashboardAccessMail.php",
     "resources/views/emails/client-dashboard-access.blade.php",
     "resources/js/Components/Clients/DashboardAccessModal.jsx",
-    "tests/Feature/Clients/ClientDashboardAccessTest.php"
+    "tests/Feature/Clients/ClientDashboardAccessTest.php",
+    "docs/client-dashboard-access.md"
   ],
   "task": "Per-transaction AI Assistant (Phase A @064, Phase B + composer refinements @065) shipped. NOT deployed.",
-  "updated_at": "2026-11-30T23:00:17Z"
+  "updated_at": "2026-11-30T23:04:37Z"
 }
