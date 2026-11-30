@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Models/AccountantAccount.php"
+    "app/Models/AccountantAccount.php",
+    "tests/Feature/Admin/BillingExemptTest.php"
   ],
-  "updated_at": "2026-11-30T20:38:18Z"
+  "updated_at": "2026-11-30T20:40:04Z"
 }
