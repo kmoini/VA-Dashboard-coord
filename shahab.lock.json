@@ -6,7 +6,8 @@
     "app/Models/AccountantAccount.php",
     "app/Services/Ai/AiCredits.php",
     "app/Console/Commands/AiCreditsReconcile.php",
-    "app/Http/Controllers/Admin/QuickBooksModeController.php"
+    "app/Http/Controllers/Admin/QuickBooksModeController.php",
+    "resources/js/Pages/Admin/QuickBooksMode/Index.jsx"
   ],
-  "updated_at": "2026-11-30T22:52:35Z"
+  "updated_at": "2026-11-30T22:52:41Z"
 }
