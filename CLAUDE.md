@@ -1,12 +1,14 @@
 # DuoSync Protocol — VA-Dashboard
 
-This repo coordinates real-time collaboration between Kamyar, Amin, and Shahab on VA-Dashboard.
+This repo coordinates real-time collaboration between Kamyar, Amin, Shahab and Ali on VA-Dashboard
+and the marketing site (va-website).
 
 ## Quick reference
 - Main project: `D:/projects/VA-Dashboard` (Kamyar) / `D:/Projects/va-dashboard2` (Shahab) / wherever Amin clones it
+- Ali works on the **marketing repo only** (`github.com/Amin88-hub/va-website`); setup: `SETUP-ALI.md`
 - Coord repo: `C:/PROJECTS/VA-Dashboard-coord` (Kamyar/Amin default) / `D:/Projects/VA-Dashboard-coord` (Shahab — set via `DUOSYNC_COORD` env in his `.claude/settings.local.json`)
-- Lock files: `kamyar.lock.json`, `amin.lock.json`, `shahab.lock.json`
-- Inboxes: `inbox_kamyar.md`, `inbox_amin.md`, `inbox_shahab.md`
+- Lock files: `kamyar.lock.json`, `amin.lock.json`, `shahab.lock.json`, `ali.lock.json`
+- Inboxes: `inbox_kamyar.md`, `inbox_amin.md`, `inbox_shahab.md`, `inbox_ali.md`
 
 ## Rules
 1. Never edit a file that appears in the other person's lock file
