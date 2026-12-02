@@ -142,3 +142,4 @@
 - [Eight languages plan](languages-eight-language-plan.md) — ⭐ 2026-11-26: dashboard is the reference, ⚠️ mobile repo is NOT ours to touch; ICU JSON; phase 1 (assistants) built in va-dashboard2, not committed, not measured. Start at docs/languages.md.
 - [AI does the work: fewer questions](ai-does-the-work-fewer-questions.md) — ⚠️ FEEDBACK 2026-11-27: never ask what the statement, QuickBooks or history answers; unknown account is asked once then learned; cp-606 (709182d7).
 - [Money in: invoice, payment, deposit](money-in-invoice-payment-deposit.md) — ⚠️ FEEDBACK 2026-11-27: act on what the books show, never an offer or a hint; cp-603 (6f012634) built, October repair of Axle NOT yet run; connection id is 17.
+- [Client dashboard access](client-dashboard-access.md) — cp-617 2026-11-30: admin gives an EXISTING client a sign-in from the card; client Inbox updates marked read; ⚠️ new UI sentences need i18n extract + merge.
