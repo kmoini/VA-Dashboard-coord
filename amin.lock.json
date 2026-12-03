@@ -8,8 +8,9 @@
     "resources/js/Pages/Cheques/Layout.jsx",
     "resources/js/Pages/Chat/Studio/MessagesChatStudio.tsx",
     "resources/js/Pages/Cheques/Index.jsx",
-    "resources/js/Components/Term.jsx"
+    "resources/js/Components/Term.jsx",
+    "resources/js/Pages/Admin/AiModels/Index.jsx"
   ],
   "task": "Per-transaction AI Assistant (Phase A @064, Phase B + composer refinements @065) shipped. NOT deployed.",
-  "updated_at": "2026-12-03T16:26:41Z"
+  "updated_at": "2026-12-03T16:26:42Z"
 }
