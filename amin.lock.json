@@ -3,8 +3,9 @@
   "status": "active",
   "locked_files": [
     "scripts/i18n-unwrapped.mjs",
-    "app/History/AssistantRecord.php"
+    "app/History/AssistantRecord.php",
+    "resources/js/Components/Cheques/ChequeComposer.jsx"
   ],
   "task": "Per-transaction AI Assistant (Phase A @064, Phase B + composer refinements @065) shipped. NOT deployed.",
-  "updated_at": "2026-12-03T16:25:06Z"
+  "updated_at": "2026-12-03T16:26:18Z"
 }
