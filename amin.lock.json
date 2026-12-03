@@ -1,12 +1,7 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/History/HistoricalContextService.php",
-    "app/History/HistoryLearning.php",
-    "app/Console/Commands/HistoryLearned.php",
-    "app/Http/Controllers/HistoryImportController.php"
-  ],
+  "status": "idle",
+  "locked_files": [],
   "task": "Per-transaction AI Assistant (Phase A @064, Phase B + composer refinements @065) shipped. NOT deployed.",
-  "updated_at": "2026-12-03T15:36:25Z"
+  "updated_at": "2026-12-03T15:51:04Z"
 }
