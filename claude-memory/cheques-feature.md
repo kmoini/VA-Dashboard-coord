@@ -81,4 +81,4 @@ cp-635 VERIFIED 2026-12-03: owed answer 194.47, then '54.47 چک بکش' → car
 
 DECISION 2026-12-03 (Amin): translating the Cheques page and the Dashboard access server sentences is the LANGUAGE agent's job, not ours; do not touch. The print on real cheque paper is NOT measured, final. Remaining optional items offered: cheque run part payments, empty QBO payee on a no-bill cheque without vendor, invite status on the card, sandbox test-data cleanup.
 
-2026-12-03: cp-636 (docs) pushed. Cheque work CLOSED for now by Amin (deadline); the deferred items are in [[cheques-deferred-backlog]].
+2026-12-03: cp-636 (docs) committed + tagged LOCALLY but NOT on origin (checked 2026-12-03 15:00Z: neither the commit bdf4bbe3 nor the tag is on the remote; origin moved 52 commits ahead with sidebar/admin UI work). Cheque work CLOSED for now by Amin (deadline); the deferred items are in [[cheques-deferred-backlog]].
