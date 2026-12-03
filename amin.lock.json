@@ -13,7 +13,8 @@
     "resources/js/Pages/Books/Index.jsx",
     "app/Support/Lang/Messages.php",
     "app/Http/Middleware/TranslateServerSentences.php",
-    "bootstrap/app.php"
+    "bootstrap/app.php",
+    "scripts/i18n.mjs"
   ],
   "task": "Per-transaction AI Assistant (Phase A @064, Phase B + composer refinements @065) shipped. NOT deployed.",
   "updated_at": "2026-12-03T16:28:48Z"
