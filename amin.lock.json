@@ -15,8 +15,9 @@
     "app/Http/Middleware/TranslateServerSentences.php",
     "bootstrap/app.php",
     "scripts/i18n.mjs",
-    "app/Cheques/ChequeRefusal.php"
+    "app/Cheques/ChequeRefusal.php",
+    "app/Integrations/PushFailure.php"
   ],
   "task": "Per-transaction AI Assistant (Phase A @064, Phase B + composer refinements @065) shipped. NOT deployed.",
-  "updated_at": "2026-12-03T16:30:35Z"
+  "updated_at": "2026-12-03T16:30:39Z"
 }
