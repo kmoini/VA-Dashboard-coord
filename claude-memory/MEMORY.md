@@ -143,3 +143,4 @@
 - [AI does the work: fewer questions](ai-does-the-work-fewer-questions.md) — ⚠️ FEEDBACK 2026-11-27: never ask what the statement, QuickBooks or history answers; unknown account is asked once then learned; cp-606 (709182d7).
 - [Money in: invoice, payment, deposit](money-in-invoice-payment-deposit.md) — ⚠️ FEEDBACK 2026-11-27: act on what the books show, never an offer or a hint; cp-603 (6f012634) built, October repair of Axle NOT yet run; connection id is 17.
 - [Client dashboard access](client-dashboard-access.md) — cp-617 2026-11-30: admin gives an EXISTING client a sign-in from the card; client Inbox updates marked read; ⚠️ new UI sentences need i18n extract + merge.
+- [Cheques deferred backlog](cheques-deferred-backlog.md) — ⏸ 2026-12-03: cheque work CLOSED at cp-636; 4 deferred items (empty QBO payee first), translation = language agent's, print not measured. Answer from here when Amin asks what is left.

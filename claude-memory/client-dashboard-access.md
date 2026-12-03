@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-Built 2026-11-30 at Amin's "build both", after the cheque test showed that a client added by hand (Kamyar, client 73) could not be let in: Register with invite makes a NEW client, self-registration makes a separate personal workspace. Handed over as checkpoint-617; not yet tested by Amin on production.
+Built 2026-11-30 at Amin's "build both", after the cheque test showed that a client added by hand (Kamyar, client 73) could not be let in: Register with invite makes a NEW client, self-registration makes a separate personal workspace. LIVE as checkpoint-617 (48a69811) and verified by Amin on production 2026-12-02: take away signs the client out and the old password is refused, an address with its own workspace is refused, give back + emailed link + new password works, updates are marked read.
 
 - `ClientDashboardAccessController` (`clients.dashboard-access.grant` / `.revoke`), three-dot menu of the client card, `Components/Clients/DashboardAccessModal.jsx`. Reuses the signed `invitation.accept` page (status `invited`, the person sets their own password); own mail `ClientDashboardAccessMail`.
 - Rules I chose and told Amin (he did not object): admins only (role level 3+) of the firm the client belongs to; an address with its own personal workspace is REFUSED and pointed to Register with invite (never taken over); taking away = password replaced + soft delete, giving back restores the same user.

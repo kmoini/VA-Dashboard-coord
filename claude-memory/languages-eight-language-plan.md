@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 668006a0-c5ee-4a41-89d5-5d9fb2a1f41e
-  modified: 2026-11-27T01:43:23.060Z
+  modified: 2026-12-03T01:08:19.810Z
 ---
 
 Amin decided on 2026-11-26 (after Kamyar's Qatar deck claimed "8 languages live today"
@@ -24,6 +24,18 @@ Test guide handed to Amin: `va-dashboard2/docs/languages-test-guide.pdf` (Persia
 - Not done: cheque pages (another agent was editing them), phase 5 emails/PDFs, server
   validation errors, native-speaker review of any translation, hearing measured with
   real recordings, re-run of `ai:language-check` after the schema made fields required.
+
+**Audit 2026-12-02 (local HEAD cp-636; Amin deployed 598 on 2026-11-27, his test result and
+the re-run of `ai:language-check` were never sent to me):** `i18n.mjs check` ok on 269 files;
+6404 of 6408 screen sentences translated (4 new ones on the provisional invoice note).
+The cheque agent translated its own assistant work: 14 new `cheque.*` keys in all eight
+`assistant.json`, and the three chat cards (AssistantChequeCard, ChequeActionCard,
+ChequeRequestCard) plus DashboardAccessModal use t(). Still English: Pages/Cheques/Index.jsx,
+Pages/Cheques/Layout.jsx, Components/Cheques/ChequeComposer.jsx, ChequeSheetPreview.jsx
+(about 1,450 lines, zero t()); server sentences in ChequeService (~20), ChequesController
+(~22), ChequeNotifier, ChequeBooks, ClientDashboardAccessController (~13); no cheque case in
+`resources/language-cases/cases.json`; 15 email templates (phase 5). Cheque work is CLOSED
+([[cheques-deferred-backlog]]), so those files are now ours to translate.
 
 **Decisions Amin confirmed (2026-11-26):**
 - The dashboard is the heart of the project and the REFERENCE for language. The mobile
