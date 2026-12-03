@@ -17,8 +17,9 @@
     "scripts/i18n.mjs",
     "app/Cheques/ChequeRefusal.php",
     "app/Integrations/PushFailure.php",
-    "app/Cheques/ChequeNotifier.php"
+    "app/Cheques/ChequeNotifier.php",
+    "app/Cheques/ChequeService.php"
   ],
   "task": "Per-transaction AI Assistant (Phase A @064, Phase B + composer refinements @065) shipped. NOT deployed.",
-  "updated_at": "2026-12-03T16:31:38Z"
+  "updated_at": "2026-12-03T16:31:39Z"
 }
