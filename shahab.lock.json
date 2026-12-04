@@ -1,33 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Support/ActorName.php",
-    "app/Http/Controllers/TransactionsController.php",
-    "app/Http/Controllers/ClientPortalController.php",
-    "app/Services/AiInsightsService.php",
-    "app/Http/Controllers/DocumentsController.php",
-    "app/Http/Controllers/AttachmentController.php",
-    "app/Services/Gemini/DocumentAiDispatcher.php",
-    "app/Http/Controllers/InboundEmailReviewController.php",
-    "app/Http/Controllers/AccountingController.php",
-    "app/Services/TransactionService.php",
-    "app/Http/Middleware/HandleInertiaRequests.php",
-    "resources/js/Pages/ClientPortal/Billing.jsx",
-    "resources/js/Pages/Dashboard/Index.jsx",
-    "app/Services/TenantContext.php",
-    "app/Services/DashboardService.php",
-    "app/Http/Controllers/DashboardController.php",
-    "app/Models/DocumentFolder.php",
-    "app/Http/Controllers/BookingController.php",
-    "tests/Feature/Privacy/TmpDebugTest.php",
-    "tests/Feature/Privacy/PortalCrossClientTest.php",
-    "app/Http/Middleware/ResolveTenant.php",
-    "tests/Feature/Privacy/PortalRouteAllowListTest.php",
-    "tests/Feature/Privacy/AdmittedPortalRoutes.php",
-    "tests/Feature/Privacy/PortalOwnerSweepTest.php",
-    "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md",
-    "tests/Feature/Privacy/TmpGuideSnippetsTest.php"
-  ],
-  "updated_at": "2026-12-04T21:17:18Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-04T21:19:12Z"
 }
