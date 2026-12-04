@@ -37,6 +37,28 @@ Pages/Cheques/Layout.jsx, Components/Cheques/ChequeComposer.jsx, ChequeSheetPrev
 `resources/language-cases/cases.json`; 15 email templates (phase 5). Cheque work is CLOSED
 ([[cheques-deferred-backlog]]), so those files are now ours to translate.
 
+**Round 2026-12-03 = cp-639 (50ea2734), pushed, NOT deployed, awaiting Amin's test** with
+`docs/languages-test-guide-2.pdf` (he asked: finish everything, then hand him numbered
+steps). It closes the audit above: cheque pages; server sentences through
+`Messages::ui('English sentence {arg}', [...], ?$language)` on the same `ui.json`;
+`TranslateServerSentences` middleware for fixed JSON sentences; Laravel-Lang 15.19.0 files
+for validation/auth/passwords; emails + bell notifications in the READER's language
+(`User::preferredLocale`); cheque numbers in eight languages (`ChequeWords`) + 24 cheque
+cases in `ai:language-check`; `uiLanguage` on the mobile `user/update` webhook
+(`MobileLanguage`). 7,589 sentences x 7 languages. Rules are in `docs/i18n-conventions.md`,
+section "Written on the server".
+- My own decisions he has NOT confirmed yet: PDFs stay English (dompdf cannot shape
+  Arabic/Persian/Hindi); mail to an address with no account is in the SENDER's language;
+  staff mail stays English.
+- Waiting for his decision: English translation of a client's non-English description for
+  the accountant (one model call per transaction).
+- ⚠️ `tr_chunks.py merge` re-merges EVERY chunk and overwrites hand fixes in `ui.json`:
+  apply wording fixes after the last merge.
+- ⚠️ Pre-existing, not ours: `AiPriceWatchTest::test_the_command_runs_both_checks` hangs
+  forever locally (also on a clean checkout of cp-638), so the whole suite never ends; run
+  the groups with a timeout. `php artisan tinker --execute` also hangs here: read SQLite
+  with Python instead.
+
 **Decisions Amin confirmed (2026-11-26):**
 - The dashboard is the heart of the project and the REFERENCE for language. The mobile
   team adapts to our data. ⚠️ Do NOT touch the mobile repo for this work. Their hand-off
@@ -81,3 +103,17 @@ here; run phpunit with `-d memory_limit=3G` in folder groups under 10 minutes ea
 
 Related: [[international-direction]], [[ai-prompt-registry]], [[extraction-measurement-harness]],
 [[checkpoint-rule]], [[tests-step-by-step]].
+
+## After the hand-over (2026-12-03, production findings)
+
+- cp-641, 642, 644, 645, 647 pushed after cp-639 (email inbox labels, month names on charts, measurement progress marks, measurement tells "model could not be reached" from a miss, escalation 500).
+- ⚠️ `php artisan ai:language-check --runs=3` on production failed on every question because the SERVER's Gemini key answered HTTP 402 "prepayment credits are depleted" (top up at https://ai.studio/projects, Amin's to do). The measurement is owed again after the top up.
+- ⚠️ cp-647: EscalationService wrote activity_logs entity_type `escalation`, never allowed by the Postgres CHECK, so the assistant showed "A database error occurred (500)" whenever it escalated (it escalates a lot while the model is down). Now `support_ticket`; a migration allows `feedback`; ActivityLogVocabularyTest guards entity_type literals. This deploy needs `php artisan migrate --force`. See [[activity-log-entity-type-trap]].
+- Still owed by Amin: guide sections 3 (login and form errors) and 5 (emails).
+- 2026-12-03 evening: credits restored, cp-647 deployed (migration ran). Production measurement `--runs=3`: 303 / 321 (en 100, fa 100, es 97, hi 95, fr 93, ar 92, de 92, it 85). Of the 18: 8 were the measurement's own fault (fr/it cheque replies reported as es), 7 a missing navigate button, 3 Arabic called Persian by the model, plus fa-6 timing out 3/3.
+- cp-649 (b019efc5, PHP only, no migration, no build): navigate `route_key` is an enum of the allow-list in the response schema + loose reading of "new_client,label: X"; `Languages::persianOrArabicForSure()` overrides the model between fa and ar; measurement tell words fixed. Local re-run of the failing cases: all right. Awaiting Amin's deploy + a fresh production measurement.
+- cp-649 deployed 2026-12-03: production measurement 324 / 324 (100% in all eight). cp-650 pushed after it: Arabic after a Persian turn was answered in Persian (the measurement asks each question alone, so it cannot see this); new prompt block `assistant.block.language-latest` names the language when the letters are sure. Awaiting deploy + Amin's check.
+- cp-650 verified on production by Amin (Arabic after Persian answered in Arabic). DECISION 2026-12-03 (Amin): the assistant's card follows the language of the MESSAGE, not the dashboard. Built as cp-653 (0ac2e01e): `loadWords` / `wordsOf` in resources/js/i18n/index.js, `<WordsIn language>` + `useWords()` in resources/js/i18n/scope.jsx; a card does `const { t } = useWords();`. scripts/i18n.mjs check accepts that. New fix script scratchpad/fix5.py (New Client + six open-bill sentences of the other agent); re-run fix1..fix5 after any `tr_chunks.py merge`. This deploy needs `npm run build`. Awaiting Amin's deploy + check.
+- cp-653 verified on production by Amin. cp-654: the assistant's onward arrows flip by the CARD's direction (`useWords().rtl`), never Tailwind `rtl:` (that follows any rtl ancestor, wrong for an English card in a Persian page). Needs npm run build.
+- cp-654 (arrows) verified on production. 2026-12-03 Amin: 'build everything left, no time to test' → cp-656: English beside a description (`transactions.description_en`, required field of the assistant's draft schema so NO extra model call; dropped by TransactionObserver::updating when the description changes; shown on Transactions/Show + Record Keeping table; never sent to QBO). Needs migrate + npm build. NOT covered (would cost a call each, not built): hand-typed descriptions, mobile app, notes. Language work has nothing else open; Amin has not run guide sections 3 and 5 (both have automated tests in DashboardLanguageTest).
+- cp-656 deployed 2026-12-03 (not tested by Amin). cp-657: the last glued English messages (client upload counts and reject reasons, Document Hub move/restore, transaction assistant file replies, 'I have attached') made whole ICU sentences and translated; 7,667 sentences; fix scripts now fix1..fix8 in the scratchpad. PHP + lang only: needs npm run build (lang json is bundled), no migration.

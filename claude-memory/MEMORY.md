@@ -144,3 +144,4 @@
 - [Money in: invoice, payment, deposit](money-in-invoice-payment-deposit.md) — ⚠️ FEEDBACK 2026-11-27: act on what the books show, never an offer or a hint; cp-603 (6f012634) built, October repair of Axle NOT yet run; connection id is 17.
 - [Client dashboard access](client-dashboard-access.md) — cp-617 2026-11-30: admin gives an EXISTING client a sign-in from the card; client Inbox updates marked read; ⚠️ new UI sentences need i18n extract + merge.
 - [Cheques deferred backlog](cheques-deferred-backlog.md) — ⏸ 2026-12-03: cheque work CLOSED at cp-636; 4 deferred items (empty QBO payee first), translation = language agent's, print not measured. Answer from here when Amin asks what is left.
+- [History really used: plan](history-really-used-plan.md) — ⭐ 2026-12-03: why the history is not used + agreed order; A+B (learned report + replay) built as cp-637 (524320c4); C open QBO bills, D identity, E by kind NOT built.
