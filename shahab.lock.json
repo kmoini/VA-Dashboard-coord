@@ -7,5 +7,5 @@
     "app/Models/TransactionAssistantMessage.php",
     "tests/Feature/Privacy/PortalPrivacyTest.php"
   ],
-  "updated_at": "2026-12-04T18:31:03Z"
+  "updated_at": "2026-12-04T18:31:09Z"
 }
