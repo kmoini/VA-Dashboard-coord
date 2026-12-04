@@ -7,5 +7,5 @@
     "app/Http/Controllers/AiAssistantController.php",
     "app/Services/Gemini/TransactionAssistant.php"
   ],
-  "updated_at": "2026-12-04T18:14:17Z"
+  "updated_at": "2026-12-04T18:14:23Z"
 }
