@@ -20,7 +20,8 @@
     "app/Http/Controllers/DashboardController.php",
     "app/Models/DocumentFolder.php",
     "app/Http/Controllers/BookingController.php",
-    "tests/Feature/Privacy/TmpDebugTest.php"
+    "tests/Feature/Privacy/TmpDebugTest.php",
+    "tests/Feature/Privacy/PortalCrossClientTest.php"
   ],
-  "updated_at": "2026-12-04T20:24:58Z"
+  "updated_at": "2026-12-04T20:26:00Z"
 }
