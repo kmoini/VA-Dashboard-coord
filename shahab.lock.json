@@ -4,7 +4,8 @@
   "locked_files": [
     "tests/Feature/Privacy/PortalCrossClientTest.php",
     "app/Support/OwnerTrail.php",
-    "app/Http/Controllers/TransactionsController.php"
+    "app/Http/Controllers/TransactionsController.php",
+    "tests/Feature/Privacy/PortalOwnerSweepTest.php"
   ],
-  "updated_at": "2026-12-04T21:55:39Z"
+  "updated_at": "2026-12-04T21:56:30Z"
 }
