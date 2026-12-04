@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md",
-    "docs/ai-shared-knowledge-plan.md"
+    "docs/ai-shared-knowledge-plan.md",
+    "app/Models/TransactionAssistantMessage.php"
   ],
-  "updated_at": "2026-12-04T18:27:05Z"
+  "updated_at": "2026-12-04T18:27:53Z"
 }
