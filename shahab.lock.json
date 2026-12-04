@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "tests/Feature/AccountingV2/TaxFromBooksTest.php"
   ],
-  "updated_at": "2026-12-04T22:41:46Z"
+  "updated_at": "2026-12-04T22:42:24Z"
 }
