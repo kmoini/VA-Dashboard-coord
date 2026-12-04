@@ -9,7 +9,8 @@
     "app/Services/TransactionExportService.php",
     "app/Http/Controllers/AccountingController.php",
     "app/Models/User.php",
-    "app/Http/Controllers/TransactionsController.php"
+    "app/Http/Controllers/TransactionsController.php",
+    "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md"
   ],
-  "updated_at": "2026-12-04T18:57:40Z"
+  "updated_at": "2026-12-04T19:00:00Z"
 }
