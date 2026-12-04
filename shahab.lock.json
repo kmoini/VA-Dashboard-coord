@@ -1,8 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "docs/ai-shared-knowledge-plan.md"
-  ],
-  "updated_at": "2026-12-04T16:02:17Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-04T16:11:25Z"
 }
