@@ -6,7 +6,8 @@
     "app/Support/OwnerTrail.php",
     "app/Http/Controllers/TransactionsController.php",
     "tests/Feature/Privacy/PortalOwnerSweepTest.php",
-    "tests/Feature/Insights/DashboardInsightsTest.php"
+    "tests/Feature/Insights/DashboardInsightsTest.php",
+    "app/Services/AiInsightsService.php"
   ],
-  "updated_at": "2026-12-04T21:59:54Z"
+  "updated_at": "2026-12-04T22:00:13Z"
 }
