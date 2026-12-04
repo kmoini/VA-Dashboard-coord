@@ -10,5 +10,5 @@
     "app/Http/Controllers/AttachmentController.php",
     "app/Services/Gemini/DocumentAiDispatcher.php"
   ],
-  "updated_at": "2026-12-04T20:18:59Z"
+  "updated_at": "2026-12-04T20:19:05Z"
 }
