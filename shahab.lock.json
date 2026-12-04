@@ -8,7 +8,8 @@
     "app/Services/AiInsightsService.php",
     "app/Http/Controllers/DocumentsController.php",
     "app/Http/Controllers/AttachmentController.php",
-    "app/Services/Gemini/DocumentAiDispatcher.php"
+    "app/Services/Gemini/DocumentAiDispatcher.php",
+    "app/Http/Controllers/InboundEmailReviewController.php"
   ],
-  "updated_at": "2026-12-04T20:19:05Z"
+  "updated_at": "2026-12-04T20:19:22Z"
 }
