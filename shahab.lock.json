@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-04T20:11:03Z"
+  "status": "active",
+  "locked_files": [
+    "app/Support/ActorName.php"
+  ],
+  "updated_at": "2026-12-04T20:11:04Z"
 }
