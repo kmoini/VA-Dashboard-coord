@@ -8,7 +8,8 @@
     "tests/Feature/Privacy/PortalOwnerSweepTest.php",
     "tests/Feature/Insights/DashboardInsightsTest.php",
     "app/Services/AiInsightsService.php",
-    "tests/Feature/Accounting/NoJsonEqualityInQueriesTest.php"
+    "tests/Feature/Accounting/NoJsonEqualityInQueriesTest.php",
+    "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md"
   ],
-  "updated_at": "2026-12-04T22:03:49Z"
+  "updated_at": "2026-12-04T22:05:34Z"
 }
