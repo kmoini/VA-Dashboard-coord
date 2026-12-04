@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-04T18:25:01Z"
+  "status": "active",
+  "locked_files": [
+    "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md"
+  ],
+  "updated_at": "2026-12-04T18:25:26Z"
 }
