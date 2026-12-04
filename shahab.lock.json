@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "tests/Feature/Privacy/PortalCrossClientTest.php"
+    "tests/Feature/Privacy/PortalCrossClientTest.php",
+    "app/Support/OwnerTrail.php"
   ],
-  "updated_at": "2026-12-04T21:54:06Z"
+  "updated_at": "2026-12-04T21:54:27Z"
 }
