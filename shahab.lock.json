@@ -24,7 +24,8 @@
     "tests/Feature/Privacy/PortalCrossClientTest.php",
     "app/Http/Middleware/ResolveTenant.php",
     "tests/Feature/Privacy/PortalRouteAllowListTest.php",
-    "tests/Feature/Privacy/AdmittedPortalRoutes.php"
+    "tests/Feature/Privacy/AdmittedPortalRoutes.php",
+    "tests/Feature/Privacy/PortalOwnerSweepTest.php"
   ],
-  "updated_at": "2026-12-04T20:30:27Z"
+  "updated_at": "2026-12-04T20:31:57Z"
 }
