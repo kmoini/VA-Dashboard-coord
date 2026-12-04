@@ -4,7 +4,8 @@
   "locked_files": [
     "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md",
     "docs/ai-shared-knowledge-plan.md",
-    "app/Models/TransactionAssistantMessage.php"
+    "app/Models/TransactionAssistantMessage.php",
+    "tests/Feature/Privacy/PortalPrivacyTest.php"
   ],
-  "updated_at": "2026-12-04T18:27:59Z"
+  "updated_at": "2026-12-04T18:28:49Z"
 }
