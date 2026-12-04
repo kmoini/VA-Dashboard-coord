@@ -9,7 +9,8 @@
     "app/Http/Controllers/DocumentsController.php",
     "app/Http/Controllers/AttachmentController.php",
     "app/Services/Gemini/DocumentAiDispatcher.php",
-    "app/Http/Controllers/InboundEmailReviewController.php"
+    "app/Http/Controllers/InboundEmailReviewController.php",
+    "app/Http/Controllers/AccountingController.php"
   ],
-  "updated_at": "2026-12-04T20:19:22Z"
+  "updated_at": "2026-12-04T20:19:34Z"
 }
