@@ -17,7 +17,8 @@
     "resources/js/Pages/Dashboard/Index.jsx",
     "app/Services/TenantContext.php",
     "app/Services/DashboardService.php",
-    "app/Http/Controllers/DashboardController.php"
+    "app/Http/Controllers/DashboardController.php",
+    "app/Models/DocumentFolder.php"
   ],
-  "updated_at": "2026-12-04T20:22:39Z"
+  "updated_at": "2026-12-04T20:23:03Z"
 }
