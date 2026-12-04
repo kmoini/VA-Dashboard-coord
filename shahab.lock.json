@@ -1,16 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Privacy/PortalCrossClientTest.php",
-    "app/Models/Attachment.php",
-    "app/Http/Controllers/DocumentsController.php",
-    "app/Http/Controllers/TransactionExportController.php",
-    "app/Services/TransactionExportService.php",
-    "app/Http/Controllers/AccountingController.php",
-    "app/Models/User.php",
-    "app/Http/Controllers/TransactionsController.php",
-    "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md"
-  ],
-  "updated_at": "2026-12-04T19:04:34Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-04T19:24:09Z"
 }
