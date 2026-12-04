@@ -22,7 +22,8 @@
     "app/Http/Controllers/BookingController.php",
     "tests/Feature/Privacy/TmpDebugTest.php",
     "tests/Feature/Privacy/PortalCrossClientTest.php",
-    "app/Http/Middleware/ResolveTenant.php"
+    "app/Http/Middleware/ResolveTenant.php",
+    "tests/Feature/Privacy/PortalRouteAllowListTest.php"
   ],
-  "updated_at": "2026-12-04T20:26:56Z"
+  "updated_at": "2026-12-04T20:28:24Z"
 }
