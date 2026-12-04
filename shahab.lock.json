@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-04T22:28:36Z"
+  "status": "active",
+  "locked_files": [
+    "app/Services/AiAssistantService.php"
+  ],
+  "updated_at": "2026-12-04T22:41:46Z"
 }
