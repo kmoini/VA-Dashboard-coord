@@ -13,7 +13,8 @@
     "app/Http/Controllers/AccountingController.php",
     "app/Services/TransactionService.php",
     "app/Http/Middleware/HandleInertiaRequests.php",
-    "resources/js/Pages/ClientPortal/Billing.jsx"
+    "resources/js/Pages/ClientPortal/Billing.jsx",
+    "resources/js/Pages/Dashboard/Index.jsx"
   ],
-  "updated_at": "2026-12-04T20:21:34Z"
+  "updated_at": "2026-12-04T20:21:46Z"
 }
