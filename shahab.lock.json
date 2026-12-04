@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/AiAssistantService.php",
     "tests/Feature/AccountingV2/TaxFromBooksTest.php",
-    "tests/Feature/Admin/AiBillingReconcileTest.php"
+    "tests/Feature/Admin/AiBillingReconcileTest.php",
+    "tests/Feature/Admin/AiModelTestTest.php"
   ],
-  "updated_at": "2026-12-04T22:43:15Z"
+  "updated_at": "2026-12-04T22:46:33Z"
 }
