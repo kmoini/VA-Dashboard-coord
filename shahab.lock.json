@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Support/ActorName.php",
     "app/Http/Controllers/TransactionsController.php",
-    "app/Http/Controllers/ClientPortalController.php"
+    "app/Http/Controllers/ClientPortalController.php",
+    "app/Services/AiInsightsService.php"
   ],
-  "updated_at": "2026-12-04T20:16:42Z"
+  "updated_at": "2026-12-04T20:17:01Z"
 }
