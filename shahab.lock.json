@@ -15,7 +15,8 @@
     "app/Http/Middleware/HandleInertiaRequests.php",
     "resources/js/Pages/ClientPortal/Billing.jsx",
     "resources/js/Pages/Dashboard/Index.jsx",
-    "app/Services/TenantContext.php"
+    "app/Services/TenantContext.php",
+    "app/Services/DashboardService.php"
   ],
-  "updated_at": "2026-12-04T20:22:23Z"
+  "updated_at": "2026-12-04T20:22:30Z"
 }
