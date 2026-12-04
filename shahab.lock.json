@@ -6,7 +6,8 @@
     "app/Models/Attachment.php",
     "app/Http/Controllers/DocumentsController.php",
     "app/Http/Controllers/TransactionExportController.php",
-    "app/Services/TransactionExportService.php"
+    "app/Services/TransactionExportService.php",
+    "app/Http/Controllers/AccountingController.php"
   ],
-  "updated_at": "2026-12-04T18:53:24Z"
+  "updated_at": "2026-12-04T18:53:36Z"
 }
