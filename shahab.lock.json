@@ -9,5 +9,5 @@
     "tests/Feature/Insights/DashboardInsightsTest.php",
     "app/Services/AiInsightsService.php"
   ],
-  "updated_at": "2026-12-04T22:02:08Z"
+  "updated_at": "2026-12-04T22:02:16Z"
 }
