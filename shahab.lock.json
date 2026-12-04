@@ -1,16 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Privacy/PortalCrossClientTest.php",
-    "app/Support/OwnerTrail.php",
-    "app/Http/Controllers/TransactionsController.php",
-    "tests/Feature/Privacy/PortalOwnerSweepTest.php",
-    "tests/Feature/Insights/DashboardInsightsTest.php",
-    "app/Services/AiInsightsService.php",
-    "tests/Feature/Accounting/NoJsonEqualityInQueriesTest.php",
-    "docs/PORTAL-PRIVACY-FIX-TEST-GUIDE.md",
-    "tests/Feature/Privacy/TmpGuideSnippetsTest.php"
-  ],
-  "updated_at": "2026-12-04T22:07:10Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-04T22:10:30Z"
 }
