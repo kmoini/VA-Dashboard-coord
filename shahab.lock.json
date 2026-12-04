@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Support/ActorName.php"
+    "app/Support/ActorName.php",
+    "app/Http/Controllers/TransactionsController.php"
   ],
-  "updated_at": "2026-12-04T20:11:04Z"
+  "updated_at": "2026-12-04T20:11:35Z"
 }
