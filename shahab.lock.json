@@ -1,12 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Privacy/PortalPrivacyTest.php",
-    "app/Models/Client.php",
-    "app/Services/AiAssistantService.php",
-    "app/Http/Middleware/HandleInertiaRequests.php",
-    "app/Http/Controllers/TransactionsController.php"
-  ],
-  "updated_at": "2026-12-04T18:22:40Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-04T18:25:01Z"
 }
