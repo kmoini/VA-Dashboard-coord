@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "tests/Feature/Privacy/PortalPrivacyTest.php",
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "app/Http/Controllers/AiAssistantController.php"
   ],
-  "updated_at": "2026-12-04T18:13:39Z"
+  "updated_at": "2026-12-04T18:13:56Z"
 }
