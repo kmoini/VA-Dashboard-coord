@@ -7,7 +7,8 @@
     "app/Http/Controllers/ClientPortalController.php",
     "app/Services/AiInsightsService.php",
     "app/Http/Controllers/DocumentsController.php",
-    "app/Http/Controllers/AttachmentController.php"
+    "app/Http/Controllers/AttachmentController.php",
+    "app/Services/Gemini/DocumentAiDispatcher.php"
   ],
-  "updated_at": "2026-12-04T20:18:41Z"
+  "updated_at": "2026-12-04T20:18:59Z"
 }
