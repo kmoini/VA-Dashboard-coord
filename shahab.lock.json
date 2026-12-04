@@ -9,5 +9,5 @@
     "app/Models/TransactionAssistantMessage.php",
     "app/Http/Controllers/TransactionAssistantController.php"
   ],
-  "updated_at": "2026-12-04T18:16:11Z"
+  "updated_at": "2026-12-04T18:16:17Z"
 }
