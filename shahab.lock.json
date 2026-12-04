@@ -7,7 +7,8 @@
     "app/Http/Controllers/TransactionsController.php",
     "tests/Feature/Privacy/PortalOwnerSweepTest.php",
     "tests/Feature/Insights/DashboardInsightsTest.php",
-    "app/Services/AiInsightsService.php"
+    "app/Services/AiInsightsService.php",
+    "tests/Feature/Accounting/NoJsonEqualityInQueriesTest.php"
   ],
-  "updated_at": "2026-12-04T22:03:07Z"
+  "updated_at": "2026-12-04T22:03:32Z"
 }
