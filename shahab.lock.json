@@ -1,8 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Privacy/PortalCrossClientTest.php"
-  ],
-  "updated_at": "2026-12-04T20:03:31Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-04T20:11:03Z"
 }
