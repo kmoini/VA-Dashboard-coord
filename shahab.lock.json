@@ -10,5 +10,5 @@
     "app/Services/AiInsightsService.php",
     "tests/Feature/Accounting/NoJsonEqualityInQueriesTest.php"
   ],
-  "updated_at": "2026-12-04T22:03:32Z"
+  "updated_at": "2026-12-04T22:03:49Z"
 }
