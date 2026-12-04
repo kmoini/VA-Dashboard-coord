@@ -4,7 +4,8 @@
   "locked_files": [
     "tests/Feature/Privacy/PortalPrivacyTest.php",
     "app/Models/Client.php",
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "app/Http/Middleware/HandleInertiaRequests.php"
   ],
-  "updated_at": "2026-12-04T18:20:30Z"
+  "updated_at": "2026-12-04T18:20:45Z"
 }
