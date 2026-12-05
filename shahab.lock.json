@@ -17,7 +17,8 @@
     "app/Http/Controllers/VoiceTransactionController.php",
     "app/Http/Controllers/AiAssistantController.php",
     "routes/web.php",
-    "resources/js/Components/TransactionDraftCard.jsx"
+    "resources/js/Components/TransactionDraftCard.jsx",
+    "resources/js/Components/AiAssistantChat.jsx"
   ],
-  "updated_at": "2026-12-05T03:08:13Z"
+  "updated_at": "2026-12-05T03:08:25Z"
 }
