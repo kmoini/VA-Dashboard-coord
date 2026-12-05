@@ -6,7 +6,8 @@
     "tests/Feature/Documents/UploadNeedsAClientTest.php",
     "app/Http/Controllers/DocumentsController.php",
     "app/Http/Controllers/GoogleDriveController.php",
-    "app/Http/Controllers/ScanUploadController.php"
+    "app/Http/Controllers/ScanUploadController.php",
+    "tests/Feature/Ai/GeminiStoreFieldTest.php"
   ],
-  "updated_at": "2026-12-05T03:12:11Z"
+  "updated_at": "2026-12-05T03:12:56Z"
 }
