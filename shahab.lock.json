@@ -1,18 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "resources/js/Components/BatchUploadModal.jsx",
-    "tests/Feature/Documents/UploadNeedsAClientTest.php",
-    "app/Http/Controllers/DocumentsController.php",
-    "app/Http/Controllers/GoogleDriveController.php",
-    "app/Http/Controllers/ScanUploadController.php",
-    "tests/Feature/Ai/GeminiStoreFieldTest.php",
-    "config/services.php",
-    "app/Services/Gemini/GeminiClient.php",
-    "app/Services/Gemini/DocumentAiExtractor.php",
-    "docs/ai-shared-knowledge-plan.md",
-    "docs/AI-KNOWLEDGE-K0-TEST-GUIDE.md"
-  ],
-  "updated_at": "2026-12-05T03:18:50Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-05T03:19:56Z"
 }
