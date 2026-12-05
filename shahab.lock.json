@@ -1,15 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Documents/BatchFileCleanupTest.php",
-    "database/migrations/2026_12_04_110001_add_gemini_files_to_document_ai_batches_table.php",
-    "app/Models/DocumentAiBatch.php",
-    "app/Services/Documents/BatchFileCleanup.php",
-    "app/Jobs/SubmitDocumentBatchJob.php",
-    "app/Jobs/PollDocumentAiBatchesJob.php",
-    "app/Services/Gemini/GeminiClient.php",
-    "docs/ai-shared-knowledge-plan.md"
-  ],
-  "updated_at": "2026-12-05T03:31:46Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-05T03:33:22Z"
 }
