@@ -8,7 +8,8 @@
     "app/Services/AiAssistantService.php",
     "tests/Feature/Privacy/AiDataMinimisationTest.php",
     "tests/Feature/Ai/AssistantFailureTest.php",
-    "tests/Unit/MobileChatToolsTest.php"
+    "tests/Unit/MobileChatToolsTest.php",
+    "tests/Feature/Ai/AssistantSupportRequestTest.php"
   ],
-  "updated_at": "2026-12-05T02:49:55Z"
+  "updated_at": "2026-12-05T02:52:04Z"
 }
