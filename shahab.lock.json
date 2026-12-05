@@ -24,7 +24,8 @@
     "app/Http/Controllers/MobileWebhook/AiChatConfirmController.php",
     "routes/mobile-webhooks.php",
     "config/n8n.php",
-    "config/mobile.php"
+    "config/mobile.php",
+    "routes/web.php"
   ],
-  "updated_at": "2026-12-05T02:55:35Z"
+  "updated_at": "2026-12-05T02:55:41Z"
 }
