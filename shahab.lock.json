@@ -11,7 +11,8 @@
     "tests/Unit/MobileChatToolsTest.php",
     "tests/Feature/Ai/AssistantSupportRequestTest.php",
     "app/Services/Mobile/MobileToolRefused.php",
-    "app/Services/Mobile/MobileChatTools.php"
+    "app/Services/Mobile/MobileChatTools.php",
+    "app/Services/Mobile/MobileChatProposals.php"
   ],
-  "updated_at": "2026-12-05T02:52:56Z"
+  "updated_at": "2026-12-05T02:53:08Z"
 }
