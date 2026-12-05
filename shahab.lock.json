@@ -15,7 +15,8 @@
     "app/Http/Controllers/ClientPortalController.php",
     "docs/ai-shared-knowledge-plan.md",
     "app/Http/Controllers/VoiceTransactionController.php",
-    "app/Http/Controllers/AiAssistantController.php"
+    "app/Http/Controllers/AiAssistantController.php",
+    "routes/web.php"
   ],
-  "updated_at": "2026-12-05T03:07:05Z"
+  "updated_at": "2026-12-05T03:07:11Z"
 }
