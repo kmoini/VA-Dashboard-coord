@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "tests/Feature/Documents/BatchFileCleanupTest.php",
-    "database/migrations/2026_12_04_110001_add_gemini_files_to_document_ai_batches_table.php"
+    "database/migrations/2026_12_04_110001_add_gemini_files_to_document_ai_batches_table.php",
+    "app/Models/DocumentAiBatch.php"
   ],
-  "updated_at": "2026-12-05T03:26:24Z"
+  "updated_at": "2026-12-05T03:26:32Z"
 }
