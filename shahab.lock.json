@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "tests/Feature/Ai/AssistantQueryDataTest.php"
+    "tests/Feature/Ai/AssistantQueryDataTest.php",
+    "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2026-12-05T03:00:40Z"
+  "updated_at": "2026-12-05T03:01:12Z"
 }
