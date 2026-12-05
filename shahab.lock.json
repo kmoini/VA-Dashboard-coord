@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-05T02:44:37Z"
+  "status": "active",
+  "locked_files": [
+    "tests/Support/FakesTheAssistantModel.php"
+  ],
+  "updated_at": "2026-12-05T02:45:55Z"
 }
