@@ -5,7 +5,8 @@
     "tests/Support/FakesTheAssistantModel.php",
     "tests/Feature/Ai/AssistantHistoryTest.php",
     "tests/Feature/MobileWebhook/AiChatTest.php",
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "tests/Feature/Privacy/AiDataMinimisationTest.php"
   ],
-  "updated_at": "2026-12-05T02:47:09Z"
+  "updated_at": "2026-12-05T02:47:20Z"
 }
