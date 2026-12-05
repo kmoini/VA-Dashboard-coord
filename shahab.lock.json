@@ -12,7 +12,8 @@
     "tests/Feature/Ai/AssistantSupportRequestTest.php",
     "app/Services/Mobile/MobileToolRefused.php",
     "app/Services/Mobile/MobileChatTools.php",
-    "app/Services/Mobile/MobileChatProposals.php"
+    "app/Services/Mobile/MobileChatProposals.php",
+    "app/Services/ActivityLogService.php"
   ],
-  "updated_at": "2026-12-05T02:53:08Z"
+  "updated_at": "2026-12-05T02:53:24Z"
 }
