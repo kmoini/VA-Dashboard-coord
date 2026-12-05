@@ -16,7 +16,8 @@
     "docs/ai-shared-knowledge-plan.md",
     "app/Http/Controllers/VoiceTransactionController.php",
     "app/Http/Controllers/AiAssistantController.php",
-    "routes/web.php"
+    "routes/web.php",
+    "resources/js/Components/TransactionDraftCard.jsx"
   ],
-  "updated_at": "2026-12-05T03:07:11Z"
+  "updated_at": "2026-12-05T03:07:45Z"
 }
