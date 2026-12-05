@@ -5,7 +5,8 @@
     "tests/Feature/Documents/BatchFileCleanupTest.php",
     "database/migrations/2026_12_04_110001_add_gemini_files_to_document_ai_batches_table.php",
     "app/Models/DocumentAiBatch.php",
-    "app/Services/Documents/BatchFileCleanup.php"
+    "app/Services/Documents/BatchFileCleanup.php",
+    "app/Jobs/SubmitDocumentBatchJob.php"
   ],
-  "updated_at": "2026-12-05T03:26:37Z"
+  "updated_at": "2026-12-05T03:26:46Z"
 }
