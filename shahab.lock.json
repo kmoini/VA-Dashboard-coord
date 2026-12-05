@@ -11,7 +11,8 @@
     "config/services.php",
     "app/Services/Gemini/GeminiClient.php",
     "app/Services/Gemini/DocumentAiExtractor.php",
-    "docs/ai-shared-knowledge-plan.md"
+    "docs/ai-shared-knowledge-plan.md",
+    "docs/AI-KNOWLEDGE-K0-TEST-GUIDE.md"
   ],
-  "updated_at": "2026-12-05T03:15:56Z"
+  "updated_at": "2026-12-05T03:18:50Z"
 }
