@@ -1,33 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Support/FakesTheAssistantModel.php",
-    "tests/Feature/Ai/AssistantHistoryTest.php",
-    "tests/Feature/MobileWebhook/AiChatTest.php",
-    "app/Services/AiAssistantService.php",
-    "tests/Feature/Privacy/AiDataMinimisationTest.php",
-    "tests/Feature/Ai/AssistantFailureTest.php",
-    "tests/Unit/MobileChatToolsTest.php",
-    "tests/Feature/Ai/AssistantSupportRequestTest.php",
-    "app/Services/Mobile/MobileToolRefused.php",
-    "app/Services/Mobile/MobileChatTools.php",
-    "app/Services/Mobile/MobileChatProposals.php",
-    "app/Services/ActivityLogService.php",
-    "app/Services/Mobile/MobileChatService.php",
-    "app/Services/Mobile/MobileAiChatService.php",
-    "app/Services/TicketService.php",
-    "app/Services/EscalationService.php",
-    "app/Http/Controllers/MobileWebhook/AiChatController.php",
-    "app/Services/AiSupportRequests.php",
-    "app/Http/Controllers/MobileWebhook/AiChatWithFileController.php",
-    "app/Http/Controllers/MobileWebhook/AiChatConfirmController.php",
-    "routes/mobile-webhooks.php",
-    "config/n8n.php",
-    "config/mobile.php",
-    "routes/web.php",
-    "tests/Feature/Lang/AssistantLanguageTest.php",
-    "resources/js/Components/AiAssistantChat.jsx"
-  ],
-  "updated_at": "2026-12-05T02:59:22Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-05T03:00:34Z"
 }
