@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "resources/js/Components/BatchUploadModal.jsx",
-    "tests/Feature/Documents/UploadNeedsAClientTest.php"
+    "tests/Feature/Documents/UploadNeedsAClientTest.php",
+    "app/Http/Controllers/DocumentsController.php"
   ],
-  "updated_at": "2026-12-05T03:11:31Z"
+  "updated_at": "2026-12-05T03:11:59Z"
 }
