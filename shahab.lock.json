@@ -7,7 +7,8 @@
     "tests/Feature/MobileWebhook/AiChatTest.php",
     "config/mobile.php",
     "tests/Feature/Ai/TransactionDraftKeyTest.php",
-    "database/migrations/2026_12_04_100001_create_transaction_draft_keys_table.php"
+    "database/migrations/2026_12_04_100001_create_transaction_draft_keys_table.php",
+    "app/Models/TransactionDraftKey.php"
   ],
-  "updated_at": "2026-12-05T03:04:54Z"
+  "updated_at": "2026-12-05T03:05:00Z"
 }
