@@ -19,7 +19,8 @@
     "app/Services/TicketService.php",
     "app/Services/EscalationService.php",
     "app/Http/Controllers/MobileWebhook/AiChatController.php",
-    "app/Services/AiSupportRequests.php"
+    "app/Services/AiSupportRequests.php",
+    "app/Http/Controllers/MobileWebhook/AiChatWithFileController.php"
   ],
-  "updated_at": "2026-12-05T02:54:51Z"
+  "updated_at": "2026-12-05T02:54:57Z"
 }
