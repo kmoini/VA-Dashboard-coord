@@ -1,8 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Lang/AssistantLanguageTest.php"
-  ],
-  "updated_at": "2026-12-05T03:21:41Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-05T03:24:25Z"
 }
