@@ -10,7 +10,8 @@
     "tests/Feature/Ai/GeminiStoreFieldTest.php",
     "config/services.php",
     "app/Services/Gemini/GeminiClient.php",
-    "app/Services/Gemini/DocumentAiExtractor.php"
+    "app/Services/Gemini/DocumentAiExtractor.php",
+    "docs/ai-shared-knowledge-plan.md"
   ],
-  "updated_at": "2026-12-05T03:13:40Z"
+  "updated_at": "2026-12-05T03:15:56Z"
 }
