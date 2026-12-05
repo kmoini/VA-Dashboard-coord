@@ -8,7 +8,8 @@
     "app/Services/Documents/BatchFileCleanup.php",
     "app/Jobs/SubmitDocumentBatchJob.php",
     "app/Jobs/PollDocumentAiBatchesJob.php",
-    "app/Services/Gemini/GeminiClient.php"
+    "app/Services/Gemini/GeminiClient.php",
+    "docs/ai-shared-knowledge-plan.md"
   ],
-  "updated_at": "2026-12-05T03:28:13Z"
+  "updated_at": "2026-12-05T03:31:46Z"
 }
