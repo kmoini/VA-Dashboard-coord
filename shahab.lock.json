@@ -8,7 +8,8 @@
     "config/mobile.php",
     "tests/Feature/Ai/TransactionDraftKeyTest.php",
     "database/migrations/2026_12_04_100001_create_transaction_draft_keys_table.php",
-    "app/Models/TransactionDraftKey.php"
+    "app/Models/TransactionDraftKey.php",
+    "app/Services/DraftKeyRefused.php"
   ],
-  "updated_at": "2026-12-05T03:05:00Z"
+  "updated_at": "2026-12-05T03:05:05Z"
 }
