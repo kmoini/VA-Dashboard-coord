@@ -5,7 +5,8 @@
     "resources/js/Components/BatchUploadModal.jsx",
     "tests/Feature/Documents/UploadNeedsAClientTest.php",
     "app/Http/Controllers/DocumentsController.php",
-    "app/Http/Controllers/GoogleDriveController.php"
+    "app/Http/Controllers/GoogleDriveController.php",
+    "app/Http/Controllers/ScanUploadController.php"
   ],
-  "updated_at": "2026-12-05T03:12:05Z"
+  "updated_at": "2026-12-05T03:12:11Z"
 }
