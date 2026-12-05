@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-05T03:10:42Z"
+  "status": "active",
+  "locked_files": [
+    "resources/js/Components/BatchUploadModal.jsx"
+  ],
+  "updated_at": "2026-12-05T03:10:45Z"
 }
