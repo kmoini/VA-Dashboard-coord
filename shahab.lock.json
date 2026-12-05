@@ -5,5 +5,5 @@
     "tests/Feature/Ai/AssistantQueryDataTest.php",
     "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2026-12-05T03:01:12Z"
+  "updated_at": "2026-12-05T03:01:54Z"
 }
