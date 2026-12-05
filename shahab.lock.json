@@ -18,7 +18,8 @@
     "app/Http/Controllers/AiAssistantController.php",
     "routes/web.php",
     "resources/js/Components/TransactionDraftCard.jsx",
-    "resources/js/Components/AiAssistantChat.jsx"
+    "resources/js/Components/AiAssistantChat.jsx",
+    "resources/js/Components/BatchUploadModal.jsx"
   ],
-  "updated_at": "2026-12-05T03:08:36Z"
+  "updated_at": "2026-12-05T03:10:07Z"
 }
