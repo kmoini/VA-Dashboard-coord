@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "tests/Feature/Ai/AssistantQueryDataTest.php",
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "tests/Feature/MobileWebhook/AiChatTest.php"
   ],
-  "updated_at": "2026-12-05T03:02:09Z"
+  "updated_at": "2026-12-05T03:03:21Z"
 }
