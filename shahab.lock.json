@@ -9,7 +9,8 @@
     "tests/Feature/Ai/TransactionDraftKeyTest.php",
     "database/migrations/2026_12_04_100001_create_transaction_draft_keys_table.php",
     "app/Models/TransactionDraftKey.php",
-    "app/Services/DraftKeyRefused.php"
+    "app/Services/DraftKeyRefused.php",
+    "app/Services/TransactionDraftKeys.php"
   ],
-  "updated_at": "2026-12-05T03:05:05Z"
+  "updated_at": "2026-12-05T03:05:33Z"
 }
