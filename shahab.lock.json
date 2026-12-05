@@ -13,7 +13,8 @@
     "app/Services/TransactionDraftKeys.php",
     "app/Http/Controllers/TransactionsController.php",
     "app/Http/Controllers/ClientPortalController.php",
-    "docs/ai-shared-knowledge-plan.md"
+    "docs/ai-shared-knowledge-plan.md",
+    "app/Http/Controllers/VoiceTransactionController.php"
   ],
-  "updated_at": "2026-12-05T03:06:42Z"
+  "updated_at": "2026-12-05T03:06:47Z"
 }
