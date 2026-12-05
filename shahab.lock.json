@@ -12,7 +12,8 @@
     "app/Services/DraftKeyRefused.php",
     "app/Services/TransactionDraftKeys.php",
     "app/Http/Controllers/TransactionsController.php",
-    "app/Http/Controllers/ClientPortalController.php"
+    "app/Http/Controllers/ClientPortalController.php",
+    "docs/ai-shared-knowledge-plan.md"
   ],
-  "updated_at": "2026-12-05T03:06:31Z"
+  "updated_at": "2026-12-05T03:06:32Z"
 }
