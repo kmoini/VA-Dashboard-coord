@@ -4,7 +4,8 @@
   "locked_files": [
     "resources/js/Components/BatchUploadModal.jsx",
     "tests/Feature/Documents/UploadNeedsAClientTest.php",
-    "app/Http/Controllers/DocumentsController.php"
+    "app/Http/Controllers/DocumentsController.php",
+    "app/Http/Controllers/GoogleDriveController.php"
   ],
-  "updated_at": "2026-12-05T03:11:59Z"
+  "updated_at": "2026-12-05T03:12:05Z"
 }
