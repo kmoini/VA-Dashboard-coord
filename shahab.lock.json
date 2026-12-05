@@ -20,7 +20,8 @@
     "app/Services/EscalationService.php",
     "app/Http/Controllers/MobileWebhook/AiChatController.php",
     "app/Services/AiSupportRequests.php",
-    "app/Http/Controllers/MobileWebhook/AiChatWithFileController.php"
+    "app/Http/Controllers/MobileWebhook/AiChatWithFileController.php",
+    "app/Http/Controllers/MobileWebhook/AiChatConfirmController.php"
   ],
-  "updated_at": "2026-12-05T02:55:06Z"
+  "updated_at": "2026-12-05T02:55:10Z"
 }
