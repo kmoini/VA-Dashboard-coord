@@ -15,7 +15,8 @@
     "app/Services/Mobile/MobileChatProposals.php",
     "app/Services/ActivityLogService.php",
     "app/Services/Mobile/MobileChatService.php",
-    "app/Services/Mobile/MobileAiChatService.php"
+    "app/Services/Mobile/MobileAiChatService.php",
+    "app/Services/TicketService.php"
   ],
-  "updated_at": "2026-12-05T02:53:41Z"
+  "updated_at": "2026-12-05T02:53:46Z"
 }
