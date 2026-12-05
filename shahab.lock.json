@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "tests/Support/FakesTheAssistantModel.php"
+    "tests/Support/FakesTheAssistantModel.php",
+    "tests/Feature/Ai/AssistantHistoryTest.php"
   ],
-  "updated_at": "2026-12-05T02:45:55Z"
+  "updated_at": "2026-12-05T02:46:28Z"
 }
