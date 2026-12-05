@@ -22,7 +22,8 @@
     "app/Services/AiSupportRequests.php",
     "app/Http/Controllers/MobileWebhook/AiChatWithFileController.php",
     "app/Http/Controllers/MobileWebhook/AiChatConfirmController.php",
-    "routes/mobile-webhooks.php"
+    "routes/mobile-webhooks.php",
+    "config/n8n.php"
   ],
-  "updated_at": "2026-12-05T02:55:24Z"
+  "updated_at": "2026-12-05T02:55:30Z"
 }
