@@ -7,5 +7,5 @@
     "tests/Feature/MobileWebhook/AiChatTest.php",
     "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2026-12-05T02:46:55Z"
+  "updated_at": "2026-12-05T02:46:58Z"
 }
