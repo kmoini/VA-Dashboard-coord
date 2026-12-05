@@ -1,25 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Ai/AssistantQueryDataTest.php",
-    "app/Services/AiAssistantService.php",
-    "tests/Feature/MobileWebhook/AiChatTest.php",
-    "config/mobile.php",
-    "tests/Feature/Ai/TransactionDraftKeyTest.php",
-    "database/migrations/2026_12_04_100001_create_transaction_draft_keys_table.php",
-    "app/Models/TransactionDraftKey.php",
-    "app/Services/DraftKeyRefused.php",
-    "app/Services/TransactionDraftKeys.php",
-    "app/Http/Controllers/TransactionsController.php",
-    "app/Http/Controllers/ClientPortalController.php",
-    "docs/ai-shared-knowledge-plan.md",
-    "app/Http/Controllers/VoiceTransactionController.php",
-    "app/Http/Controllers/AiAssistantController.php",
-    "routes/web.php",
-    "resources/js/Components/TransactionDraftCard.jsx",
-    "resources/js/Components/AiAssistantChat.jsx",
-    "resources/js/Components/BatchUploadModal.jsx"
-  ],
-  "updated_at": "2026-12-05T03:10:39Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-05T03:10:42Z"
 }
