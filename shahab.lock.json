@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "december-tests/local-run-2026-12-05.md"
+    "december-tests/local-run-2026-12-05.md",
+    "december-tests/results.md"
   ],
-  "updated_at": "2026-12-07T15:42:31Z"
+  "updated_at": "2026-12-07T15:43:06Z"
 }
