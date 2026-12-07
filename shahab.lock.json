@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "terms.html"
+    "terms.html",
+    "public/.htaccess"
   ],
-  "updated_at": "2026-12-07T21:44:20Z"
+  "updated_at": "2026-12-07T22:19:36Z"
 }
