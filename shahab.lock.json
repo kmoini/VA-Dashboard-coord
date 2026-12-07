@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "terms.html",
-    "public/.htaccess"
+    "public/.htaccess",
+    "december-tests/results.md"
   ],
-  "updated_at": "2026-12-07T22:19:36Z"
+  "updated_at": "2026-12-07T22:50:15Z"
 }
