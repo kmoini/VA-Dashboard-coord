@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-08T09:34:40Z"
+  "status": "active",
+  "locked_files": [
+    "docs/ops/local-reports/2026-12-09-deploy-4.md"
+  ],
+  "updated_at": "2026-12-08T09:41:42Z"
 }
