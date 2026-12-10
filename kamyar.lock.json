@@ -2,7 +2,8 @@
   "owner": "Kamyar",
   "status": "active",
   "locked_files": [
-    "canada/assets/canada-deck.js"
+    "canada/assets/canada-deck.js",
+    "northamerica/cpa/deck.json"
   ],
-  "updated_at": "2026-12-10T18:13:20Z"
+  "updated_at": "2026-12-10T18:13:38Z"
 }
