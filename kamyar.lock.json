@@ -1,6 +1,8 @@
 {
   "owner": "Kamyar",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-10T23:32:40Z"
+  "status": "active",
+  "locked_files": [
+    "northamerica/cpa/deck.json"
+  ],
+  "updated_at": "2026-12-10T23:39:24Z"
 }
