@@ -1,9 +1,6 @@
 {
   "owner": "Kamyar",
-  "status": "active",
-  "locked_files": [
-    "northamerica/cpa/deck.json",
-    "assets/clarity.js"
-  ],
-  "updated_at": "2026-12-11T14:19:11Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-11T14:34:00Z"
 }
