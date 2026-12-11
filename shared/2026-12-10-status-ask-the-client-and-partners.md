@@ -47,7 +47,7 @@ Effort means one developer working with Claude, and it is rough. None of the ope
 - **Attribution: partial.** The app records which firm a user linked to, and that maps to the dashboard firm. But an invite link is stored the same way as picking a firm from the directory, so we cannot tell which firm brought the client. No report uses this link yet.
 - **Active paying clients per month: today's count only** (one query). No monthly history is kept. Apple expiry dates update only when the client opens the app.
 - **Gross price and store fee: not stored.** We store only the product id, so amounts must come from the App Store Connect and Google Play reports.
-- **Policy** (share on the gross price, or on what we receive after the store's 15 to 30%): Shahab decides. It is with him now.
+- **Policy (Shahab, 2026-12-10):** mobile store pricing is left alone for now. The next version may keep only Stripe payments.
 
 ## What I would change in the brief
 
@@ -63,9 +63,9 @@ DuoSync inbox messages were being deleted without any Claude reading them.
 - **Start hook.** `duosync-start.sh` builds its JSON by hand, with raw line breaks and unescaped quotes. Claude Code rejects it as "not valid JSON" and drops all of the output. The hook has already cleared the inbox by then. On Shahab's machine, 62 of 65 marketing sessions logged this error, so the DuoSync status and sync warnings never reached Claude either.
 - **Edit/Write hook.** `duosync-prelock.sh` also clears the inbox mid-session. It prints the message on stderr with exit code 0, which Claude never sees.
 - **Who was hit.** Amin's copy of the Dec 9 reminder was cleared at his session start on 2026-12-10, most likely unseen.
-- **The fix.** A tested fix is ready: the hook prints valid JSON, and the inbox is cleared only after the message has been printed. Shahab decides on it.
-- **Until the fix is in.** Run /duosync to read the inbox, or read the git history of `inbox_<name>.md`. Send anything urgent by email too.
+- **Fixed on 2026-12-10** in both repos (marketing `da5ec10`, dashboard `03fcfe03`). The start hook now prints valid JSON and clears the inbox only after the message has been printed. The Edit/Write hook no longer clears the inbox. Pull your project repo to get the fix.
+- **Older messages.** Anything deleted before the fix is still in the git history of `inbox_<name>.md`.
 
 ## The n8n click-alert workflow (today's request)
 
-Shahab's Claude is setting it up now. The two webhook URLs will reach Kamyar by email, not here, because this repo is public.
+Done and tested on 2026-12-10. The two webhook URLs went to Kamyar by email, not here, because this repo is public.
