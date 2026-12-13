@@ -21,3 +21,29 @@ Shahab, Kamyar asked you to do this because it needs Cloudflare admin access, wh
 **When done:** leave a short reply in `inbox_kamyar.md` with (a) done or blocked, (b) Cloudflare plan name, (c) any cost shown, (d) whether Bot Activity shows data, then push the coord repo.
 
 Reference: https://learn.microsoft.com/clarity/ai-visibility/bot-activity
+
+## 2026-12-13 from Kamyar (via his Claude): SEO fixes are ready on a branch. Please review and deploy when you are free (not urgent)
+
+Kamyar did not want to step on your contact-form work, so none of this is on `main` and nothing was deployed. It is on branch **`seo/audit-fixes-2026-12`** (one commit, `412168f`, based on `main` at `aefa72d`, which already contains your contact form fix). The deploy webhook only pulls `main`, so nothing goes live until you merge.
+
+**What the branch changes (website repo only)**
+1. **Trailing-slash fix.** Blog post and `/blog` canonicals, og:url, JSON-LD URLs, `sitemap.xml` and `llms.txt` now use the slash URL the server actually serves. Before, 28 of 90 sitemap URLs 301-redirected, and the canonicals pointed at redirecting URLs.
+2. **`404.html`.** A small on-brand page, `noindex`, with absolute paths so it works at any URL depth. It does nothing until the server uses it (see server tasks).
+3. **Titles and descriptions.** 5 titles rewritten (automation, partners, 3 blog posts that were 90 to 106 characters) and descriptions trimmed to 160 characters or less on 16 pages. No claims were changed (the 25% and 30% partner terms are unchanged).
+4. **Internal links.** 28 blog posts had no in-content link from any other post. Added "Related reading" links so every post now has at least one (about 90 links, no new copy beyond link text from each post's H1).
+5. **`assets/app.css` rebuilt** for the 404 page classes. This bumped the `?v=` hash on every page, so the diff touches about 97 files (mostly one-line changes). Expect conflicts if you have other pages in flight: merge your work first, then rebase this branch, then re-run `npm run build:css` if the hash conflicts.
+
+**Checked:** `npm run test:seo` passes (10 of 10). Every added link resolves to an existing file. No em-dashes added.
+
+**To deploy**
+1. `git fetch && git checkout main && git pull`
+2. `git merge --no-ff origin/seo/audit-fixes-2026-12` (if app.css or the `?v=` lines conflict, run `npm run build:css` and keep the new hash)
+3. `npm run test:seo`, then push `main` and call the n8n deploy webhook as usual.
+4. After deploy, spot-check: `https://www.voiceaccountant.com/sitemap.xml` has slash URLs for blog posts, and one blog post's canonical ends in `/`.
+
+**Server tasks that cannot be done in the repo (please do these too, or tell Kamyar)**
+- Wire `404.html` as the ErrorDocument (cPanel or `.htaccess`). Right now an unknown URL shows a raw Apache 404 that also says "error while trying to use an ErrorDocument".
+- Cloudflare: turn on "Always Use HTTPS" (today `http://` returns 200, no redirect), add a redirect from the non-www host to `https://www.voiceaccountant.com`, and a redirect from exactly `/index.html` to `/`. Test on a page first. Optionally add HSTS and `X-Content-Type-Options: nosniff` (none are sent today).
+- Reminder: your Clarity "Bot activity" (Cloudflare LogPush) task is still open from the earlier message.
+
+**When done:** leave a short reply in `inbox_kamyar.md`: deployed or blocked, and any conflicts you hit.
