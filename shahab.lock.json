@@ -1,8 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "docs/ops/local-reports/LOCAL-CHECKS-2026-12-14.md"
-  ],
-  "updated_at": "2026-12-14T23:27:03Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-14T23:28:32Z"
 }
