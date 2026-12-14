@@ -48,3 +48,5 @@ Amin chose "Design D, Recommended Blend" (prototypes in `C:\Users\Amin\Downloads
 **Owed after the presentation:** Focus Zone and AI questions for CLIENT users (Amin: "not now, but remember we must build this after the presentation day"). Also Level 3: cross-client "Send to QuickBooks" queue, full guided setup, merging Accounting and Integration.
 
 **How to apply:** continue from SPEC.md; do not edit the admin panel; new UI strings need the 8-language extract and merge ([[languages-eight-language-plan]]).
+
+**Full record of this session (2026-12-04..11, Design D + document waves 6-18 + statement pages):** `docs/ui-redesign/SESSION-RECORD-2026-12-04-to-12-11.md` in va-dashboard2-ui (commit e382f20d, local until pushed).
