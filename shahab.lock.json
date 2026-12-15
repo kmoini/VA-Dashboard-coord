@@ -1,15 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Knowledge/KnowledgeBrief.php",
-    "app/Services/AiAssistantService.php",
-    "app/Services/Assistant/NavigationFilters.php",
-    "resources/ai-prompts/assistant.block.knowledge-brief.txt",
-    "resources/ai-prompts/assistant.block.remember.txt",
-    "database/migrations/2026_12_27_700001_publish_assistant_saved_places_prompts.php",
-    "tests/Feature/Ai/AssistantSavedPlacesTest.php",
-    "docs/ASSISTANT-WHO-AND-WHERE-SAVED-2026-12-15.md"
-  ],
-  "updated_at": "2026-12-15T17:37:33Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-15T17:40:18Z"
 }
