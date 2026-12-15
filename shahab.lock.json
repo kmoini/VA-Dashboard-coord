@@ -10,5 +10,5 @@
     "database/migrations/2026_12_27_700001_publish_assistant_saved_places_prompts.php",
     "tests/Feature/Ai/AssistantSavedPlacesTest.php"
   ],
-  "updated_at": "2026-12-15T17:34:29Z"
+  "updated_at": "2026-12-15T17:34:49Z"
 }
