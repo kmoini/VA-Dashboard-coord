@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "resources/js/Components/SearchableSelect.jsx"
+    "resources/js/Components/SearchableSelect.jsx",
+    "resources/js/Components/Cheques/ChequeComposer.jsx"
   ],
-  "updated_at": "2026-12-15T23:27:04Z"
+  "updated_at": "2026-12-15T23:27:10Z"
 }
