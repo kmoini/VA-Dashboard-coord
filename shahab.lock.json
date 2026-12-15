@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Http/Controllers/ClientsController.php"
+    "app/Http/Controllers/ClientsController.php",
+    "resources/js/Pages/Clients/ShowD.jsx"
   ],
-  "updated_at": "2026-12-15T23:53:23Z"
+  "updated_at": "2026-12-15T23:53:45Z"
 }
