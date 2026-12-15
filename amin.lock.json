@@ -8,7 +8,8 @@
     "tests/Feature/Knowledge/LookupCompanyNameTest.php",
     "resources/ai-prompts/assistant.block.lookups.txt",
     "app/Services/Assistant/PromptTopics.php",
-    "tests/Feature/Assistant/PromptTopicsTest.php"
+    "tests/Feature/Assistant/PromptTopicsTest.php",
+    "docs/assistant-names-memory-tokens-2026-12-15.md"
   ],
-  "updated_at": "2026-12-15T23:47:08Z"
+  "updated_at": "2026-12-15T23:48:18Z"
 }
