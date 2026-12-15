@@ -1,6 +1,8 @@
 {
   "owner": "Kamyar",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-15T14:00:54Z"
+  "status": "active",
+  "locked_files": [
+    "assets/clarity.js"
+  ],
+  "updated_at": "2026-12-15T14:02:19Z"
 }
