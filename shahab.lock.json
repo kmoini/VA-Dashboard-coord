@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Knowledge/KnowledgeBrief.php",
     "app/Services/AiAssistantService.php",
-    "app/Services/Assistant/NavigationFilters.php"
+    "app/Services/Assistant/NavigationFilters.php",
+    "resources/ai-prompts/assistant.block.knowledge-brief.txt"
   ],
-  "updated_at": "2026-12-15T17:29:23Z"
+  "updated_at": "2026-12-15T17:29:37Z"
 }
