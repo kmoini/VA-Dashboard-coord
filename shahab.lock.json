@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Http/Controllers/ClientsController.php",
-    "resources/js/Pages/Clients/ShowD.jsx"
+    "resources/js/Pages/Clients/ShowD.jsx",
+    "tests/Feature/Clients/ClientIntelligenceLinkTest.php"
   ],
-  "updated_at": "2026-12-15T23:53:57Z"
+  "updated_at": "2026-12-15T23:54:53Z"
 }
