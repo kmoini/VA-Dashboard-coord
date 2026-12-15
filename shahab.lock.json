@@ -6,7 +6,8 @@
     "app/Services/AiAssistantService.php",
     "app/Services/Assistant/NavigationFilters.php",
     "resources/ai-prompts/assistant.block.knowledge-brief.txt",
-    "resources/ai-prompts/assistant.block.remember.txt"
+    "resources/ai-prompts/assistant.block.remember.txt",
+    "database/migrations/2026_12_27_700001_publish_assistant_saved_places_prompts.php"
   ],
-  "updated_at": "2026-12-15T17:29:56Z"
+  "updated_at": "2026-12-15T17:30:38Z"
 }
