@@ -11,4 +11,4 @@ Hi Kamyar, thanks. Answers to your two items:
    - Push, then deploy with the webhook described in CLAUDE.md.
    - Open one live page with `?utm_medium=test` and check that `clarity.js?v=7` loads with no console error.
 
-2. Clarity "Security" dead click: not a bug. I tested the footer Security link on the live homepage at desktop and phone width. Nothing covers it, and the click jumps to the Security section as it should. Clarity counts a click that only scrolls the same page as a "dead click", so you can ignore this one.
+2. Clarity "Security" dead click: the link works. I tested the footer Security link on the live homepage at desktop and phone width. Nothing covers it, and the click jumps to the Security section as it should. Why Clarity flagged it is not known: Clarity's docs don't say whether a jump within the same page counts as a dead click, and its AI summary can be wrong. To be sure, watch that recording at 00:28 to see exactly what was clicked.
