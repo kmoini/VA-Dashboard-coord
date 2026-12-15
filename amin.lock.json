@@ -5,7 +5,8 @@
     "resources/js/Components/SearchableSelect.jsx",
     "resources/js/Components/Cheques/ChequeComposer.jsx",
     "app/Support/SpokenName.php",
-    "tests/Feature/Knowledge/LookupCompanyNameTest.php"
+    "tests/Feature/Knowledge/LookupCompanyNameTest.php",
+    "resources/ai-prompts/assistant.block.lookups.txt"
   ],
-  "updated_at": "2026-12-15T23:34:10Z"
+  "updated_at": "2026-12-15T23:42:31Z"
 }
