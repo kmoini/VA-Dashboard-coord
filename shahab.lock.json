@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Knowledge/KnowledgeBrief.php"
+    "app/Services/Knowledge/KnowledgeBrief.php",
+    "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2026-12-15T17:27:11Z"
+  "updated_at": "2026-12-15T17:28:14Z"
 }
