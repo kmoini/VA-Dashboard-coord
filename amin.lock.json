@@ -8,5 +8,5 @@
     "tests/Feature/Knowledge/LookupCompanyNameTest.php",
     "resources/ai-prompts/assistant.block.lookups.txt"
   ],
-  "updated_at": "2026-12-15T23:42:31Z"
+  "updated_at": "2026-12-15T23:42:37Z"
 }
