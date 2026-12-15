@@ -1,15 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "resources/js/Components/SearchableSelect.jsx",
-    "resources/js/Components/Cheques/ChequeComposer.jsx",
-    "app/Support/SpokenName.php",
-    "tests/Feature/Knowledge/LookupCompanyNameTest.php",
-    "resources/ai-prompts/assistant.block.lookups.txt",
-    "app/Services/Assistant/PromptTopics.php",
-    "tests/Feature/Assistant/PromptTopicsTest.php",
-    "docs/assistant-names-memory-tokens-2026-12-15.md"
-  ],
-  "updated_at": "2026-12-15T23:48:18Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-15T23:50:11Z"
 }
