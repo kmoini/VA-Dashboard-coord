@@ -4,7 +4,8 @@
   "locked_files": [
     "resources/js/Components/SearchableSelect.jsx",
     "resources/js/Components/Cheques/ChequeComposer.jsx",
-    "app/Support/SpokenName.php"
+    "app/Support/SpokenName.php",
+    "tests/Feature/Knowledge/LookupCompanyNameTest.php"
   ],
-  "updated_at": "2026-12-15T23:30:46Z"
+  "updated_at": "2026-12-15T23:34:10Z"
 }
