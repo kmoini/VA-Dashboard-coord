@@ -1,8 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/ChatTools/ChatToolBudgetTest.php"
-  ],
-  "updated_at": "2026-12-16T00:08:57Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-16T00:09:05Z"
 }
