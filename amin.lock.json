@@ -7,7 +7,8 @@
     "app/Http/Controllers/Auth/AccountSecurityController.php",
     "app/Http/Controllers/SettingsController.php",
     "app/Http/Requests/Auth/LoginRequest.php",
-    "app/Http/Controllers/Auth/TwoFactorChallengeController.php"
+    "app/Http/Controllers/Auth/TwoFactorChallengeController.php",
+    "app/Http/Controllers/Auth/PasswordResetLinkController.php"
   ],
-  "updated_at": "2026-12-16T16:52:03Z"
+  "updated_at": "2026-12-16T16:52:17Z"
 }
