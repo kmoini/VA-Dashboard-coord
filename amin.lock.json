@@ -1,6 +1,8 @@
 {
   "owner": "Amin",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-16T17:00:41Z"
+  "status": "active",
+  "locked_files": [
+    "docs/TEAM-ACCESS.md"
+  ],
+  "updated_at": "2026-12-16T17:04:18Z"
 }
