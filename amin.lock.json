@@ -1,8 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "docs/qa/live-run/AMIN-TESTS.md"
-  ],
-  "updated_at": "2026-12-16T18:44:17Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-16T18:48:59Z"
 }
