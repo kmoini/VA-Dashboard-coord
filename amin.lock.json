@@ -1,9 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/Auth/RoleCeilingTest.php",
-    "tests/Feature/Auth/TeamInvitationTest.php"
-  ],
-  "updated_at": "2026-12-16T21:55:32Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-16T21:57:12Z"
 }
