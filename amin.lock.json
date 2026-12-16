@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "tests/Feature/ChatTools/SettingsToolsTest.php"
+    "tests/Feature/ChatTools/SettingsToolsTest.php",
+    "app/Services/Auth/SessionTerminator.php"
   ],
-  "updated_at": "2026-12-16T16:48:52Z"
+  "updated_at": "2026-12-16T16:49:14Z"
 }
