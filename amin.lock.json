@@ -9,7 +9,8 @@
     "app/Support/Security/TeamAccess/FirmSpace.php",
     "app/Support/Security/TeamAccess/ClientSpace.php",
     "app/Support/Security/TeamAccess/TeamAccess.php",
-    "app/Services/Team/TeamInvitations.php"
+    "app/Services/Team/TeamInvitations.php",
+    "app/Mail/TeamInvitationMail.php"
   ],
-  "updated_at": "2026-12-16T21:46:14Z"
+  "updated_at": "2026-12-16T21:46:32Z"
 }
