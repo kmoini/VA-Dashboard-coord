@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "database/migrations/2026_12_31_100001_create_team_invitations_table.php"
+    "database/migrations/2026_12_31_100001_create_team_invitations_table.php",
+    "app/Support/ActivityLogVocabulary.php"
   ],
-  "updated_at": "2026-12-16T21:43:27Z"
+  "updated_at": "2026-12-16T21:43:50Z"
 }
