@@ -2,12 +2,7 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "lang/fa/lookup.json",
-    "lang/ar/lookup.json",
-    "lang/de/lookup.json",
-    "lang/es/lookup.json",
-    "lang/hi/lookup.json",
-    "lang/it/lookup.json"
+    "lang/fr/lookup.json"
   ],
-  "updated_at": "2026-12-16T00:37:52Z"
+  "updated_at": "2026-12-16T00:40:21Z"
 }
