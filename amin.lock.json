@@ -11,7 +11,8 @@
     "app/Http/Controllers/Auth/PasswordResetLinkController.php",
     "app/Http/Controllers/Auth/NewPasswordController.php",
     "app/Http/Middleware/EnsureUserIsActive.php",
-    "app/Http/Controllers/Api/V1/AuthTokenController.php"
+    "app/Http/Controllers/Api/V1/AuthTokenController.php",
+    "app/Console/Commands/TeamAccessCheck.php"
   ],
-  "updated_at": "2026-12-16T16:53:31Z"
+  "updated_at": "2026-12-16T16:53:58Z"
 }
