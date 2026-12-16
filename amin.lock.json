@@ -1,9 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Team/TeamInvitations.php",
-    "app/Http/Controllers/ClientDashboardAccessController.php"
-  ],
-  "updated_at": "2026-12-16T22:16:56Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-16T22:19:34Z"
 }
