@@ -1,6 +1,8 @@
 {
   "owner": "Amin",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-16T00:19:56Z"
+  "status": "active",
+  "locked_files": [
+    "lang/fa/lookup.json"
+  ],
+  "updated_at": "2026-12-16T00:37:04Z"
 }
