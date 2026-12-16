@@ -4,7 +4,8 @@
   "locked_files": [
     "lang/fa/lookup.json",
     "lang/ar/lookup.json",
-    "lang/de/lookup.json"
+    "lang/de/lookup.json",
+    "lang/es/lookup.json"
   ],
-  "updated_at": "2026-12-16T00:37:34Z"
+  "updated_at": "2026-12-16T00:37:40Z"
 }
