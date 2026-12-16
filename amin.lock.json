@@ -1,6 +1,8 @@
 {
   "owner": "Amin",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-16T22:15:36Z"
+  "status": "active",
+  "locked_files": [
+    "app/Services/Team/TeamInvitations.php"
+  ],
+  "updated_at": "2026-12-16T22:15:58Z"
 }
