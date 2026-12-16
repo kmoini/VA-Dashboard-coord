@@ -6,7 +6,8 @@
     "app/Services/Auth/SessionTerminator.php",
     "app/Http/Controllers/Auth/AccountSecurityController.php",
     "app/Http/Controllers/SettingsController.php",
-    "app/Http/Requests/Auth/LoginRequest.php"
+    "app/Http/Requests/Auth/LoginRequest.php",
+    "app/Http/Controllers/Auth/TwoFactorChallengeController.php"
   ],
-  "updated_at": "2026-12-16T16:51:32Z"
+  "updated_at": "2026-12-16T16:52:03Z"
 }
