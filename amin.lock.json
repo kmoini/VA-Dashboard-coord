@@ -1,18 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/ChatTools/SettingsToolsTest.php",
-    "app/Services/Auth/SessionTerminator.php",
-    "app/Http/Controllers/Auth/AccountSecurityController.php",
-    "app/Http/Controllers/SettingsController.php",
-    "app/Http/Requests/Auth/LoginRequest.php",
-    "app/Http/Controllers/Auth/TwoFactorChallengeController.php",
-    "app/Http/Controllers/Auth/PasswordResetLinkController.php",
-    "app/Http/Controllers/Auth/NewPasswordController.php",
-    "app/Http/Middleware/EnsureUserIsActive.php",
-    "app/Http/Controllers/Api/V1/AuthTokenController.php",
-    "app/Console/Commands/TeamAccessCheck.php"
-  ],
-  "updated_at": "2026-12-16T16:53:58Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-16T16:55:33Z"
 }
