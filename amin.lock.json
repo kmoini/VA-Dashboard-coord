@@ -4,7 +4,8 @@
   "locked_files": [
     "tests/Feature/ChatTools/SettingsToolsTest.php",
     "app/Services/Auth/SessionTerminator.php",
-    "app/Http/Controllers/Auth/AccountSecurityController.php"
+    "app/Http/Controllers/Auth/AccountSecurityController.php",
+    "app/Http/Controllers/SettingsController.php"
   ],
-  "updated_at": "2026-12-16T16:49:28Z"
+  "updated_at": "2026-12-16T16:49:51Z"
 }
