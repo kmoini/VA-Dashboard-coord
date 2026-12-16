@@ -149,3 +149,4 @@
 - [Dashboard UI redesign, Design D](dashboard-ui-redesign-design-d.md) — ⭐ for the 2026-12-07 investor presentation on…
 - [Ask push needs before approval](ask-before-approval-in-ai-questions.md) — ⚠️ FEEDBACK 2026-12-09: missing facts asked in AI questions before approval, learned; Try again only for transient errors
 - [Video upload to R2](video-upload-r2-workflow.md) — ⚠️ HARD RULE 2026-12-10: video never in git; curl upload to R2 bucket, verify, link storage.voiceaccountant.com; keys only in env vars
+- [Team access owner decisions](team-access-owner-decisions.md) — 2026-12-16: primary owner, no admin-set passwords, Owner/Manager/Accountant/Read-only, client workspace roles; build not started
