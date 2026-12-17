@@ -1,12 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Accounting/V2/ApprovedLikeBefore.php",
-    "app/Accounting/V2/PushReadiness.php",
-    "tests/Feature/AccountingV2/PushReadinessTest.php",
-    "tests/Feature/AccountingV2/ProvisionalInvoiceTest.php",
-    "docs/APPROVED-LIKE-BEFORE-2026-12-17.md"
-  ],
-  "updated_at": "2026-12-17T18:40:21Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-17T18:40:36Z"
 }
