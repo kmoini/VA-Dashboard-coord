@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "app/Services/ImpersonationService.php"
+    "app/Services/ImpersonationService.php",
+    "database/migrations/2026_12_31_200001_add_primary_owner_to_accountant_accounts.php"
   ],
-  "updated_at": "2026-12-17T00:38:22Z"
+  "updated_at": "2026-12-17T00:38:26Z"
 }
