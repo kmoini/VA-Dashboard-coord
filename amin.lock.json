@@ -10,7 +10,8 @@
     "app/Support/Security/TeamAccess/AccessMap.php",
     "app/Services/Auth/LastSignIn.php",
     "app/Providers/AppServiceProvider.php",
-    "app/Models/User.php"
+    "app/Models/User.php",
+    "app/Http/Controllers/Api/V1/AuthTokenController.php"
   ],
-  "updated_at": "2026-12-17T02:42:29Z"
+  "updated_at": "2026-12-17T02:42:40Z"
 }
