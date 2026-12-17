@@ -1,6 +1,8 @@
 {
   "owner": "Amin",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-17T01:00:26Z"
+  "status": "active",
+  "locked_files": [
+    "app/Services/Assistant/Tools/Team/TeamAct.php"
+  ],
+  "updated_at": "2026-12-17T01:03:09Z"
 }
