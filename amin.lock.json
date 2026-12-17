@@ -12,7 +12,8 @@
     "app/Providers/AppServiceProvider.php",
     "app/Models/User.php",
     "app/Http/Controllers/Api/V1/AuthTokenController.php",
-    "app/Support/Onboarding.php"
+    "app/Support/Onboarding.php",
+    "database/migrations/2026_12_31_500001_rename_role_display_names.php"
   ],
-  "updated_at": "2026-12-17T02:42:53Z"
+  "updated_at": "2026-12-17T02:44:02Z"
 }
