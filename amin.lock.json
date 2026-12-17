@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Models/User.php",
     "app/Http/Middleware/EnforceClientReadOnly.php",
-    "bootstrap/app.php"
+    "bootstrap/app.php",
+    "routes/api-v1.php"
   ],
-  "updated_at": "2026-12-17T01:22:05Z"
+  "updated_at": "2026-12-17T01:22:13Z"
 }
