@@ -5,7 +5,8 @@
     "app/Services/Assistant/Tools/Team/TeamAct.php",
     "tests/Feature/ChatTools/RoleParityTest.php",
     "tests/Feature/Auth/TeamAccessTest.php",
-    "tests/Feature/Auth/RoleCeilingTest.php"
+    "tests/Feature/Auth/RoleCeilingTest.php",
+    "tests/Feature/Auth/TeamInvitationTest.php"
   ],
-  "updated_at": "2026-12-17T01:04:28Z"
+  "updated_at": "2026-12-17T01:04:36Z"
 }
