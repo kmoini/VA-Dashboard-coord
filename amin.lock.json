@@ -15,7 +15,8 @@
     "app/Support/Onboarding.php",
     "database/migrations/2026_12_31_500001_rename_role_display_names.php",
     "tests/Feature/Auth/AccessMapTest.php",
-    "resources/js/utils/roleNames.js"
+    "resources/js/utils/roleNames.js",
+    "resources/js/Components/Team/TeamParts.jsx"
   ],
-  "updated_at": "2026-12-17T02:45:41Z"
+  "updated_at": "2026-12-17T02:46:29Z"
 }
