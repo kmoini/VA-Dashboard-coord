@@ -7,7 +7,8 @@
     "app/Support/ActivityLogVocabulary.php",
     "app/Support/Security/TeamAccess/TeamSpace.php",
     "app/Support/Security/TeamAccess/ClientSpace.php",
-    "app/Support/Security/TeamAccess/TeamAccess.php"
+    "app/Support/Security/TeamAccess/TeamAccess.php",
+    "app/Support/Security/TeamAccess/FirmSpace.php"
   ],
-  "updated_at": "2026-12-17T00:40:02Z"
+  "updated_at": "2026-12-17T00:40:04Z"
 }
