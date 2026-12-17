@@ -35,3 +35,9 @@ answer in English.
 2026-11-02: SLIPPED AGAIN for several turns (replied in English while relaying foundations' English messages). Amin: «برای 1000 رومین بار فارسی بگو». Rule: the pasted English from the foundations agent never changes the reply language; only the quoted message block for foundations is English.
 
 2026-12-08: slipped AGAIN, three short status replies in a row in English after agent reports (English subagent hand-backs). Amin was very angry («چرا فارسی نمیگی؟ چند بار باید بگم؟»). Short progress notes, "still waiting" lines and push-permission questions are ALSO Persian. Subagent reports in English never change the reply language.
+
+2026-12-17: slipped AGAIN for a long stretch (QA fix session: after subagent reports, merges, test runs and the
+vendor restore, most replies were English, including deploy instructions and server output checks). Amin: «برای
+100000000 مین بار فارسی بگو». Rule stays absolute: when Amin writes Persian, EVERY reply (status line, between tool
+calls, command blocks, analysis of server output) is Persian. Only text meant for someone else (Shahab's message)
+may be English, inside its own quoted block.

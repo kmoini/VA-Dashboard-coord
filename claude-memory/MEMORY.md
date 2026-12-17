@@ -150,3 +150,5 @@
 - [Ask push needs before approval](ask-before-approval-in-ai-questions.md) — ⚠️ FEEDBACK 2026-12-09: missing facts asked in AI questions before approval, learned; Try again only for transient errors
 - [Video upload to R2](video-upload-r2-workflow.md) — ⚠️ HARD RULE 2026-12-10: video never in git; curl upload to R2 bucket, verify, link storage.voiceaccountant.com; keys only in env vars
 - [Team access owner decisions](team-access-owner-decisions.md) — 2026-12-16: primary owner, no admin-set passwords, Owner/Manager/Accountant/Read-only, client workspace roles; build not started
+- [Worktree tests load main-tree code](worktree-tests-load-main-tree-code.md) — ⚠️ 2026-12-16: vendor junction makes tests run the main tree's app code; use a prepend bootstrap
+- [Dry run, then stop before --apply](dry-run-then-stop-before-apply.md) — ⚠️ FEEDBACK 2026-12-17: never a dry run and its --apply in one block; 85 real vendors were wrongly deleted (undone)
