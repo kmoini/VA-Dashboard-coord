@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "app/Http/Middleware/ResolveTenant.php"
+    "app/Http/Middleware/ResolveTenant.php",
+    "app/Services/ImpersonationService.php"
   ],
-  "updated_at": "2026-12-17T01:26:30Z"
+  "updated_at": "2026-12-17T01:26:39Z"
 }
