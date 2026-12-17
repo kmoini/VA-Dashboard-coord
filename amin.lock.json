@@ -1,17 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Services/ImpersonationService.php",
-    "database/migrations/2026_12_31_200001_add_primary_owner_to_accountant_accounts.php",
-    "app/Support/ActivityLogVocabulary.php",
-    "app/Support/Security/TeamAccess/TeamSpace.php",
-    "app/Support/Security/TeamAccess/ClientSpace.php",
-    "app/Support/Security/TeamAccess/TeamAccess.php",
-    "app/Support/Security/TeamAccess/FirmSpace.php",
-    "app/Services/Auth/StepUp.php",
-    "app/Http/Controllers/PlatformImpersonationController.php",
-    "app/Http/Controllers/SettingsController.php"
-  ],
-  "updated_at": "2026-12-17T00:43:46Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-17T00:59:44Z"
 }
