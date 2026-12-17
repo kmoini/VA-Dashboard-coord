@@ -19,7 +19,8 @@
     "resources/js/Components/Team/TeamParts.jsx",
     "resources/js/Components/Team/FirmTeamPanel.jsx",
     "resources/js/Components/EditMemberModal.jsx",
-    "resources/js/Components/Team/ClientTeamPanel.jsx"
+    "resources/js/Components/Team/ClientTeamPanel.jsx",
+    "tests/Feature/Auth/TeamPagesTest.php"
   ],
-  "updated_at": "2026-12-17T02:50:04Z"
+  "updated_at": "2026-12-17T02:59:51Z"
 }
