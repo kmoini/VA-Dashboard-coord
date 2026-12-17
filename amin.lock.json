@@ -1,8 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Console/Commands/V2MeasureApprovalLearning.php"
-  ],
-  "updated_at": "2026-12-17T17:03:48Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-17T17:06:04Z"
 }
