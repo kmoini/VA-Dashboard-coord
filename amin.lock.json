@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/Assistant/Tools/Team/TeamAct.php",
-    "tests/Feature/ChatTools/RoleParityTest.php"
+    "tests/Feature/ChatTools/RoleParityTest.php",
+    "tests/Feature/Auth/TeamAccessTest.php"
   ],
-  "updated_at": "2026-12-17T01:03:25Z"
+  "updated_at": "2026-12-17T01:03:42Z"
 }
