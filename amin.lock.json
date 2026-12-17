@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "app/Accounting/V2/DuplicateOfApproved.php"
+    "app/Accounting/V2/DuplicateOfApproved.php",
+    "docs/DUPLICATE-OF-APPROVED-2026-12-17.md"
   ],
-  "updated_at": "2026-12-17T20:06:55Z"
+  "updated_at": "2026-12-17T20:09:40Z"
 }
