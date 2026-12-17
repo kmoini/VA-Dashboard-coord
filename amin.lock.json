@@ -1,26 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Support/Security/TeamAccess/RoleNames.php",
-    "app/Support/Security/TeamAccess/ClientSpace.php",
-    "app/Support/Security/RoleCeiling.php",
-    "app/Http/Controllers/SettingsController.php",
-    "app/Services/Team/TeamInvitations.php",
-    "app/Support/Security/TeamAccess/AccessMap.php",
-    "app/Services/Auth/LastSignIn.php",
-    "app/Providers/AppServiceProvider.php",
-    "app/Models/User.php",
-    "app/Http/Controllers/Api/V1/AuthTokenController.php",
-    "app/Support/Onboarding.php",
-    "database/migrations/2026_12_31_500001_rename_role_display_names.php",
-    "tests/Feature/Auth/AccessMapTest.php",
-    "resources/js/utils/roleNames.js",
-    "resources/js/Components/Team/TeamParts.jsx",
-    "resources/js/Components/Team/FirmTeamPanel.jsx",
-    "resources/js/Components/EditMemberModal.jsx",
-    "resources/js/Components/Team/ClientTeamPanel.jsx",
-    "tests/Feature/Auth/TeamPagesTest.php"
-  ],
-  "updated_at": "2026-12-17T02:59:51Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-17T03:27:09Z"
 }
