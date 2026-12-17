@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Assistant/Tools/Team/TeamAct.php",
     "tests/Feature/ChatTools/RoleParityTest.php",
-    "tests/Feature/Auth/TeamAccessTest.php"
+    "tests/Feature/Auth/TeamAccessTest.php",
+    "tests/Feature/Auth/RoleCeilingTest.php"
   ],
-  "updated_at": "2026-12-17T01:03:50Z"
+  "updated_at": "2026-12-17T01:04:19Z"
 }
