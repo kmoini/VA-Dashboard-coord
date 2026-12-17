@@ -14,7 +14,8 @@
     "app/Http/Controllers/Api/V1/AuthTokenController.php",
     "app/Support/Onboarding.php",
     "database/migrations/2026_12_31_500001_rename_role_display_names.php",
-    "tests/Feature/Auth/AccessMapTest.php"
+    "tests/Feature/Auth/AccessMapTest.php",
+    "resources/js/utils/roleNames.js"
   ],
-  "updated_at": "2026-12-17T02:44:55Z"
+  "updated_at": "2026-12-17T02:45:30Z"
 }
