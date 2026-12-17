@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Http/Controllers/ClientDashboardAccessController.php",
     "app/Http/Controllers/ClientPortalController.php",
-    "app/Support/Security/SupportAccess/BlockedActions.php"
+    "app/Support/Security/SupportAccess/BlockedActions.php",
+    "app/Services/Assistant/Tools/WebAction.php"
   ],
-  "updated_at": "2026-12-17T01:24:58Z"
+  "updated_at": "2026-12-17T01:25:20Z"
 }
