@@ -1,8 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "tests/Feature/UiRedesign/SearchIndexCompleteTest.php"
-  ],
-  "updated_at": "2026-12-17T01:12:28Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-17T01:14:31Z"
 }
