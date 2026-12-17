@@ -6,7 +6,8 @@
     "app/Support/Security/TeamAccess/ClientSpace.php",
     "app/Support/Security/RoleCeiling.php",
     "app/Http/Controllers/SettingsController.php",
-    "app/Services/Team/TeamInvitations.php"
+    "app/Services/Team/TeamInvitations.php",
+    "app/Support/Security/TeamAccess/AccessMap.php"
   ],
-  "updated_at": "2026-12-17T02:40:08Z"
+  "updated_at": "2026-12-17T02:41:00Z"
 }
