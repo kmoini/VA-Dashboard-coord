@@ -6,7 +6,8 @@
     "app/Http/Controllers/ClientPortalController.php",
     "app/Support/Security/SupportAccess/BlockedActions.php",
     "app/Services/Assistant/Tools/WebAction.php",
-    "app/Services/Assistant/Tools/ChatToolExecutor.php"
+    "app/Services/Assistant/Tools/ChatToolExecutor.php",
+    "routes/web.php"
   ],
-  "updated_at": "2026-12-17T01:25:59Z"
+  "updated_at": "2026-12-17T01:26:11Z"
 }
