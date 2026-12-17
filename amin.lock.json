@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Accounting/V2/ApprovedLikeBefore.php",
     "app/Accounting/V2/PushReadiness.php",
-    "tests/Feature/AccountingV2/PushReadinessTest.php"
+    "tests/Feature/AccountingV2/PushReadinessTest.php",
+    "tests/Feature/AccountingV2/ProvisionalInvoiceTest.php"
   ],
-  "updated_at": "2026-12-17T18:37:37Z"
+  "updated_at": "2026-12-17T18:38:50Z"
 }
