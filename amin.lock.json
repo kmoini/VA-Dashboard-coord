@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Http/Controllers/ClientDashboardAccessController.php",
-    "app/Http/Controllers/ClientPortalController.php"
+    "app/Http/Controllers/ClientPortalController.php",
+    "app/Support/Security/SupportAccess/BlockedActions.php"
   ],
-  "updated_at": "2026-12-17T01:23:42Z"
+  "updated_at": "2026-12-17T01:24:46Z"
 }
