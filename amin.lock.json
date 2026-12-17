@@ -1,6 +1,8 @@
 {
   "owner": "Amin",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-17T01:15:56Z"
+  "status": "active",
+  "locked_files": [
+    "app/Support/Security/TeamAccess/ClientRoleBackfill.php"
+  ],
+  "updated_at": "2026-12-17T01:19:48Z"
 }
