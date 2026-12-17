@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "app/Services/Assistant/Tools/Team/TeamAct.php"
+    "app/Services/Assistant/Tools/Team/TeamAct.php",
+    "tests/Feature/ChatTools/RoleParityTest.php"
   ],
-  "updated_at": "2026-12-17T01:03:09Z"
+  "updated_at": "2026-12-17T01:03:25Z"
 }
