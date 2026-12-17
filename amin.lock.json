@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "app/Accounting/V2/ApprovedLikeBefore.php"
+    "app/Accounting/V2/ApprovedLikeBefore.php",
+    "app/Accounting/V2/PushReadiness.php"
   ],
-  "updated_at": "2026-12-17T18:35:16Z"
+  "updated_at": "2026-12-17T18:35:31Z"
 }
