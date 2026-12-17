@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/ImpersonationService.php",
     "database/migrations/2026_12_31_200001_add_primary_owner_to_accountant_accounts.php",
-    "app/Support/ActivityLogVocabulary.php"
+    "app/Support/ActivityLogVocabulary.php",
+    "app/Support/Security/TeamAccess/TeamSpace.php"
   ],
-  "updated_at": "2026-12-17T00:39:16Z"
+  "updated_at": "2026-12-17T00:39:17Z"
 }
