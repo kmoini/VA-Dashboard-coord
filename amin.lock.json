@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Support/Security/TeamAccess/RoleNames.php",
     "app/Support/Security/TeamAccess/ClientSpace.php",
-    "app/Support/Security/RoleCeiling.php"
+    "app/Support/Security/RoleCeiling.php",
+    "app/Http/Controllers/SettingsController.php"
   ],
-  "updated_at": "2026-12-17T02:38:47Z"
+  "updated_at": "2026-12-17T02:39:05Z"
 }
