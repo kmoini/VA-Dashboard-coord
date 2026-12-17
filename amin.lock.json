@@ -18,7 +18,8 @@
     "resources/js/utils/roleNames.js",
     "resources/js/Components/Team/TeamParts.jsx",
     "resources/js/Components/Team/FirmTeamPanel.jsx",
-    "resources/js/Components/EditMemberModal.jsx"
+    "resources/js/Components/EditMemberModal.jsx",
+    "resources/js/Components/Team/ClientTeamPanel.jsx"
   ],
-  "updated_at": "2026-12-17T02:48:54Z"
+  "updated_at": "2026-12-17T02:50:04Z"
 }
