@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "app/Support/Security/TeamAccess/ClientRoleBackfill.php"
+    "app/Support/Security/TeamAccess/ClientRoleBackfill.php",
+    "database/migrations/2026_12_31_300001_add_client_roles.php"
   ],
-  "updated_at": "2026-12-17T01:19:48Z"
+  "updated_at": "2026-12-17T01:19:56Z"
 }
