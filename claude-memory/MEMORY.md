@@ -152,3 +152,5 @@
 - [Team access owner decisions](team-access-owner-decisions.md) — 2026-12-16: primary owner, no admin-set passwords, Owner/Manager/Accountant/Read-only, client workspace roles; build not started
 - [Worktree tests load main-tree code](worktree-tests-load-main-tree-code.md) — ⚠️ 2026-12-16: vendor junction makes tests run the main tree's app code; use a prepend bootstrap
 - [Dry run, then stop before --apply](dry-run-then-stop-before-apply.md) — ⚠️ FEEDBACK 2026-12-17: never a dry run and its --apply in one block; 85 real vendors were wrongly deleted (undone)
+- [Assistant does every task end to end](assistant-end-to-end-tasks-plan.md) — ⭐ 2026-12-17 owner direction: manual path, confirm only where needed, always show the filled form, offer next step; phases 1+2 LIVE-pending at checkpoint-705, awaiting Amin live test
+- [Real account: actions left to the accountant](real-account-actions-left-to-accountant.md) — ⚠️ FEEDBACK 2026-12-17: Amin never clicks merges/fixes on Axle Corp real books; rule in code + read-only preview, accountant acts
