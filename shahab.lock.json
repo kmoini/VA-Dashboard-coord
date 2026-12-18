@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-17T23:28:39Z"
+  "status": "active",
+  "locked_files": [
+    "docs/SECURITY-ASSURANCE-PLAN-2026-12.md"
+  ],
+  "updated_at": "2026-12-18T00:05:40Z"
 }
