@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/Voice/InboundPhrases.php",
-    "app/Services/Voice/TransientAssistantBuilder.php"
+    "app/Services/Voice/TransientAssistantBuilder.php",
+    "tests/Feature/Voice/InboundCallTest.php"
   ],
-  "updated_at": "2026-12-19T20:38:13Z"
+  "updated_at": "2026-12-19T20:38:44Z"
 }
