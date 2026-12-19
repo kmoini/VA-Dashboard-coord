@@ -41,3 +41,9 @@ vendor restore, most replies were English, including deploy instructions and ser
 100000000 مین بار فارسی بگو». Rule stays absolute: when Amin writes Persian, EVERY reply (status line, between tool
 calls, command blocks, analysis of server output) is Persian. Only text meant for someone else (Shahab's message)
 may be English, inside its own quoted block.
+
+**Slipped twice on 2026-12-18** (two whole replies in English after deploy checks). Amin called it
+stealing his tokens, because every English reply has to be repeated in Persian. Before sending ANY final
+message: check that its sentences are Persian. Status lines between tool calls too.
+
+2026-12-18 (third slip): the cp-709 push report (server commands + test steps) went out in English. Amin: «من به چه زبانی بگم تا بفهمی فارسی باید جواب بدی؟». The slip comes after long tool chains and in push/deploy reports: write every final message in Persian FIRST, commands in code blocks only.
