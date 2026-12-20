@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-20T03:07:48Z"
+  "status": "active",
+  "locked_files": [
+    "app/Services/Voice/TransientAssistantBuilder.php"
+  ],
+  "updated_at": "2026-12-20T03:17:36Z"
 }
