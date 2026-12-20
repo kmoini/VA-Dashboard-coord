@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Http/Controllers/Voice/VoiceLlmController.php",
     "app/Services/Voice/InboundSession.php",
-    "app/Services/Voice/InboundPhrases.php"
+    "app/Services/Voice/InboundPhrases.php",
+    "tests/Feature/Voice/InboundCallTest.php"
   ],
-  "updated_at": "2026-12-20T02:11:56Z"
+  "updated_at": "2026-12-20T02:12:56Z"
 }
