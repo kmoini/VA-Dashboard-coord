@@ -1,11 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Voice/SpeechText.php",
-    "tests/Unit/Voice/SpeechTextTest.php",
-    "tests/Feature/Knowledge/PhoneTurnTest.php",
-    "app/Http/Controllers/Voice/VoiceLlmController.php"
-  ],
-  "updated_at": "2026-12-20T03:02:08Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-20T03:04:22Z"
 }
