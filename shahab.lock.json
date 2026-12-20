@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-20T01:12:04Z"
+  "status": "active",
+  "locked_files": [
+    "docs/OWNER-QUESTIONS-VOICE-FLOW-PLAN-2026-12-19.md"
+  ],
+  "updated_at": "2026-12-20T01:22:56Z"
 }
