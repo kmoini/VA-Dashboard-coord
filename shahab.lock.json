@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/Voice/SpeechText.php",
-    "tests/Unit/Voice/SpeechTextTest.php"
+    "tests/Unit/Voice/SpeechTextTest.php",
+    "tests/Feature/Knowledge/PhoneTurnTest.php"
   ],
-  "updated_at": "2026-12-20T02:54:39Z"
+  "updated_at": "2026-12-20T03:00:45Z"
 }
