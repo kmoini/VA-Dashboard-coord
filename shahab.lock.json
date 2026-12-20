@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-20T02:41:58Z"
+  "status": "active",
+  "locked_files": [
+    "app/Services/Voice/SpeechText.php"
+  ],
+  "updated_at": "2026-12-20T02:52:37Z"
 }
