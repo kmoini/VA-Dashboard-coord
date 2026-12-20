@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Voice/TransientAssistantBuilder.php"
+    "app/Services/Voice/TransientAssistantBuilder.php",
+    "tests/Feature/Voice/InboundCallTest.php"
   ],
-  "updated_at": "2026-12-20T03:17:36Z"
+  "updated_at": "2026-12-20T03:17:45Z"
 }
