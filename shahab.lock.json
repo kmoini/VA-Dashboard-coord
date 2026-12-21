@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Support/FirmClock.php"
+    "app/Support/FirmClock.php",
+    "tests/Feature/Voice/FirmClockTest.php"
   ],
-  "updated_at": "2026-12-21T22:49:51Z"
+  "updated_at": "2026-12-21T22:50:51Z"
 }
