@@ -1,8 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "docs/RULES-AND-MEMORY-ORDER-2026-12-22.md"
-  ],
-  "updated_at": "2026-12-22T20:00:38Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-22T20:12:18Z"
 }
