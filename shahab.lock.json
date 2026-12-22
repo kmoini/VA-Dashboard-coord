@@ -7,7 +7,8 @@
     "app/Cheques/AssistantCheques.php",
     "app/Services/Assistant/TransactionDraftQuestion.php",
     "app/Services/Voice/ScopedAssistantTurn.php",
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "tests/Feature/Voice/CallNamesAndPlacesTest.php"
   ],
-  "updated_at": "2026-12-22T23:13:23Z"
+  "updated_at": "2026-12-22T23:15:39Z"
 }
