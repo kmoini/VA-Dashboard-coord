@@ -12,7 +12,8 @@
     "tests/Feature/Voice/HearingTest.php",
     "tests/Feature/Voice/MultilingualCallTest.php",
     "tests/Feature/Voice/InboundTurnTest.php",
-    "docs/VOICE-MULTILINGUAL-CALLS.md"
+    "docs/VOICE-MULTILINGUAL-CALLS.md",
+    "docs/ops/progress/voiceaccountant-ai-phone.md"
   ],
-  "updated_at": "2026-12-22T02:22:28Z"
+  "updated_at": "2026-12-22T02:22:33Z"
 }
