@@ -5,7 +5,8 @@
     "app/Support/SpokenPlace.php",
     "app/Support/SpokenName.php",
     "app/Cheques/AssistantCheques.php",
-    "app/Services/Assistant/TransactionDraftQuestion.php"
+    "app/Services/Assistant/TransactionDraftQuestion.php",
+    "app/Services/Voice/ScopedAssistantTurn.php"
   ],
-  "updated_at": "2026-12-22T23:10:22Z"
+  "updated_at": "2026-12-22T23:11:03Z"
 }
