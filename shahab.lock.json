@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "app/Http/Controllers/Voice/VoiceLlmController.php"
   ],
-  "updated_at": "2026-12-22T15:10:11Z"
+  "updated_at": "2026-12-22T15:10:18Z"
 }
