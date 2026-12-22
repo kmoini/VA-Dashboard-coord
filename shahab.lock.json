@@ -10,7 +10,8 @@
     "tests/Feature/Voice/MultilingualCallTest.php",
     "tests/Unit/Voice/SpeechTextTest.php",
     "tests/Feature/Cheques/VoiceChequeFormTest.php",
-    "docs/VOICE-MULTILINGUAL-CALLS.md"
+    "docs/VOICE-MULTILINGUAL-CALLS.md",
+    "docs/ops/progress/voiceaccountant-ai-phone.md"
   ],
-  "updated_at": "2026-12-22T02:50:48Z"
+  "updated_at": "2026-12-22T02:50:53Z"
 }
