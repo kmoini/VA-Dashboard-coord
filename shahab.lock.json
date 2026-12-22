@@ -9,7 +9,8 @@
     "app/Http/Controllers/Voice/VoiceLlmController.php",
     "tests/Unit/Voice/SpeechTextTest.php",
     "tests/Feature/Voice/VoiceAssistantAndTokenTest.php",
-    "tests/Feature/Voice/HearingTest.php"
+    "tests/Feature/Voice/HearingTest.php",
+    "tests/Feature/Voice/MultilingualCallTest.php"
   ],
-  "updated_at": "2026-12-22T02:14:14Z"
+  "updated_at": "2026-12-22T02:14:52Z"
 }
