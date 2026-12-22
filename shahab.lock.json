@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Support/SpokenPlace.php"
+    "app/Support/SpokenPlace.php",
+    "app/Support/SpokenName.php"
   ],
-  "updated_at": "2026-12-22T23:08:20Z"
+  "updated_at": "2026-12-22T23:09:21Z"
 }
