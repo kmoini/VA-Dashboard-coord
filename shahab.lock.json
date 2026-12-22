@@ -11,7 +11,8 @@
     "tests/Feature/Voice/CallNamesAndPlacesTest.php",
     "tests/Unit/Support/SpokenPlaceTest.php",
     "tests/Unit/Support/SpokenNameSpelledTest.php",
-    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md"
+    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md",
+    "docs/assistant-names-memory-tokens-2026-12-15.md"
   ],
-  "updated_at": "2026-12-22T23:20:28Z"
+  "updated_at": "2026-12-22T23:20:34Z"
 }
