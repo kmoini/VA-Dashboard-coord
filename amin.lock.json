@@ -4,7 +4,8 @@
   "locked_files": [
     "tests/Unit/Services/PaddleOcrRejectedOutcomeTest.php",
     "tests/Feature/AccountingV2/DuplicateSettlementPairTest.php",
-    "tests/Feature/AccountingV2/MissingPartyQuestionsTest.php"
+    "tests/Feature/AccountingV2/MissingPartyQuestionsTest.php",
+    "tests/Feature/AccountingV2/RecurringTwiceExemptionsTest.php"
   ],
-  "updated_at": "2026-12-23T17:09:46Z"
+  "updated_at": "2026-12-23T17:09:59Z"
 }
