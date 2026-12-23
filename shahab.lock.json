@@ -1,11 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Voice/CallAbilities.php",
-    "app/Services/AiAssistantService.php",
-    "tests/Feature/Voice/CallAbilitiesTest.php",
-    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md"
-  ],
-  "updated_at": "2026-12-23T05:13:54Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T05:15:09Z"
 }
