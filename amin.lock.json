@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Accounting/V2/ReviewReason.php",
     "app/Console/Commands/V2MeasureQuestions.php",
-    "resources/js/Components/TransactionsTable.jsx"
+    "resources/js/Components/TransactionsTable.jsx",
+    "app/Services/Documents/PaddleOcrClient.php"
   ],
-  "updated_at": "2026-12-23T17:02:10Z"
+  "updated_at": "2026-12-23T17:02:12Z"
 }
