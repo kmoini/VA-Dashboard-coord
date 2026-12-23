@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/Voice/InboundSession.php",
-    "tests/Feature/Voice/InboundTurnTest.php"
+    "tests/Feature/Voice/InboundTurnTest.php",
+    "tests/Feature/Voice/InboundCallTest.php"
   ],
-  "updated_at": "2026-12-23T00:53:21Z"
+  "updated_at": "2026-12-23T00:54:00Z"
 }
