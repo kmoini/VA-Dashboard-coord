@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/AiAssistantService.php",
     "app/Services/Voice/Forms/ChequeVoiceForm.php",
-    "app/Services/Voice/InboundPhrases.php"
+    "app/Services/Voice/InboundPhrases.php",
+    "tests/Feature/Voice/MultilingualCallTest.php"
   ],
-  "updated_at": "2026-12-23T04:54:19Z"
+  "updated_at": "2026-12-23T04:54:53Z"
 }
