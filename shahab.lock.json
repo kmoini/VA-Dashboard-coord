@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-23T21:26:01Z"
+  "status": "active",
+  "locked_files": [
+    "app/Services/Voice/Memory/VoiceMemory.php"
+  ],
+  "updated_at": "2026-12-23T21:29:10Z"
 }
