@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Voice/CallAbilities.php"
+    "app/Services/Voice/CallAbilities.php",
+    "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2026-12-23T05:10:09Z"
+  "updated_at": "2026-12-23T05:10:14Z"
 }
