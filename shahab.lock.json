@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Voice/Forms/ChequeVoiceForm.php",
     "app/Cheques/ChequeService.php",
-    "app/Services/Voice/Forms/VoiceForms.php"
+    "app/Services/Voice/Forms/VoiceForms.php",
+    "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2026-12-23T16:57:26Z"
+  "updated_at": "2026-12-23T16:59:31Z"
 }
