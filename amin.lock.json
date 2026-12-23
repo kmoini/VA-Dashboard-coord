@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "app/Accounting/V2/ReviewReason.php"
+    "app/Accounting/V2/ReviewReason.php",
+    "app/Console/Commands/V2MeasureQuestions.php"
   ],
-  "updated_at": "2026-12-23T16:59:33Z"
+  "updated_at": "2026-12-23T17:01:22Z"
 }
