@@ -7,7 +7,8 @@
     "app/Services/Voice/InboundSession.php",
     "app/Services/Voice/InboundPhrases.php",
     "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php",
-    "tests/Feature/Knowledge/PhoneTurnTest.php"
+    "tests/Feature/Knowledge/PhoneTurnTest.php",
+    "tests/Feature/Voice/InboundTurnTest.php"
   ],
-  "updated_at": "2026-12-23T21:34:05Z"
+  "updated_at": "2026-12-23T21:34:13Z"
 }
