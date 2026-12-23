@@ -1,12 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Accounting/V2/ReviewReason.php",
-    "app/Console/Commands/V2MeasureQuestions.php",
-    "resources/js/Components/TransactionsTable.jsx",
-    "app/Services/Documents/PaddleOcrClient.php",
-    "app/Services/Documents/OcrReread.php"
-  ],
-  "updated_at": "2026-12-23T17:03:04Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T17:03:14Z"
 }
