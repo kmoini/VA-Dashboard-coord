@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Knowledge/SpokenConfirmation.php"
+    "app/Services/Knowledge/SpokenConfirmation.php",
+    "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2026-12-23T03:40:29Z"
+  "updated_at": "2026-12-23T03:40:34Z"
 }
