@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "tests/Feature/Knowledge/TmpQa1223ClaimTest.php"
+    "tests/Feature/Knowledge/TmpQa1223ClaimTest.php",
+    "app/Services/Assistant/FalseClaims.php"
   ],
-  "updated_at": "2026-12-23T19:12:30Z"
+  "updated_at": "2026-12-23T19:13:58Z"
 }
