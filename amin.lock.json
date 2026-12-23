@@ -5,5 +5,5 @@
     "app/Services/Books/BankLineConfirmer.php",
     "app/Services/Gemini/DocumentAiIngestService.php"
   ],
-  "updated_at": "2026-12-23T17:03:40Z"
+  "updated_at": "2026-12-23T17:03:45Z"
 }
