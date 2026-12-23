@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Voice/ScopedAssistantTurn.php"
+    "app/Services/Voice/ScopedAssistantTurn.php",
+    "app/Services/Voice/Forms/VoiceForms.php"
   ],
-  "updated_at": "2026-12-23T20:02:37Z"
+  "updated_at": "2026-12-23T20:02:43Z"
 }
