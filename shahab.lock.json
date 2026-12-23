@@ -6,7 +6,8 @@
     "app/Services/AiAssistantService.php",
     "app/Services/Voice/InboundSession.php",
     "app/Services/Voice/InboundPhrases.php",
-    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php"
+    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php",
+    "tests/Feature/Knowledge/PhoneTurnTest.php"
   ],
-  "updated_at": "2026-12-23T21:32:56Z"
+  "updated_at": "2026-12-23T21:34:05Z"
 }
