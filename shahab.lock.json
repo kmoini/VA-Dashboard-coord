@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "resources/js/Pages/Cheques/Index.jsx"
+    "resources/js/Pages/Cheques/Index.jsx",
+    "resources/js/Pages/Cheques/IndexD.jsx"
   ],
-  "updated_at": "2026-12-23T04:11:15Z"
+  "updated_at": "2026-12-23T04:11:25Z"
 }
