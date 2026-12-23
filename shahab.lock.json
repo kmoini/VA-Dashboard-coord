@@ -1,12 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Cheques/ChequeService.php",
-    "app/Services/Voice/Forms/ChequeRequestChange.php",
-    "app/Services/Voice/InboundPhrases.php",
-    "app/Services/AiAssistantService.php",
-    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php"
-  ],
-  "updated_at": "2026-12-23T19:30:27Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T19:31:26Z"
 }
