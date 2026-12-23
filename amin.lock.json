@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Books/BankLineConfirmer.php",
     "app/Services/Gemini/DocumentAiIngestService.php",
-    "tests/Feature/AccountingV2/MeasureQuestionsCausesTest.php"
+    "tests/Feature/AccountingV2/MeasureQuestionsCausesTest.php",
+    "app/Accounting/V2/Ar/DepositSlipRepresenter.php"
   ],
-  "updated_at": "2026-12-23T17:03:56Z"
+  "updated_at": "2026-12-23T17:04:06Z"
 }
