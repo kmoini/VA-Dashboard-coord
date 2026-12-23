@@ -1,8 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "docs/qa/live-run/PROMPT-2026-12-23-NEXT.md"
-  ],
-  "updated_at": "2026-12-23T20:57:16Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T20:57:40Z"
 }
