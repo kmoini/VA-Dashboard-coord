@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Cheques/AssistantCheques.php",
     "app/Services/Voice/Memory/ChequeStatus.php",
-    "app/Services/Knowledge/SpokenConfirmation.php"
+    "app/Services/Knowledge/SpokenConfirmation.php",
+    "app/Services/Voice/Forms/ChequeVoiceForm.php"
   ],
-  "updated_at": "2026-12-23T04:32:07Z"
+  "updated_at": "2026-12-23T04:33:03Z"
 }
