@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Cheques/AssistantCheques.php",
-    "app/Services/Voice/Forms/ChequeVoiceForm.php"
+    "app/Services/Voice/Forms/ChequeVoiceForm.php",
+    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md"
   ],
-  "updated_at": "2026-12-23T02:59:45Z"
+  "updated_at": "2026-12-23T03:02:36Z"
 }
