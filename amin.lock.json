@@ -1,6 +1,8 @@
 {
   "owner": "Amin",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-23T17:08:20Z"
+  "status": "active",
+  "locked_files": [
+    "tests/Unit/Services/PaddleOcrRejectedOutcomeTest.php"
+  ],
+  "updated_at": "2026-12-23T17:08:41Z"
 }
