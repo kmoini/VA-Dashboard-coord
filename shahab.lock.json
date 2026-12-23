@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Cheques/ChequeService.php",
-    "app/Services/Voice/Forms/ChequeRequestChange.php"
+    "app/Services/Voice/Forms/ChequeRequestChange.php",
+    "app/Services/Voice/InboundPhrases.php"
   ],
-  "updated_at": "2026-12-23T19:28:30Z"
+  "updated_at": "2026-12-23T19:28:43Z"
 }
