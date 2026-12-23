@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-23T17:22:28Z"
+  "status": "active",
+  "locked_files": [
+    "app/Services/Voice/InboundSession.php"
+  ],
+  "updated_at": "2026-12-23T18:14:03Z"
 }
