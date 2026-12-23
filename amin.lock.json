@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "tests/Unit/Services/PaddleOcrRejectedOutcomeTest.php",
-    "tests/Feature/AccountingV2/DuplicateSettlementPairTest.php"
+    "tests/Feature/AccountingV2/DuplicateSettlementPairTest.php",
+    "tests/Feature/AccountingV2/MissingPartyQuestionsTest.php"
   ],
-  "updated_at": "2026-12-23T17:09:16Z"
+  "updated_at": "2026-12-23T17:09:46Z"
 }
