@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-23T19:19:08Z"
+  "status": "active",
+  "locked_files": [
+    "app/Cheques/ChequeService.php"
+  ],
+  "updated_at": "2026-12-23T19:26:30Z"
 }
