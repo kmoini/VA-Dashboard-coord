@@ -47,3 +47,6 @@ stealing his tokens, because every English reply has to be repeated in Persian. 
 message: check that its sentences are Persian. Status lines between tool calls too.
 
 2026-12-18 (third slip): the cp-709 push report (server commands + test steps) went out in English. Amin: «من به چه زبانی بگم تا بفهمی فارسی باید جواب بدی؟». The slip comes after long tool chains and in push/deploy reports: write every final message in Persian FIRST, commands in code blocks only.
+
+
+2026-12-21 slipped AGAIN: whole final report after a long build (record search) written in English; Amin wrote «فارسی». Before sending ANY message, check its language is Persian, especially the long end-of-task report.

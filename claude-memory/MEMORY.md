@@ -167,3 +167,5 @@
 - [R2 video upload workflow](reference_r2-video-upload.md) — video/large media goes to Cloudflare R2 (voiceaccountant-media, storage.voiceaccountant.com), never git; keys only in Windows user env vars R2_ACCESS_KEY_ID/R2_SECRET_ACCESS_KEY; upload+verify commands (2026-12-10).
 - [CPA contacts go in FUB with CPA tag](feedback_cpa-contacts-fub-tag.md) — every CPA outreach contact into Follow Up Boss tagged CPA from 2026-12-11; FUB key location unknown, ask first.
 - [GA4 setup state](project_ga4-setup-state.md) — G-W49DXLB392 done/open items (key events wait ~24h, filter still Testing, dashboard tag not pushed) (2026-12-11).
+- [Agents run on Opus](agents-run-on-opus.md) — 2026-12-22: main session Fable 5.2, every spawned agent `model: "opus"` (Opus 5.5)
+- [Subagents use Opus 5.5](feedback_subagents-use-opus.md) — ⚠️ FEEDBACK 2026-12-22: main session Fable 5.2, every Agent call gets model "opus"; no fork
