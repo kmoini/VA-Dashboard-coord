@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Cheques/AssistantCheques.php"
+    "app/Cheques/AssistantCheques.php",
+    "app/Services/Voice/Forms/ChequeVoiceForm.php"
   ],
-  "updated_at": "2026-12-23T02:38:09Z"
+  "updated_at": "2026-12-23T02:39:18Z"
 }
