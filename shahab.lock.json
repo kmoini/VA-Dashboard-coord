@@ -9,7 +9,8 @@
     "app/Services/Voice/Forms/VoiceForms.php",
     "app/Services/Knowledge/PendingVoiceActions.php",
     "app/Services/Voice/ScopedAssistantTurn.php",
-    "app/Services/Voice/Memory/VoiceMemory.php"
+    "app/Services/Voice/Memory/VoiceMemory.php",
+    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php"
   ],
-  "updated_at": "2026-12-23T04:34:48Z"
+  "updated_at": "2026-12-23T04:35:56Z"
 }
