@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Accounting/V2/FocusQuestions.php",
     "app/Accounting/V2/Patterns/RecurringResolver.php",
-    "tests/Feature/AccountingV2/MeasureQuestionsCausesTest.php"
+    "tests/Feature/AccountingV2/MeasureQuestionsCausesTest.php",
+    "app/Accounting/V2/FocusZone.php"
   ],
-  "updated_at": "2026-12-23T17:05:54Z"
+  "updated_at": "2026-12-23T17:06:00Z"
 }
