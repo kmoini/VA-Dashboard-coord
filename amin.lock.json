@@ -1,19 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Accounting/V2/FocusQuestions.php",
-    "app/Accounting/V2/Patterns/RecurringResolver.php",
-    "tests/Feature/AccountingV2/MeasureQuestionsCausesTest.php",
-    "app/Accounting/V2/FocusZone.php",
-    "app/Accounting/V2/QuestionCauses.php",
-    "tests/Feature/AccountingV2/ReadWithoutOcrStateTest.php",
-    "app/Accounting/V2/ReviewEvaluator.php",
-    "app/Accounting/V2/ReviewReason.php",
-    "app/Integrations/Providers/QuickBooks/QuickBooksEntityMapper.php",
-    "tests/Feature/AccountingV2/DateFromSlipAndBankLineTest.php",
-    "app/Accounting/V2/PushReadiness.php",
-    "tests/Feature/AccountingV2/OcrRereadQueueTest.php"
-  ],
-  "updated_at": "2026-12-23T17:08:12Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T17:08:20Z"
 }
