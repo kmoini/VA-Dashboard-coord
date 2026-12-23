@@ -7,7 +7,8 @@
     "app/Services/Knowledge/SpokenConfirmation.php",
     "app/Services/Voice/Forms/ChequeVoiceForm.php",
     "app/Services/Voice/Forms/VoiceForms.php",
-    "app/Services/Knowledge/PendingVoiceActions.php"
+    "app/Services/Knowledge/PendingVoiceActions.php",
+    "app/Services/Voice/ScopedAssistantTurn.php"
   ],
-  "updated_at": "2026-12-23T04:33:57Z"
+  "updated_at": "2026-12-23T04:34:10Z"
 }
