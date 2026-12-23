@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Voice/Memory/VoiceMemory.php",
     "app/Services/AiAssistantService.php",
-    "app/Services/Voice/InboundSession.php"
+    "app/Services/Voice/InboundSession.php",
+    "app/Services/Voice/InboundPhrases.php"
   ],
-  "updated_at": "2026-12-23T21:30:52Z"
+  "updated_at": "2026-12-23T21:31:45Z"
 }
