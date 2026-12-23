@@ -1,11 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Voice/InboundSession.php",
-    "tests/Feature/Voice/InboundTurnTest.php",
-    "tests/Feature/Voice/InboundCallTest.php",
-    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md"
-  ],
-  "updated_at": "2026-12-23T00:54:35Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T00:55:52Z"
 }
