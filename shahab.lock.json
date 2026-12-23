@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "app/Services/Voice/Forms/ChequeVoiceForm.php"
   ],
-  "updated_at": "2026-12-23T04:54:08Z"
+  "updated_at": "2026-12-23T04:54:13Z"
 }
