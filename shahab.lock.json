@@ -8,5 +8,5 @@
     "app/Services/AiAssistantService.php",
     "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php"
   ],
-  "updated_at": "2026-12-23T19:29:53Z"
+  "updated_at": "2026-12-23T19:30:27Z"
 }
