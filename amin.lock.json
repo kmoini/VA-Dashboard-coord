@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Accounting/V2/ReviewReason.php",
-    "app/Console/Commands/V2MeasureQuestions.php"
+    "app/Console/Commands/V2MeasureQuestions.php",
+    "resources/js/Components/TransactionsTable.jsx"
   ],
-  "updated_at": "2026-12-23T17:01:35Z"
+  "updated_at": "2026-12-23T17:01:41Z"
 }
