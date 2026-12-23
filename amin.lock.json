@@ -12,7 +12,8 @@
     "app/Accounting/V2/ReviewReason.php",
     "app/Integrations/Providers/QuickBooks/QuickBooksEntityMapper.php",
     "tests/Feature/AccountingV2/DateFromSlipAndBankLineTest.php",
-    "app/Accounting/V2/PushReadiness.php"
+    "app/Accounting/V2/PushReadiness.php",
+    "tests/Feature/AccountingV2/OcrRereadQueueTest.php"
   ],
-  "updated_at": "2026-12-23T17:08:00Z"
+  "updated_at": "2026-12-23T17:08:12Z"
 }
