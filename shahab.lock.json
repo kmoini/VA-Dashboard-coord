@@ -9,7 +9,8 @@
     "app/Cheques/ChequeService.php",
     "tests/Feature/Cheques/AssistantChequeEndToEndTest.php",
     "tests/Feature/Cheques/VoiceChequeFormTest.php",
-    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php"
+    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php",
+    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md"
   ],
-  "updated_at": "2026-12-23T04:15:44Z"
+  "updated_at": "2026-12-23T04:16:57Z"
 }
