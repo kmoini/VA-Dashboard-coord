@@ -4,7 +4,8 @@
   "locked_files": [
     "resources/js/Pages/Cheques/Index.jsx",
     "resources/js/Pages/Cheques/IndexD.jsx",
-    "app/Cheques/AssistantCheques.php"
+    "app/Cheques/AssistantCheques.php",
+    "app/Http/Controllers/ChequesController.php"
   ],
-  "updated_at": "2026-12-23T04:14:38Z"
+  "updated_at": "2026-12-23T04:14:44Z"
 }
