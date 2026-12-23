@@ -5,7 +5,8 @@
     "app/Cheques/AssistantCheques.php",
     "app/Services/Voice/Memory/ChequeStatus.php",
     "app/Services/Knowledge/SpokenConfirmation.php",
-    "app/Services/Voice/Forms/ChequeVoiceForm.php"
+    "app/Services/Voice/Forms/ChequeVoiceForm.php",
+    "app/Services/Voice/Forms/VoiceForms.php"
   ],
-  "updated_at": "2026-12-23T04:33:35Z"
+  "updated_at": "2026-12-23T04:33:51Z"
 }
