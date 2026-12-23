@@ -8,7 +8,8 @@
     "app/Services/Voice/Forms/ChequeVoiceForm.php",
     "app/Services/Voice/Forms/VoiceForms.php",
     "app/Services/Knowledge/PendingVoiceActions.php",
-    "app/Services/Voice/ScopedAssistantTurn.php"
+    "app/Services/Voice/ScopedAssistantTurn.php",
+    "app/Services/Voice/Memory/VoiceMemory.php"
   ],
-  "updated_at": "2026-12-23T04:34:37Z"
+  "updated_at": "2026-12-23T04:34:48Z"
 }
