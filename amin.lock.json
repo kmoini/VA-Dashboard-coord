@@ -1,8 +1,6 @@
 {
   "owner": "Amin",
-  "status": "active",
-  "locked_files": [
-    "app/Console/Commands/V2RecheckQuestions.php"
-  ],
-  "updated_at": "2026-12-23T21:47:21Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T21:47:37Z"
 }
