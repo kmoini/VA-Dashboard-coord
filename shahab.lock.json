@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Cheques/AssistantCheques.php",
-    "app/Services/Voice/Forms/ChequeVoiceForm.php"
+    "app/Services/Voice/Forms/ChequeVoiceForm.php",
+    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php"
   ],
-  "updated_at": "2026-12-23T02:42:07Z"
+  "updated_at": "2026-12-23T02:44:23Z"
 }
