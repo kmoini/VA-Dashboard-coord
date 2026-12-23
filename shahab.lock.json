@@ -5,7 +5,8 @@
     "resources/js/Pages/Cheques/Index.jsx",
     "resources/js/Pages/Cheques/IndexD.jsx",
     "app/Cheques/AssistantCheques.php",
-    "app/Http/Controllers/ChequesController.php"
+    "app/Http/Controllers/ChequesController.php",
+    "app/Cheques/ChequeService.php"
   ],
-  "updated_at": "2026-12-23T04:14:50Z"
+  "updated_at": "2026-12-23T04:14:55Z"
 }
