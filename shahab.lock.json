@@ -1,17 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Cheques/AssistantCheques.php",
-    "app/Services/Voice/Memory/ChequeStatus.php",
-    "app/Services/Knowledge/SpokenConfirmation.php",
-    "app/Services/Voice/Forms/ChequeVoiceForm.php",
-    "app/Services/Voice/Forms/VoiceForms.php",
-    "app/Services/Knowledge/PendingVoiceActions.php",
-    "app/Services/Voice/ScopedAssistantTurn.php",
-    "app/Services/Voice/Memory/VoiceMemory.php",
-    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php",
-    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md"
-  ],
-  "updated_at": "2026-12-23T04:43:11Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T04:44:47Z"
 }
