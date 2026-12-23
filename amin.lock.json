@@ -13,5 +13,5 @@
     "app/Integrations/Providers/QuickBooks/QuickBooksEntityMapper.php",
     "tests/Feature/AccountingV2/DateFromSlipAndBankLineTest.php"
   ],
-  "updated_at": "2026-12-23T17:07:12Z"
+  "updated_at": "2026-12-23T17:07:15Z"
 }
