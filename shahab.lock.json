@@ -1,16 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "resources/js/Pages/Cheques/Index.jsx",
-    "resources/js/Pages/Cheques/IndexD.jsx",
-    "app/Cheques/AssistantCheques.php",
-    "app/Http/Controllers/ChequesController.php",
-    "app/Cheques/ChequeService.php",
-    "tests/Feature/Cheques/AssistantChequeEndToEndTest.php",
-    "tests/Feature/Cheques/VoiceChequeFormTest.php",
-    "tests/Feature/Cheques/VoiceChequeCompanyAndPayeeTest.php",
-    "docs/VOICE-CALL-NAMES-AND-PLACES-2026-12-22.md"
-  ],
-  "updated_at": "2026-12-23T04:16:57Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-23T04:19:18Z"
 }
