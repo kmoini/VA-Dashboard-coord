@@ -2,7 +2,8 @@
   "owner": "Amin",
   "status": "active",
   "locked_files": [
-    "tests/Unit/Services/PaddleOcrRejectedOutcomeTest.php"
+    "tests/Unit/Services/PaddleOcrRejectedOutcomeTest.php",
+    "tests/Feature/AccountingV2/DuplicateSettlementPairTest.php"
   ],
-  "updated_at": "2026-12-23T17:08:41Z"
+  "updated_at": "2026-12-23T17:09:16Z"
 }
