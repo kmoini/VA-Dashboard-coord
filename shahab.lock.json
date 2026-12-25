@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Assistant/ChatDocuments.php",
     "app/Services/Assistant/AssistantTurn.php",
-    "app/Services/AiAssistantService.php"
+    "app/Services/AiAssistantService.php",
+    "tests/Feature/Ai/AssistantChatBillInCreditTest.php"
   ],
-  "updated_at": "2026-12-25T17:40:22Z"
+  "updated_at": "2026-12-25T17:40:44Z"
 }
