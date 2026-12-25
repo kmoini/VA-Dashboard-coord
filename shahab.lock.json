@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Assistant/ChatDocuments.php"
+    "app/Services/Assistant/ChatDocuments.php",
+    "app/Services/Assistant/AssistantTurn.php"
   ],
-  "updated_at": "2026-12-25T17:39:58Z"
+  "updated_at": "2026-12-25T17:40:09Z"
 }
