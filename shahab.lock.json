@@ -1,12 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Assistant/ChatDocuments.php",
-    "app/Services/Assistant/AssistantTurn.php",
-    "app/Services/AiAssistantService.php",
-    "tests/Feature/Ai/AssistantChatBillInCreditTest.php",
-    "docs/qa/live-run/fixes/utility-bill-and-answer-file.md"
-  ],
-  "updated_at": "2026-12-25T17:42:40Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-25T17:44:19Z"
 }
