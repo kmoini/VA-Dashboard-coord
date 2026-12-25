@@ -4,7 +4,8 @@
   "locked_files": [
     "config/services.php",
     "app/Services/AiAssistantService.php",
-    "tests/Feature/Ai/AssistantAnswerTooLongTest.php"
+    "tests/Feature/Ai/AssistantAnswerTooLongTest.php",
+    "app/Services/Email/QuotaAwareSendQueuedMailable.php"
   ],
-  "updated_at": "2026-12-25T13:55:17Z"
+  "updated_at": "2026-12-25T13:56:22Z"
 }
