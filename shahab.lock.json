@@ -1,18 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "config/services.php",
-    "app/Services/AiAssistantService.php",
-    "tests/Feature/Ai/AssistantAnswerTooLongTest.php",
-    "app/Services/Email/QuotaAwareSendQueuedMailable.php",
-    "app/Providers/AppServiceProvider.php",
-    "app/Services/Admin/AdminAlertTypes.php",
-    "tests/Feature/Mail/MailQuotaWaitTest.php",
-    "tests/Feature/Admin/AdminAlertsTest.php",
-    "tests/Feature/Mail/MailablesAreQueuedTest.php",
-    "docs/ops/ERROR-ALERT-REVIEW-2026-12-25.md",
-    "docs/qa/live-run/second/FAILURES.md"
-  ],
-  "updated_at": "2026-12-25T13:59:14Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-25T14:01:27Z"
 }
