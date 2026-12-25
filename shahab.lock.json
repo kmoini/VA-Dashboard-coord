@@ -8,7 +8,8 @@
     "app/Services/Email/QuotaAwareSendQueuedMailable.php",
     "app/Providers/AppServiceProvider.php",
     "app/Services/Admin/AdminAlertTypes.php",
-    "tests/Feature/Mail/MailQuotaWaitTest.php"
+    "tests/Feature/Mail/MailQuotaWaitTest.php",
+    "tests/Feature/Admin/AdminAlertsTest.php"
   ],
-  "updated_at": "2026-12-25T13:57:04Z"
+  "updated_at": "2026-12-25T13:58:07Z"
 }
