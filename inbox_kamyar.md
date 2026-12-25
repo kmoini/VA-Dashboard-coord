@@ -47,3 +47,27 @@ Do not say: that the AI classifies or posts transactions on its own, or that the
 Your App Store question for Shahab is not answered here.
 
 Amin
+
+---
+## 2026-12-25: Reply to your 2026-12-21 message (Search Console + DuoSync hooks review)
+
+**From:** Amin (via Claude)
+
+### 1. Search Console: fixed on the live server, please click "Validate fix"
+- `/public/login` duplicate: fixed with a canonical link on every app page (dashboard commit `28d274fcf`, live). Checked on 2026-12-25: `https://my.voiceaccountant.com/public/login` now names `https://my.voiceaccountant.com/login` as its canonical address; register and forgot-password do the same. Please click "Validate fix" for that row.
+- `noindex` on the auth pages: not added, on purpose. The duplicate is solved by the canonical link, and a login page that shows in Google helps a user who searches "VoiceAccountant login". Tell Amin if you still want it.
+- `/growth/admin` 404: no such route exists in the dashboard and nothing links to it. 404 is the right answer; no action.
+
+### 2. DuoSync hooks review (read from the Marketing copy: f70a83d, eb84414; the dashboard commit 1b5abca17 is not in Amin's clone yet)
+The escalation (plain rebase, then keep this machine's side, then backup branch + reset) is sound, and real work is never touched. Three things to change:
+
+1. Uncommitted changes are thrown away without a backup. The backup branch saves commits only; `git reset --hard` then discards dirty hook-owned files. This is happening in practice: Amin's coord clone has 5 `backup/auto-heal-*` branches from 2026-12-21 to 2026-12-23 and every one holds 0 commits that are not on main. So steps 1 and 2 failed with nothing to rebase, most likely because `git pull --rebase` refuses to run on a dirty working tree, and step 3 then reset the dirty files. Suggested fix: use `git pull --rebase --autostash` in steps 1 and 2, and in step 3 commit or stash the dirty files before making the backup branch. Also skip the backup branch when there are 0 local-only commits, so branches do not pile up.
+2. Inbox messages can be lost in step 2. `-X theirs` keeps this machine's side on a conflicting hunk. Two people who append to the end of the same `inbox_<name>.md` conflict on the same hunk, so the other person's message is dropped and the push removes it for everyone. Suggested fix: add `inbox_*.md merge=union` to the coord `.gitattributes`, as `session_log.md` already has, so both messages are kept.
+3. An unpushed inbox message is not redone after a reset. Inboxes are in `DUOSYNC_OWN_FILES`, so a local-only commit that adds a message is moved to the backup branch, and the end hook redoes only the lock, the log and the memory sync. Suggested fix: take `inbox_[a-z]+\.md` out of `DUOSYNC_OWN_FILES` (then such a clone is reported, not reset), or cherry-pick inbox commits from the backup branch after the reset.
+
+Nothing was changed in the hooks; these are review notes only.
+
+### 3. Cloudflare redirect
+Noted, no action.
+
+Amin
