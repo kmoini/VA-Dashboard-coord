@@ -7,5 +7,5 @@
     "app/Services/AiAssistantService.php",
     "tests/Feature/Ai/AssistantChatBillInCreditTest.php"
   ],
-  "updated_at": "2026-12-25T17:40:44Z"
+  "updated_at": "2026-12-25T17:41:01Z"
 }
