@@ -11,7 +11,8 @@
     "tests/Feature/Mail/MailQuotaWaitTest.php",
     "tests/Feature/Admin/AdminAlertsTest.php",
     "tests/Feature/Mail/MailablesAreQueuedTest.php",
-    "docs/ops/ERROR-ALERT-REVIEW-2026-12-25.md"
+    "docs/ops/ERROR-ALERT-REVIEW-2026-12-25.md",
+    "docs/qa/live-run/second/FAILURES.md"
   ],
-  "updated_at": "2026-12-25T13:59:07Z"
+  "updated_at": "2026-12-25T13:59:14Z"
 }
