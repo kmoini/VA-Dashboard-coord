@@ -1,9 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Voice/FollowUps/AnswerFiles.php",
-    "docs/qa/live-run/fixes/utility-bill-and-answer-file.md"
-  ],
-  "updated_at": "2026-12-25T05:02:19Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-25T05:03:07Z"
 }
