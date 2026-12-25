@@ -1,6 +1,8 @@
 {
   "owner": "Kamyar",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-25T14:53:18Z"
+  "status": "active",
+  "locked_files": [
+    "outreach/agency-outreach-log.md"
+  ],
+  "updated_at": "2026-12-25T14:55:09Z"
 }
