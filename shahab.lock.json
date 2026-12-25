@@ -6,7 +6,8 @@
     "app/Services/AiAssistantService.php",
     "tests/Feature/Ai/AssistantAnswerTooLongTest.php",
     "app/Services/Email/QuotaAwareSendQueuedMailable.php",
-    "app/Providers/AppServiceProvider.php"
+    "app/Providers/AppServiceProvider.php",
+    "app/Services/Admin/AdminAlertTypes.php"
   ],
-  "updated_at": "2026-12-25T13:56:29Z"
+  "updated_at": "2026-12-25T13:56:34Z"
 }
