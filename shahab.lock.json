@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-25T05:43:19Z"
+  "status": "active",
+  "locked_files": [
+    "docs/qa/live-run/fixes/utility-bill-and-answer-file.md"
+  ],
+  "updated_at": "2026-12-25T05:48:20Z"
 }
