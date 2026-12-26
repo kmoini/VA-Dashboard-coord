@@ -6,7 +6,8 @@
     "app/Services/Email/InboundEmailService.php",
     "config/services.php",
     "app/Console/Commands/PickupDroppedEmails.php",
-    "routes/console.php"
+    "routes/console.php",
+    ".env.example"
   ],
-  "updated_at": "2026-12-26T15:06:23Z"
+  "updated_at": "2026-12-26T15:06:30Z"
 }
