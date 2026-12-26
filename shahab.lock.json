@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Email/FileDropInbox.php"
+    "app/Services/Email/FileDropInbox.php",
+    "app/Services/Email/InboundEmailService.php"
   ],
-  "updated_at": "2026-12-26T15:05:41Z"
+  "updated_at": "2026-12-26T15:05:49Z"
 }
