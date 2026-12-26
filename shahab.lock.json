@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Email/FileDropInbox.php",
     "app/Services/Email/InboundEmailService.php",
-    "config/services.php"
+    "config/services.php",
+    "app/Console/Commands/PickupDroppedEmails.php"
   ],
-  "updated_at": "2026-12-26T15:06:07Z"
+  "updated_at": "2026-12-26T15:06:17Z"
 }
