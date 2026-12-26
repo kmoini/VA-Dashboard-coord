@@ -1,15 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Email/FileDropInbox.php",
-    "app/Services/Email/InboundEmailService.php",
-    "config/services.php",
-    "app/Console/Commands/PickupDroppedEmails.php",
-    "routes/console.php",
-    ".env.example",
-    "tests/Feature/Email/FileDropInboxTest.php",
-    "docs/EMAIL-FILE-DROP-2026-12-26.md"
-  ],
-  "updated_at": "2026-12-26T15:09:43Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-26T15:11:46Z"
 }
