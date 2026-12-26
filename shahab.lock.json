@@ -8,7 +8,8 @@
     "app/Console/Commands/PickupDroppedEmails.php",
     "routes/console.php",
     ".env.example",
-    "tests/Feature/Email/FileDropInboxTest.php"
+    "tests/Feature/Email/FileDropInboxTest.php",
+    "docs/EMAIL-FILE-DROP-2026-12-26.md"
   ],
-  "updated_at": "2026-12-26T15:07:22Z"
+  "updated_at": "2026-12-26T15:09:43Z"
 }
