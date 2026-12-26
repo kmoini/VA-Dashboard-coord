@@ -1,6 +1,8 @@
 {
   "owner": "Shahab",
-  "status": "idle",
-  "locked_files": [],
-  "updated_at": "2026-12-26T15:11:46Z"
+  "status": "active",
+  "locked_files": [
+    "docs/qa/live-run/HANDOVER-2026-12-25.md"
+  ],
+  "updated_at": "2026-12-26T15:26:45Z"
 }
