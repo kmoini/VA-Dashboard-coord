@@ -1,9 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "docs/qa/live-run/HANDOVER-2026-12-25.md",
-    "docs/EMAIL-FILE-DROP-2026-12-26.md"
-  ],
-  "updated_at": "2026-12-26T15:26:51Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-26T15:27:37Z"
 }
