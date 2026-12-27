@@ -169,3 +169,4 @@
 - [GA4 setup state](project_ga4-setup-state.md) — G-W49DXLB392 done/open items (key events wait ~24h, filter still Testing, dashboard tag not pushed) (2026-12-11).
 - [Agents run on Opus](agents-run-on-opus.md) — 2026-12-22: main session Fable 5.2, every spawned agent `model: "opus"` (Opus 5.5)
 - [Subagents use Opus 5.5](feedback_subagents-use-opus.md) — ⚠️ FEEDBACK 2026-12-22: main session Fable 5.2, every Agent call gets model "opus"; no fork
+- [Mobile token 30-day limit](mobile-jwt-30-day-limit.md) — checkpoint-750 LIVE switched off (MOBILE_JWT_ENFORCE_AGE); next: Amin's log grep, then turn on or ask Shahab for n8n iat/exp
