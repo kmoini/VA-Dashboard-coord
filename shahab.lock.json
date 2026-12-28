@@ -8,5 +8,5 @@
     "scripts/mail/email-pipe-drop",
     "tests/Feature/Email/FileDropInboxTest.php"
   ],
-  "updated_at": "2026-12-28T18:12:42Z"
+  "updated_at": "2026-12-28T18:12:51Z"
 }
