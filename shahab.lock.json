@@ -1,13 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "config/services.php",
-    "app/Services/Email/FileDropInbox.php",
-    "app/Console/Commands/PipeEmailToDrop.php",
-    "scripts/mail/email-pipe-drop",
-    "tests/Feature/Email/FileDropInboxTest.php",
-    "docs/EMAIL-FILE-DROP-2026-12-26.md"
-  ],
-  "updated_at": "2026-12-28T18:59:58Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-28T19:35:21Z"
 }
