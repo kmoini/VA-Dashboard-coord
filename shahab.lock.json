@@ -5,7 +5,8 @@
     "config/services.php",
     "app/Services/Email/FileDropInbox.php",
     "app/Console/Commands/PipeEmailToDrop.php",
-    "scripts/mail/email-pipe-drop"
+    "scripts/mail/email-pipe-drop",
+    "tests/Feature/Email/FileDropInboxTest.php"
   ],
-  "updated_at": "2026-12-28T18:12:15Z"
+  "updated_at": "2026-12-28T18:12:42Z"
 }
