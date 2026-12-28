@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "config/services.php",
-    "app/Services/Email/FileDropInbox.php"
+    "app/Services/Email/FileDropInbox.php",
+    "app/Console/Commands/PipeEmailToDrop.php"
   ],
-  "updated_at": "2026-12-28T18:12:02Z"
+  "updated_at": "2026-12-28T18:12:08Z"
 }
