@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "database/migrations/2026_12_31_997601_create_teams_channel_routes.php"
+    "database/migrations/2026_12_31_997601_create_teams_channel_routes.php",
+    "app/Models/TeamsChannelRoute.php"
   ],
-  "updated_at": "2026-12-28T21:34:55Z"
+  "updated_at": "2026-12-28T21:35:03Z"
 }
