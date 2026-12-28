@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "security.html"
+    "security.html",
+    ".well-known/security.txt"
   ],
-  "updated_at": "2026-12-28T14:49:20Z"
+  "updated_at": "2026-12-28T14:49:32Z"
 }
