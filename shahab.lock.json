@@ -1,9 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "security.html",
-    ".well-known/security.txt"
-  ],
-  "updated_at": "2026-12-28T14:49:32Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-28T14:56:34Z"
 }
