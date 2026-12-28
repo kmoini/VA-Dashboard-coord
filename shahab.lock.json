@@ -4,7 +4,8 @@
   "locked_files": [
     "config/services.php",
     "app/Services/Email/FileDropInbox.php",
-    "app/Console/Commands/PipeEmailToDrop.php"
+    "app/Console/Commands/PipeEmailToDrop.php",
+    "scripts/mail/email-pipe-drop"
   ],
-  "updated_at": "2026-12-28T18:12:08Z"
+  "updated_at": "2026-12-28T18:12:15Z"
 }
