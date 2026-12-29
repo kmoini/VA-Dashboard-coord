@@ -1,11 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "docs/ops/local-reports/2026-12-29-twilio-10dlc-resubmit.md",
-    "december-tests/10dlc-campaign-text-v3.md",
-    "docs/ops/10dlc-who-sends-what.md",
-    "docs/HANDOVER.md"
-  ],
-  "updated_at": "2026-12-29T15:41:40Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-29T15:43:31Z"
 }
