@@ -6,7 +6,8 @@
     "app/Services/Assistant/ChatTransactionDraft.php",
     "resources/js/Components/TransactionDraftCard.jsx",
     "resources/js/Components/Assistant/ChatMessage.jsx",
-    "tests/Feature/Ai/OwnerDuplicateReceiptCardTest.php"
+    "tests/Feature/Ai/OwnerDuplicateReceiptCardTest.php",
+    "docs/qa/live-run/fixes/owner-duplicate-receipt-card-2026-12-29.md"
   ],
-  "updated_at": "2026-12-29T15:05:10Z"
+  "updated_at": "2026-12-29T15:07:55Z"
 }
