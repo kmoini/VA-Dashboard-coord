@@ -12,7 +12,8 @@
     "app/Console/Commands/TeamsChannelRoutes.php",
     "app/Services/Gemini/ClientRegistryMatcher.php",
     "app/Console/Commands/KeepForwardedEmails.php",
-    "tests/Feature/Email/FileDropInboxTest.php"
+    "tests/Feature/Email/FileDropInboxTest.php",
+    "resources/js/Components/Documents/EmailPreview.jsx"
   ],
-  "updated_at": "2026-12-29T22:03:37Z"
+  "updated_at": "2026-12-29T22:05:26Z"
 }
