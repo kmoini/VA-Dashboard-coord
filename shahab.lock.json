@@ -17,7 +17,8 @@
     "resources/js/lib/fileType.js",
     "resources/js/Components/SplitReview/DocumentPane.jsx",
     "resources/js/Components/Documents/FilePreviewD.jsx",
-    "resources/js/Components/ReceiptViewerD.jsx"
+    "resources/js/Components/ReceiptViewerD.jsx",
+    "resources/js/Components/Documents/viewersD.jsx"
   ],
-  "updated_at": "2026-12-29T22:08:08Z"
+  "updated_at": "2026-12-29T22:08:16Z"
 }
