@@ -1,25 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Email/EmlPreview.php",
-    "app/Http/Controllers/DocumentsController.php",
-    "app/Support/AttachmentInline.php",
-    "app/Services/Email/InboundEmailService.php",
-    "app/Services/Email/FileDropInbox.php",
-    "database/migrations/2026_12_31_998101_add_company_to_teams_channel_routes.php",
-    "app/Models/TeamsChannelRoute.php",
-    "app/Console/Commands/TeamsChannelRoutes.php",
-    "app/Services/Gemini/ClientRegistryMatcher.php",
-    "app/Console/Commands/KeepForwardedEmails.php",
-    "tests/Feature/Email/FileDropInboxTest.php",
-    "resources/js/Components/Documents/EmailPreview.jsx",
-    "resources/js/lib/fileType.js",
-    "resources/js/Components/SplitReview/DocumentPane.jsx",
-    "resources/js/Components/Documents/FilePreviewD.jsx",
-    "resources/js/Components/ReceiptViewerD.jsx",
-    "resources/js/Components/Documents/viewersD.jsx",
-    "docs/EMAIL-FILE-DROP-2026-12-26.md"
-  ],
-  "updated_at": "2026-12-29T22:10:06Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-29T22:15:00Z"
 }
