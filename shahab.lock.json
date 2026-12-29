@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/AiAssistantService.php",
-    "app/Services/Assistant/ChatTransactionDraft.php"
+    "app/Services/Assistant/ChatTransactionDraft.php",
+    "resources/js/Components/TransactionDraftCard.jsx"
   ],
-  "updated_at": "2026-12-29T15:00:57Z"
+  "updated_at": "2026-12-29T15:02:12Z"
 }
