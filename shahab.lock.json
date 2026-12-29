@@ -16,7 +16,8 @@
     "resources/js/Components/Documents/EmailPreview.jsx",
     "resources/js/lib/fileType.js",
     "resources/js/Components/SplitReview/DocumentPane.jsx",
-    "resources/js/Components/Documents/FilePreviewD.jsx"
+    "resources/js/Components/Documents/FilePreviewD.jsx",
+    "resources/js/Components/ReceiptViewerD.jsx"
   ],
-  "updated_at": "2026-12-29T22:07:53Z"
+  "updated_at": "2026-12-29T22:08:08Z"
 }
