@@ -14,7 +14,8 @@
     "app/Console/Commands/KeepForwardedEmails.php",
     "tests/Feature/Email/FileDropInboxTest.php",
     "resources/js/Components/Documents/EmailPreview.jsx",
-    "resources/js/lib/fileType.js"
+    "resources/js/lib/fileType.js",
+    "resources/js/Components/SplitReview/DocumentPane.jsx"
   ],
-  "updated_at": "2026-12-29T22:05:33Z"
+  "updated_at": "2026-12-29T22:05:47Z"
 }
