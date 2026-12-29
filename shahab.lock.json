@@ -18,7 +18,8 @@
     "resources/js/Components/SplitReview/DocumentPane.jsx",
     "resources/js/Components/Documents/FilePreviewD.jsx",
     "resources/js/Components/ReceiptViewerD.jsx",
-    "resources/js/Components/Documents/viewersD.jsx"
+    "resources/js/Components/Documents/viewersD.jsx",
+    "docs/EMAIL-FILE-DROP-2026-12-26.md"
   ],
-  "updated_at": "2026-12-29T22:08:16Z"
+  "updated_at": "2026-12-29T22:10:06Z"
 }
