@@ -9,3 +9,5 @@ So: no fixed default code (not 3500). For each personal expense the owner is ask
 **F: F1.** Keep it: open Bill, paid when the bank line is matched.
 
 **E, follow-up from Kamyar (same day):** if the owner answers NO (does not want it recorded as a business expense), the system should consider it an owner's draw. Kamyar's words: "if the owner answers no, and it CONSIDER owner's draw". The AI still picks the equity account code itself, as in the main answer above.
+
+**E, correction from Kamyar (same day):** for the owner's-draw case (owner answered NO), use a FIXED default code, not an AI-picked one. Kamyar's words: "for the owner's-draw case, so USE a fixed default code there". He did not name a code, so keep the current default GIFI 3500 unless he says otherwise. The AI-picked code applies only when the owner answers YES (recorded as a business expense with a class).
