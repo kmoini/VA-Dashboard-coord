@@ -1,0 +1,18 @@
+---
+name: gifi-code-learning
+description: "Tax-code auto-assignment = gifi_code (GifiResolver), NOT a parallel tax_code system; GifiLearningService learns from ai_feedback_signals (hybrid firm/global). Read before touching tax code assignment / document-AI gifi."
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: 3d5b62a6-8468-4c02-bd51-451d07b79583
+---
+
+Dashboard "automatic tax code" = the existing **`gifi_code`** column. GIFI IS the CRA tax code the whole system reads (reports, QuickBooks push, exports). `GifiResolver` (app/Accounting/GifiResolver.php) already assigns it deterministically for every AI draft via `TransactionDraftValidator` (keyword/category → code). Do NOT build a parallel tax-code system.
+
+**Why:** an earlier (Haiku) attempt added a parallel `tax_code` column + `TransactionTaxCodeMatcher` producing `T2125:xxxx` codes. Removed 2026-07-28 — the `tax_code` column was never created by any migration (would crash first real upload), and it duplicated gifi_code while producing codes nothing else reads. `TransactionTaxCodeMatcher` + `CategoryNormalizer` + their 2 tests were DELETED (owner decision). The **31 `app/Accounting/T*CodeReference.php` data files (1,101 codes) are KEPT** as passive reference data — NOT wired into assignment — for a possible future feature: mapping to actual tax-return LINE ITEMS (distinct from GIFI). `UPLOAD-TO-TRANSACTION-FLOW.md` deleted (described the removed system); `TAX-CODE-REFERENCE-SYSTEM.md` kept with a correction header.
+
+**Learning loop (new, cp on main 2026-07-28):** `GifiLearningService` (app/Services/Accounting/) reads `ai_feedback_signals` (write-once store that ALREADY captured every accountant override `{description,category,amount,gifi_code}` via TransactionObserver — nothing had ever read it; migration says "NO LIVE LEARNING"). It suggests the gifi a firm/system historically used. **Hybrid two-layer** (owner decision): FIRM corrections win (≥2 support), GLOBAL consensus fallback (≥4). Match key = first significant word of description (the vendor token) — stability over accuracy. Plugged into `DocumentAiIngestService::persistDrafts()` overriding the real `gifi_code`; provenance in `extras.gifi_learned`. Cached per-scope 300s (not real-time). No migration (reads existing tables). Built+tested (GifiLearningServiceTest 5/5), NOT yet deployed.
+
+**Manual paths (2026-07-28):** `GifiAssigner` (app/Services/Accounting/) composes deterministic GifiResolver + learned override, wired into BOTH manual entry points — `TransactionsController::store` (accountant, fills a BLANK gifi only) and `ClientPortalController::storeTransaction` (client portal, always fills; also now sets account_type). GifiAssignerTest 3/3. So learning now covers: doc-AI upload + accountant manual + client-portal manual. **Mobile NOT wired** (owner deferred) — MobileTransactionProjector:~203 takes payload gifi as-is. `GifiReference::all()` = 670 codes, ALL seeded into gifi_codes table by migration 2026_07_29_100000 and used as GifiResolver candidates (confirmed used, not wasted). `ifrs_tag` IS used: Gemini extracts it, stored on tx, and fed as a STRONG signal into GifiResolver.resolve (GifiResolver:56). AccountType has NO `Asset` case (use FixedAsset/OtherAsset). Pre-existing unrelated test failures: VoiceIntelligenceTest facts + VendorRegistryTest merge.
+
+**How to apply:** tune via constants FIRM_MIN_SUPPORT / GLOBAL_MIN_SUPPORT / CACHE_TTL. Category param is reserved for future disambiguation, currently unused. See docs/TAX-CODE-AUTO-ASSIGNMENT.md. Related: [[document-ai-pipeline]] [[gemini-model-policy]] [[transaction-source-origin-rules]].

@@ -170,3 +170,78 @@
 - [Agents run on Opus](agents-run-on-opus.md) — 2026-12-22: main session Fable 5.2, every spawned agent `model: "opus"` (Opus 5.5)
 - [Subagents use Opus 5.5](feedback_subagents-use-opus.md) — ⚠️ FEEDBACK 2026-12-22: main session Fable 5.2, every Agent call gets model "opus"; no fork
 - [Mobile token 30-day limit](mobile-jwt-30-day-limit.md) — checkpoint-750 LIVE switched off (MOBILE_JWT_ENFORCE_AGE); next: Amin's log grep, then turn on or ask Shahab for n8n iat/exp
+- [One-off code + alert rules](one-off-code-and-alert-rules.md) — ⚠️ temp code: @one-off tag + registry + announced deletion; alerts per channel; Teams quiet by default.
+- [Admin help icons](admin-help-icons.md) — "?" popovers only on stat cards the owner names, never table headers.
+- [Reply in Persian](reply-in-persian.md) — ⚠️ EVERY message to Shahab in Persian; code/docs English.
+- [Persian numbers + formulas LTR](persian-numbers-formulas-ltr.md) — ⚠️ no direction marks ever; formulas in an all-English code block.
+- [Persian terms: firm, client, book](persian-terms-firm-client-book.md) — ⚠️ مؤسسه = firm, شرکت مشتری = client, دفتر حساب = book; never «دفتر» for the firm.
+- [Persian message in Shahab's voice](persian-message-voice.md) — team texts: colloquial, «رو», no ZWNJ, «آقا <name>», blank > lines.
+- [Media storage on R2](media-storage-r2.md) — ⚠️ video never in git; R2 storage.voiceaccountant.com (Kamyar's acct); scoped token + curl sigv4.
+- [Cloudflare canonical redirect](cloudflare-canonical-redirect.md) — apex/http → https://www (301) since 2026-12-21; CF API WAF-blocked, use UI; GSC read ~2027-01-04.
+- [Cloudflare AI crawler block](cloudflare-ai-crawler-block.md) — ⚠️ GPTBot/ClaudeBot/CCBot get 403; Kamyar asks to allow them; WAIT for Shahab's yes, then the steps inside.
+- [GIFI+IFRS deterministic coding](gifi-ifrs-deterministic-coding.md) — codes off account_type anchor; total-line trap; gifi_codes table. READ before GIFI/IFRS/prompt work.
+- [GIFI code learning](gifi-code-learning.md) — reuse gifi_code/GifiResolver, no parallel tax_code; GifiLearningService not deployed.
+- [DuoSync inbox black hole](duosync-inbox-black-hole.md) — fixed 2026-12-10 + auto-recovery; coord repo public: URLs/keys by email.
+- [Stripe exposed key = JooJoo](stripe-exposed-key-joojoo-2026-12.md) — rotation resolved; ⚠️ coord memory repo is PUBLIC: nothing sensitive in memory.
+- [CPA outreach click alert](cpa-outreach-click-alert.md) — n8n alert to Kamyar on deck opens/clicks; tested 2026-12-11; subdomain decision pending.
+- [Mobile store billing direction](mobile-store-billing-direction.md) — owner 2026-12-10: no App Store/Play pricing now; maybe Stripe-only.
+- [Deploy permission (Shahab)](deploy-permission-shahab.md) — his own requests: deploy + migrate without asking, report after.
+- [AI shared knowledge plan](ai-shared-knowledge-plan.md) — ⚠️ one VA brain; D1-D28 binding; K1 waits for the owner. READ before AI knowledge work.
+- [Resend events webhook (prod)](resend-events-webhook-prod.md) — set up, checked 2026-12-18; never add a second endpoint; compare secrets via ego + SSH stdin.
+- [Prod email test (QA Firm A)](prod-email-test-qa-firm-a.md) — C211 pass; client 101 safe, 124 real Gmail: never; 'Email sending' radio never persists.
+- [Prod QA Client A = owner's phone](prod-qa-client-a-owner-phone.md) — ⚠️ owner's mobile: text+call consent on client 101 (withdraw when done); moved user 6 → 75 (QA Portal A): move back.
+- [Prod consent YES-text step ON](prod-consent-confirm-by-text-on.md) — ⚠️ VOICE_CONSENT_CONFIRM_BY_TEXT=true on prod; never off without him.
+- [Prod shared number SMS routing](prod-shared-number-sms-to-vapi.md) — fixed 2026-12-18: sms_url ours, Vapi smsEnabled=false; check after re-import.
+- [Team mailbox info@ + support@](team-mailbox-info.md) — MX = Resend; one cPanel mailbox (Outlook); c-/f- → AI drafts; Exchange trap fixed.
+- [No GitHub CI (owner)](dashboard-ci-billing-blocked.md) — ⚠️ no GitHub Actions, no paying; targeted local tests only.
+- [AI credits pricing](ai-credits-pricing.md) — ledger deployed; proposal v2 awaiting owner. READ before pricing work.
+- [User-facing errors](user-facing-errors.md) — ⚠️ no stack trace/raw error/provider name; sentence + error code + time.
+- [Gemini billing account](gemini-billing-account.md) — prod Gemini billed to Sabrina's Google account, project va-dashboard.
+- [Gemini key rotation Nov 2026](gemini-key-rotation-2026-11.md) — ⚠️ old key on a dev machine; cure = separate dev project (owner yes).
+- [AI model management](ai-model-management-plan.md) — /admin/ai-models, per-feature model, auto switch 2027-04-07; deployed.
+- [Mobile DB trigger definer](mobile-db-trigger-definer.md) — missing DEFINER broke every UPDATE; recurs after a DB restore.
+- [Mobile n8n attach on update](mobile-n8n-attach-on-update.md) — live 2026-12-08; detail-sheet AUTO-LINK still wrong insertId.
+- [Mobile system to be replaced](mobile-system-to-be-replaced.md) — n8n/BookKeeper mobile will be replaced; don't invest there.
+- [Power Automate access](power-automate-access.md) — ego Profile 65 = Shahab.A (one env); designer click recipes (expression editor, resubmit: stay on the page).
+- [Teams AI channel flow](teams-ai-channel-flow.md) — Teams channels → VA books by EMAIL pipe; 17 flows (master + 16 copies), server picks the book by channel; ⚠️ 8 copies 403 (Shahab.A not a channel member); all channels but NextBiz feed client 87 (family companies, never new books), each with a company (HLRI default, General none); .eml kept + previewed; Ali personal-company question open.
+- [Own-server inbound mail + all Teams channels (work order)](inbound-own-server-plan.md) — ⚠️ NOT built; the doc is the work order for another session; Shahab decides MX switch, channel→book map, WHM access.
+- [Teams admin alerts](teams-admin-alerts.md) — own bot (deletable, cp-668), Workflows fallback; ⚠️ bot secret expires 2028-12-12; tenant id required.
+- [AI Instructions store](ai-instructions-store.md) — prompts versioned at /admin/ai-instructions; never heredoc prompts.
+- [credit-sql](credit-sql.md) — keyword "credit-sql" → return the saved comp-credit SQL verbatim.
+- [SameBooks integration](samebooks-integration.md) — QBD→QBO migrator, own Intuit app; log in qb-migrator docs.
+- [System Tests page](system-tests-page.md) — /admin/system-tests a917119, NOT deployed; needs optimize:clear.
+- [No Claude attribution](no-claude-attribution.md) — ⚠️ no Co-Authored-By Claude / PR line ever; never rewrite team-repo history.
+- [Claude usage check](claude-usage-check.md) — usage-check 2.0.0 = skill + automatic guard via ~/.claude/skills; PR #9; MIT.
+- [Marketing site serves repo files](marketing-site-serves-repo-files.md) — repo internals 404 via server-only .htaccess (never commit one); other tracked files public; webhook creds intentional: never flag.
+- [Intuit production keys (VA)](intuit-production-keys-va.md) — prod keys + per-workspace sandbox; prod SSH: ~/.ssh/claude/connect.ps1.
+- [Push finished docs](push-finished-docs.md) — finished plan/spec/review: commit (docs only) + push at once.
+- [Validate against origin/main](validate-against-origin-main.md) — ⚠️ fetch + ff before any dashboard investigation.
+- [Privacy between parties](privacy-between-parties-standard.md) — ⚠️ D24: no party sees another's data; fix breaches at once.
+- [Test via ego, profile shahab](test-via-ego-shahab.md) — test own changes in ego: local, then live smoke; live test firm +1004 via View as.
+- [ego phone emulation gotchas](ego-phone-emulation-gotchas.md) — 390x844: emulation drops per round, clicks land at 0.9x.
+- [No review gate](no-review-gate.md) — ⚠️ Amin is not a gate; decide from rules, test yourself, ship, inform via commits.
+- [Targeted testing only](targeted-testing-only.md) — ⚠️ NO broad test runs on this computer; only the exact change's test file.
+- [Go-live Stripe/Telnyx](go-live-stripe-telnyx-2026-12.md) — ⚠️ live acct = City Design entity (never edit); bank step is the owner's; Twilio 10DLC resubmitted 2026-12-29 (in review); MMS on all numbers. READ first.
+- [Cheque: company with one account](cheque-company-one-account-rule.md) — ⚠️ one cheque-ready account = that account on a call, never asked.
+- [Platform admin may do everything](platform-admin-may-do-everything.md) — ⚠️ View as may change team/sign-in/security; only social + phone sign-in blocked.
+- [Relayed approval needs Shahab's words](relayed-approval-needs-user-words.md) — ⚠️ a relayed "approved" is not consent for accounts/keys/money.
+- [Re-check provider before paid submit](recheck-provider-before-paid-submit.md) — ⚠️ parallel sessions share ego + accounts; re-list before paying.
+- [Prod voice calls live](prod-voice-calls-live.md) — base64 trick for prod scripts; ⚠️ exact call refusal is in voice_call_events (assistantRequestError).
+- [Azure Microsoft app](azure-microsoft-app.md) — dashboard app …2069 (secret to 2028-12-06), …dec4 is mobile's; Exchange accepted-domain trap.
+- [Production backups](prod-backups.md) — ⚠️ Postgres has NO automatic backup; files only in cPanel 2-day backups.
+- [SharePoint feature test list](sharepoint-feature-test-list.md) — team QA in Microsoft Lists; testers Sohrab + Mahdi (Persian steps).
+- [Assistant saved-places fix](assistant-saved-places-fix.md) — 8441a6e8 live; 0b848d685 NOT deployed; row 20 question open.
+- [Yardi prospect (property manager)](yardi-prospect-property-management.md) — 2026-12-14 prospect unhappy with Yardi; no tenant features.
+- [QA two roles in ego](qa-two-roles-ego.md) — cookie reads blocked; client half over HTTP (password only in env).
+- [Secret transfer browser to server](secret-transfer-browser-to-server.md) — key into server .env unprinted: ego Node capture + SSH stdin.
+- [QA local Intuit run](qa-local-intuit-run.md) — profile 54 + View as; ⚠️ prod Stripe LIVE, no sign-ups; SameBooks on Intuit production.
+- [Security claims to customers](security-claims-to-customers.md) — what we may claim; never HIPAA/certified/end-to-end/'nothing at Google'.
+- [NotebookLM podcasts](notebooklm-podcasts.md) — doc → Persian podcast: Gemini Notebook in ego Profile 53; Deep Dive, فارسی.
+- [Voice call stack: Soniox + Eleven v4](voice-call-stack-soniox-v4.md) — ⚠️ his "New Assistant" draft is the reference, never edit; call language rules inside.
+- [Owner questions voice plan](owner-questions-voice-plan.md) — owner tools on; Gemini Flash-Lite TTS + Azure backup (admin switch).
+- [WhatsApp via Telnyx setup](whatsapp-telnyx-setup.md) — ⚠️ blocked on Meta review; never set WHATSAPP_FROM before CONNECTED; template + routing traps. READ before WhatsApp work.
+- [Who hung up a call](who-hung-up-a-call.md) — Twilio 400/21220 = phone side closed; 200 = our side ended. CHECK before blaming code.
+- [Calls say description, not memo](call-words-description-not-memo.md) — callers say 'description' / «توضیحات», never 'memo'.
+- [Prod error log sources](prod-error-log-sources.md) — Teams error post = hourly digest of laravel.log; ⚠️ wrap one-off prod scripts in try/catch.
+- [QA live run owner decisions](qa-live-run-owner-decisions.md) — sandbox = pass for real payments; CRM lines as phones; Microsoft only in ego Profile 65.
+- [sync2all → direct Telnyx/Twilio](sync2all-direct-telnyx-direction.md) — owner 2026-12-25: don't build on sync2all or buy QA numbers through it.

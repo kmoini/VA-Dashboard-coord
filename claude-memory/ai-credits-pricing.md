@@ -1,0 +1,78 @@
+---
+name: ai-credits-pricing
+description: "AI credit pricing model for the dashboard: metered from real cost, exact decimals (NO rounding ever), OCR charged as AI, per-plan overage set by admin, daily Google price watch; 7 local commits on main, NOT pushed or deployed"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 15c7f5cc-5f6e-4e17-ba28-571b2c99ba9c
+  modified: 2026-11-29T07:48:23.231Z
+---
+
+Shahab's pricing rules (decided 2026-11-21 to 2026-11-24, follow without re-asking):
+- Whatever an AI action costs us, the customer is charged **3.5x**, deducted as credits.
+- **Our own OCR server is charged like AI** and the customer is never told it was not AI. Show `document.ocr` as AI reading on any customer-facing screen.
+- **Running out of credits never blocks work.** It is charged as overage at the plan's rate, and that rate must be admin-configurable.
+- Credits included per plan: to be decided later (left blank).
+- Mobile app and Telegram bot are inactive and will be rebuilt later: out of scope.
+- Rounding at the invoice (owner, 2026-11-29): everything is calculated unrounded; only the final invoice total is rounded to the cent at the moment it is charged. Do not ask again.
+- Credits per action follow the LLM price (go up and down), no commitment to a fixed number; say so in Terms without naming the provider (owner, 2026-11-29).
+- **Never round any cost or credit, not even up** ("کلا با گرد کردن رقم موافق نیستم باید دقیق باشه", 2026-11-24). Cost and credits are exact decimals (brick/math), cost columns decimal(24,15), credits decimal(36,18).
+- Prices must follow Google **automatically** (2026-11-25).
+- Still OPEN (owner thinking, not decided): markup (doc defaults to 5; owner floated 10x), credit value (config $0.001 is a placeholder, not decided), credits per plan. Owner wants credits sized from what one firm really uses; no real firm on prod yet, so that number does not exist. Rejected as too high: my 800 and 1,000 documents/month solo guesses.
+
+**Built on va-dashboard2 `main` (458ec9ec..2b00d598). DEPLOYED to prod 2026-11-26, at the owner's request before Amin's test; head b77e3341. migrate, optimize:clear and queue:restart were run; `ai:credits-reconcile --days=90` charged 825 rows; `ai:prices-watch` and `ai:billing-reconcile` ran OK. Google's export was still backfilling (no_google_data):**
+- Charge is metered from the real cost of each call: `credits = cost_usd x 3.5 / $0.001` (`config/ai_credits.php`, `App\Services\Ai\AiCredits`). Fixed per-action prices were dropped: they break the 3.5x rule on long documents.
+- `ai_credit_entries` (append-only, unique `ai_usage_event_id` = idempotent) + `ai_credit_balances`. Hourly `ai:credits-reconcile` charges anything the request path missed; `--days=90` backfills.
+- OCR: provider `ocr`, step `document.ocr`, costed as the tokens Gemini would have used to transcribe the page (1,300 in per page + chars/4 out) at `services.gemini.model_file` rates. Sum `provider = 'gemini'` only when reconciling to the Google invoice.
+- Audio input has its own rate (`ai_prices.audio_input_per_mtok`); six unowned call sites attributed; recorder falls back to the signed-in user.
+- `/admin/ai-credits` (platform.admin): per-plan allowance + overage rate in `platform_settings`, plus this month's usage and calculated overage per firm. `POST /api/admin/dash/credits {days}` for the report.
+
+- `ai:prices-watch` (daily, `GeminiPriceWatch`, commit 2b00d598): reads Google's Cloud Billing catalog and publishes a new ai_prices version when Google changes a price (holds + alerts on anything doubtful); warns admins before model shutdown. The price half uses `GOOGLE_BILLING_CATALOG_KEY`:
+  - **Created 2026-11-25** on owner request: key `...Q6SM` "va-price-watch (Cloud Billing catalog, read-only)", Sabrina's account, project va-dashboard, restricted to the Cloud Billing API. No IP restriction, because of the Railway move.
+  - It is in prod `.env` (backup `~/env-backups/...before-billing-key-*`). A local copy is at `~/.ssh/claude/google-billing-catalog-key.txt`.
+  - The live catalog (953 SKUs) parses to exactly our 3.1 rates ("unchanged"), and 3.5 parses too.
+- Owner decision 2026-11-25: the up-to-1-day lag between a Google price change and the daily watch is NOT counted as an error. Do not raise it again.
+- The second key `...nrmA` ("Gemini API Key") in project va-dashboard is the STAGING box `pr.voiceaccountant.com`.
+  - It had ZERO requests in the 30 days to 2026-11-25, and staging has returned HTTP 500 on every page since at least 2026-11-01 (`Class "session" does not exist`).
+  - So it does NOT explain the bill/ledger gap.
+  - Mobile uses its own keys in project BookKeeper.
+- Real gap found 2026-11-25: Google counted 787 GenerateContent on the prod key (va-dashboard-clean) in 30 days, while `ai_usage_events` has 565 Gemini rows. The ~220 extra are unexplained.
+  - Candidates: another machine with the prod key, client-side timeouts not recorded, or an unrecorded path.
+  - The prod `laravel.log` has no "gemini usage" lines, so it cannot help.
+- "Google bill vs our ledger" panel: built by a subagent, commits aa6033a8, 96a9444f, 9e2c5f68, then 8fef220a, 27a194a2, 0c21e485 (owner asked 2026-11-25).
+  - Final version: commits aa704f1b, addb903d, 6d78348d.
+  - Owner rule: NO manual steps. The manual invoice upload was removed.
+  - Google has no statement API and sends no PDF email (self-serve account: monthly "Statements", Postpay plus "Prepay - AI Studio"). So the system builds each month's statement (PDF/CSV) itself from the BigQuery export, with tax, rounding and credits, and links the official one at `/billing/012B6D-275813-D75A4C/invoices`.
+  - The history backfills itself. A plain summary card sits at the top.
+  - The live SQL was run on the real export 2026-11-25: OK.
+  - OPEN check once Google's backfill finishes: the built Sep/Oct postpay statements should equal CA$1.68 / CA$2.55.
+  - Persian-annotated screenshots were made for the owner (`scratchpad/annotate/`).
+  - It reads the BigQuery billing export (enabled 2026-11-25: project va-dashboard, dataset `billing_export`, US) and compares it with prod + staging ledger per day.
+  - The service account `va-billing-reader` was created 2026-11-25 (owner said do it), and its key is in prod `.env` as `GOOGLE_BILLING_EXPORT_CREDENTIALS`. See [[gemini-key-rotation-2026-11]].
+  - `AI_BILLING_STAGING_URL`/`_TOKEN` are in prod `.env`, and staging got a new `ADMIN_ANALYTICS_TOKEN`.
+  - "Match" tolerance = Google's own 6-decimal CAD rounding per export row.
+- Terms draft about credits sits at the top of the artifact only; `terms.html` untouched, must be reviewed.
+
+**Not built:** granting the monthly allowance into balances and billing overage through Stripe. Both wait on the allowances. Pattern to follow: `BillMarketingOverageJob`.
+
+**Real numbers (prod, 90 days to 2026-11-24):** 1,256 calls, $2.68 total; a document read averages $0.0022 (about 7.6 credits); 433 calls were `unknown` before the fix. Read live via the browser at my.voiceaccountant.com/admin/monitoring (API base + token are in the page's localStorage). Price list artifact: https://claude.ai/artifact/6X1KrYYorYjgBDSyFXg1rb
+
+**How to apply:** read `va-dashboard2/docs/ai-usage-monitoring.md` (last sections) before touching AI cost, credits or plan pricing. Deploy needs `migrate --force`, `config:clear`, `queue:restart`, frontend build. See [[ai-usage-monitoring]], [[wait-for-user-test-before-deploy]], [[paddle-ocr-integration]].
+
+**Owner's own draft table 2026-11-28 (asked "is this logical?", NOT decided):** credit sold at $0.001 (Pro $0.00095, Advanced $0.0009), our cost = 1/30 of that (30x markup). Free 30,000 included, overage free; Starter $79.99 / 45,000; Pro $199.99 / 120,000; Advanced $399.99 / 255,000; overage = same per-credit rate; a second "per client" figure (30k/60k/160k/340k) whose meaning he had not explained. My review: arithmetic consistent, AI cost about 2% of every plan price; flaws flagged = Free too close to Starter and free overage is unbounded cost, overage cheaper than upgrading, "our cost" column mislabelled.
+
+Owner 2026-11-28, same thread: product is NOT necessarily firm-first, business owners and accountants are both customers, so pricing must work for a single business and for a multi-client accountant. He accepted: trial overage charged at $0.001 (not free); the $1 at trial signup is a card check (blocks fake/prepaid cards), mentioned only in a few quiet words at checkout; trial auto-converts to Starter after 30 days. Under discussion, NOT decided: Price/Org/Month (one book per plan, each extra book a monthly fee; my suggestion $20 per extra org, Pro 10 / Advanced 25 orgs included). "per/client" column was probably a mistake. Mockup: https://claude.ai/artifact/64BcGfB2K9KPe5AHis5i57
+
+**Owner agreed 2026-11-28 (model, not yet final numbers):** separate books from credits. KEEP all three paid plans (Starter/Pro/Advanced, I wrongly collapsed them into one and he objected: never remove his plans), each with 1 book, no books bundled into higher plans (he rejected 1/10 and 1/4/10: bundled books let low-use clients pay nothing). Each extra book has a monthly fee with a volume discount; credits are one pool per account, raised with a dropdown on the plan card (opens as an overlay, must not push the button down; rows show credit amounts only); always label "credits/month"; unused credits do NOT roll over (terms.html 6.8 added, commit e27e263 local). My proposed numbers, awaiting his yes: extra book graduated $20 (books 2-5) / $18 (6-10) / $16 (11-25) / $14 (26-50) / $12 (51+); credit add-ons at $0.001 with 0/0/2/4/6/10% off for +25k/50k/100k/200k/400k/800k. Pro/Advanced only return if they get real feature differences.
+
+Owner's pricing RULES stated 2026-11-28 (check every proposal against all of them): (1) every credit sold at >= 30x our cost ($0.0000333/credit, so >= $0.001); (2) 25% of each plan price is a platform fee for overhead, so included credits are worth 75% of the price; (3) a higher plan must be cheaper than a lower plan topped up to the same credits; (4) included credit cheapest, menu (planned) credit dearer, overage dearest, and every rate steps down on higher plans; (5) the credit dropdown uses ONE common ladder of totals so plans compare at equal credits; (6) no credit rollover. Latest set in the mockup (proposal, not confirmed): included 50,000 / 135,000 / 300,000 (valued $0.0012 / $0.0011 / $0.001), menu $0.0016 / $0.0014 / $0.0012, overage $0.002 / $0.0017 / $0.0015. Earlier 180k/390k and credit volume discounts are dead (broke rules 1 and 2).
+
+Terms 2026-11-29: marketing terms.html section 6 now has 6.8-6.12 (no rollover, variable credits per action with no guarantee and no provider named, web trial + auto-conversion worded conditionally "if the trial asks for a card" so it is true before and after launch, extra credits, unrounded calculation with invoice total rounded to the cent) and 6.2-6.7 scoped to the mobile app; reviewed by a lawyer-role agent, owner delegated approval to me. Deliberately left OUT: "will not affect your bill much" (reads as a promise) and a 30-day notice commitment. No amounts hard-coded. BUILD REQUIREMENTS from that review (terms alone do not cover them): checkout shows trial length, card check, first charge date, plan price, that extra credits are billable in the trial, how to cancel; explicit consent with stored record; confirmation email; reminder email about 7 days before conversion; self-serve online cancel; usage alerts at 80% and 100%; Billing must really show per-action credits and the current rate. OPEN with owner: is the $1 refunded, web refund policy, and Terms name "Joojoo Apps" vs footer "VoiceAccountant Inc." (card statement must match the contracting party).
+
+Owner decisions 2026-11-29: (a) overage is CAPPED per plan (protects us from unpaid bills and the customer from bill shock; this overrides the older "running out never blocks work": at the cap AI pauses until next period or upgrade); my proposed caps = extra credits equal to the plan's included credits (50k / 135k / 300k, trial 10k), not yet confirmed. (b) Billing shows two bars, plan credits and allowed overage, with an Upgrade button beside the overage bar. (c) The $1 trial card check is refunded on cancel within the 30 days, or deducted from the first paid invoice on conversion (in terms 6.10). (d) Contracting party: VoiceAccountant is the app, the legal entity is "City Dsign Inc" as he typed it; exact legal spelling NOT confirmed, Terms still say "Joojoo Apps" (terms.html, privacy.html and others), do not change until he confirms the spelling. (e) Upgrade mid-period: he asked; my recommendation = new period starts at upgrade, credit old plan price x min(unused days share, unused credits share), old credits do not carry, overage so far billed at old rate; awaiting his yes, not in terms yet. Our cost per credit by definition = $0.0000333 (credits = real AI cost x 30 / $0.001); the code still has 3.5x, to change when he confirms.
+
+**CONFIRMED by owner 2026-11-29 (later the same day):** overage cap = plan's monthly credits; at-cap behaviour (email with direct upgrade link, closable upgrade window at every sign-in and again on each AI action, reset next month plus an upgrade suggestion from last month's use); the upgrade-mid-period rule in (e) above; legal entity spelled "City Design Inc." (site-wide rename from Joojoo Apps done, footer now "VoiceAccountant, by City Design Inc."; Play package id com.joojooapps.voiceaccountant untouched). Full rule set written to va-dashboard2/docs/PRICING-RULES-2026-11-29.md (uncommitted) and to the mockup's 4th board. Marketing site changes are on GitHub main (merge 3a682ff + 3e65913, pushed through the GitHub API because git fetch/push over HTTPS fails on Shahab's machine; local marketing clone is now behind and diverged, needs a reset to origin/main once fetch works). Site deployed 2026-11-29 after the owner said to; local marketing clone synced again the same night (see [[media-storage-r2]]).
+
+**Direction change 2026-11-26 (awaiting owner's yes):** owner rejected, in turn, `cost × markup` (unclear for users), equal token weights (in/out must differ) and a fixed price per action (heavy users cost us more, revenue unforecastable). Current proposal v2 in `va-dashboard2/docs/credits-pricing-proposal.md`: one credit charged on real tokens with a fixed card (read 1, audio 2, cache 0.1, write 10, batch half) so 1M credits never costs us over $0.30 (verified on 1,619 prod calls: max $0.2993 at 3.5 prices); proposed $3 per 1M credits, plans 1M/5M/15M; non-AI items priced in credits at the same floor. Owner's test for any scheme: heavy use must never cost us more than it earns, and revenue must be forecastable. Do not build until he says yes.
+
+**No-book AI work (owner, 2026-12-04 then 2026-12-05):** credits are per book, but some AI work belongs to no book (corner chat with no client open, a document that matches no client). D27 (2026-12-04: free up to a monthly limit, recorded) was REPLACED on 2026-12-05 by **D28, the default book**: such work is charged to the account's default book, with no free share, and its usage row is marked as no-book work (see the plan's D28 and section 4.9; decided in another session). Still open for his yes: a firm-level "to sort" inbox for mixed batch uploads. Also open: the code still uses the old 3.5 markup while the pricing rules say 30.

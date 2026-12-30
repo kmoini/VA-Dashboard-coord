@@ -1,26 +1,14 @@
 ---
 name: wait-for-user-test-before-deploy
-description: Do NOT checkpoint+deploy until the user has tested the change and says go.
+description: "SUPERSEDED 2026-12-04: no waiting for a person's test. Claude tests its own changes (automated + ego browser test) and ships, then reports."
 metadata: 
   node_type: memory
   type: feedback
   originSessionId: 17bad86a-d76b-4d18-8ff0-27c8095a333f
-  modified: 2026-07-28T21:50:46.360Z
 ---
+**Superseded 2026-12-04** by [[no-review-gate]] and [[test-via-ego-shahab]]: the owner said Amin is not a
+reviewer and Claude tests with the browser itself. Build, test (automated and a browser test by a
+background agent), then commit, push and deploy under [[deploy-permission-shahab]], and report.
 
-From 2026-06-25: do **not** run checkpoint + deploy right after making a change. Make the
-change (and build/verify locally), then **stop and wait** for the user to test it and
-explicitly tell you to checkpoint/deploy.
-
-**Why:** the user wants to verify each change in the running app before it's committed and
-pushed to prod (the deploy webhook + the auto-commit risk make premature pushes costly).
-
-**How to apply:** implement → `npm run build` / local verify → report what changed and how
-to test → WAIT. Only commit (`checkpoint-NNN`), tag, push, and fire the deploy webhook
-once the user says so. Overrides the default "checkpoint = commit+tag+push+deploy" reflex
-in [[checkpoint-rule]] on timing only (the steps themselves are unchanged).
-
-**RESTATED 2026-07-28 (stronger, standing rule):** "همیشه قبل از کامیت و دیپلوی از من سوال کن"
-— ALWAYS ASK before committing and before deploying, every time. Do not treat an earlier
-"checkpoint + deploy" in the same session as blanket authorisation for later changes: each
-one needs its own go-ahead. Finishing a build is NOT permission to commit. Ask, then wait.
+History: from 2026-06-25 to 2026-12-04 the rule was to stop after building and wait for the user (or
+Amin) to test before checkpoint and deploy.

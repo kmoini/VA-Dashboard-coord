@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: eaa51cfc-6d53-487f-b1cb-02b3d152a689
-  modified: 2026-09-28T17:36:08.695Z
+  modified: 2026-12-08T00:17:00.752Z
 ---
 
 The dashboard's **Google Drive import** (Batch Upload Picker) and **"Sign in with
@@ -25,6 +25,8 @@ the secret/key in a tracked file (see [[autocommit-leaks-secrets]]).
 - Authorized redirect URIs: `…/auth/google/callback` for all three hosts (Socialite route `social.callback`, `config('services.google.redirect')` default `/auth/google/callback`).
 - Picker API key HTTP referrers: `http://localhost:8000/*`, `http://127.0.0.1:8000/*`, `https://my.voiceaccountant.com/*`.
 
+**Verification state (2026-12-07):** scopes on the consent screen are openid, email, profile, drive.file (non-sensitive) + gmail.send, calendar.events (sensitive); `drive.readonly` was removed so no paid CASA review. voiceaccountant.com is a verified Search Console domain property for moinikamyar (Cloudflare TXT). The app is "In production" (100-user cap). Branding verification is BLOCKED because `expo.io` is an authorized domain (the mobile app shares this project, project number 631822046603); removing it waits for the owner/mobile team. `calendar.events` is asked but no page uses it yet, so Google would reject it in the demo video: the cloud session must choose to drop it or ship a meeting feature first. `settings/email-sending/callback` URIs (my., localhost, 127.0.0.1) were added to the web client.
+
 **KEY GOTCHA — Google treats `localhost` and `127.0.0.1` as DISTINCT origins.** Our
 local app runs on **127.0.0.1:8000**, so BOTH had to be added to origins, redirect
 URIs, AND the Picker key referrers. Each surfaced as a different error in turn:
@@ -34,10 +36,6 @@ URIs, AND the Picker key referrers. Each surfaced as a different error in turn:
 is a **restricted** scope. Tension to resolve at production scale: publishing the
 consent screen for arbitrary accountant sign-in may collide with restricted-scope
 verification — a SEPARATE OAuth client for sign-in vs Drive may be cleaner.
-
-**UPDATE 2026-09-28 (verification prep):** Drive import now requests **drive.file** (GoogleDriveController::config), NOT drive.readonly (checkpoint-256, pushed via a temp worktree so the colleague's unpushed GIFI commits stayed local). Privacy page got section **6.1 Google user data** + Limited Use pledge (marketing 0f96b44). Amin's colleague is doing the Search Console domain verification, demo video and the Verification Center submission with the Coworker prompt from this session; consent screen must end with NO restricted scope (drive.readonly unticked). Expect Google's reply at moinikamyar@gmail.com within ~3-7 business days.
-
-**UPDATE 2026-09-26 (email connection):** the Settings "Email Account Connection" card uses a DIFFERENT callback, `route('settings.email.callback')` = `/settings/email/callback`; it was never on the client → `redirect_uri_mismatch` for Amin. Now registered for `https://my.voiceaccountant.com` + `http://localhost:8000`. Gmail API enabled. Consent screen is **In production / External / UNVERIFIED** (banner "Your app requires verification"; drive.readonly restricted scope was already there unjustified). Scopes registered: gmail.send (sensitive) + userinfo.email/profile; **gmail.readonly deliberately NOT registered and removed from code** (restricted → paid CASA). Users see "Google hasn't verified this app" → Advanced → continue; 100-user cap until verification. See [[email-integration-forwarding]].
 
 **Prod:** put the three `GOOGLE_*` in prod `.env` + `config:clear`. The prod origin
 `https://my.voiceaccountant.com` (+ its `/auth/google/callback`) is already on the
