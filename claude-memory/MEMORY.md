@@ -178,7 +178,7 @@
 - [Persian message in Shahab's voice](persian-message-voice.md) — team texts: colloquial, «رو», no ZWNJ, «آقا <name>», blank > lines.
 - [Media storage on R2](media-storage-r2.md) — ⚠️ video never in git; R2 storage.voiceaccountant.com (Kamyar's acct); scoped token + curl sigv4.
 - [Cloudflare canonical redirect](cloudflare-canonical-redirect.md) — apex/http → https://www (301) since 2026-12-21; CF API WAF-blocked, use UI; GSC read ~2027-01-04.
-- [Cloudflare AI crawler block](cloudflare-ai-crawler-block.md) — ⚠️ GPTBot/ClaudeBot/CCBot get 403; Kamyar asks to allow them; WAIT for Shahab's yes, then the steps inside.
+- [Cloudflare AI crawler policy](cloudflare-ai-crawler-block.md) — Training = Allow since 2026-12-29 (was Disallow: 403 for GPTBot/ClaudeBot/CCBot); ⚠️ never back without Shahab.
 - [GIFI+IFRS deterministic coding](gifi-ifrs-deterministic-coding.md) — codes off account_type anchor; total-line trap; gifi_codes table. READ before GIFI/IFRS/prompt work.
 - [GIFI code learning](gifi-code-learning.md) — reuse gifi_code/GifiResolver, no parallel tax_code; GifiLearningService not deployed.
 - [DuoSync inbox black hole](duosync-inbox-black-hole.md) — fixed 2026-12-10 + auto-recovery; coord repo public: URLs/keys by email.
