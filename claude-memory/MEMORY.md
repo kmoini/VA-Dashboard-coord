@@ -245,3 +245,5 @@
 - [Prod error log sources](prod-error-log-sources.md) — Teams error post = hourly digest of laravel.log; ⚠️ wrap one-off prod scripts in try/catch.
 - [QA live run owner decisions](qa-live-run-owner-decisions.md) — sandbox = pass for real payments; CRM lines as phones; Microsoft only in ego Profile 65.
 - [sync2all → direct Telnyx/Twilio](sync2all-direct-telnyx-direction.md) — owner 2026-12-25: don't build on sync2all or buy QA numbers through it.
+- [Questions as option lists](feedback_questions-as-option-lists.md) — ⚠️ FEEDBACK 2026-12-29: questions for Kamyar/accounting team = example + numbered options (answer "A2, B1"), general rule for all customers, never one specific account
+- [Personal items rule](project_personal-items-rule.md) — ⭐ 2026-12-29 Kamyar's rule for all customers: 3 answers, tag, memo, report, notices built (commit 7e312ad71, not pushed yet); own-pocket + personal profile dark behind FEATURE_PERSONAL_PROFILE; left: HST question, learning after 3, employees, QBO Class
