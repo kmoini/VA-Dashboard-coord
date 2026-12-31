@@ -6,7 +6,8 @@
     "app/Services/Gemini/VoiceCommandInterpreter.php",
     "app/Jobs/ProcessInboundEmail.php",
     "app/Services/Email/InboundEmailService.php",
-    "app/Services/Email/FileDropInbox.php"
+    "app/Services/Email/FileDropInbox.php",
+    "tests/Feature/Email/TeamsReplyTest.php"
   ],
-  "updated_at": "2026-12-31T20:03:40Z"
+  "updated_at": "2026-12-31T20:05:12Z"
 }
