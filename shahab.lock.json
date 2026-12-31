@@ -1,14 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "app/Services/Email/TeamsReplyUpdater.php",
-    "app/Services/Gemini/VoiceCommandInterpreter.php",
-    "app/Jobs/ProcessInboundEmail.php",
-    "app/Services/Email/InboundEmailService.php",
-    "app/Services/Email/FileDropInbox.php",
-    "tests/Feature/Email/TeamsReplyTest.php",
-    "docs/EMAIL-FILE-DROP-2026-12-26.md"
-  ],
-  "updated_at": "2026-12-31T20:08:10Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2026-12-31T20:10:47Z"
 }
