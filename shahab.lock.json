@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/Email/TeamsReplyUpdater.php",
-    "app/Services/Gemini/VoiceCommandInterpreter.php"
+    "app/Services/Gemini/VoiceCommandInterpreter.php",
+    "app/Jobs/ProcessInboundEmail.php"
   ],
-  "updated_at": "2026-12-31T20:02:35Z"
+  "updated_at": "2026-12-31T20:02:42Z"
 }
