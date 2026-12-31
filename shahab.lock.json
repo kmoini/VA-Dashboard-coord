@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "app/Services/Email/TeamsReplyUpdater.php"
+    "app/Services/Email/TeamsReplyUpdater.php",
+    "app/Services/Gemini/VoiceCommandInterpreter.php"
   ],
-  "updated_at": "2026-12-31T20:02:20Z"
+  "updated_at": "2026-12-31T20:02:35Z"
 }
