@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Email/InboundEmailService.php",
     "app/Services/Email/TeamsReplyUpdater.php",
-    "tests/Feature/Email/TeamsReplyTest.php"
+    "tests/Feature/Email/TeamsReplyTest.php",
+    "docs/EMAIL-FILE-DROP-2026-12-26.md"
   ],
-  "updated_at": "2027-01-01T03:49:17Z"
+  "updated_at": "2027-01-01T03:50:07Z"
 }
