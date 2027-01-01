@@ -4,7 +4,8 @@
   "locked_files": [
     "app/Services/Knowledge/Tools/ContactsLookup.php",
     "app/Services/Knowledge/Tools/QuickBooksSyncLookup.php",
-    "app/Services/Knowledge/LookupWords.php"
+    "app/Services/Knowledge/LookupWords.php",
+    "app/Services/AiAssistantService.php"
   ],
-  "updated_at": "2027-01-01T05:28:19Z"
+  "updated_at": "2027-01-01T05:28:25Z"
 }
