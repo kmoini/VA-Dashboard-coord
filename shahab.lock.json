@@ -1,12 +1,6 @@
 {
   "owner": "Shahab",
-  "status": "active",
-  "locked_files": [
-    "resources/ai-prompts/voice-command.context.companies.txt",
-    "app/Services/AiPrompts/AiPromptCatalog.php",
-    "app/Services/Gemini/VoiceCommandInterpreter.php",
-    "tests/Feature/Email/TeamsReplyTest.php",
-    "docs/EMAIL-FILE-DROP-2026-12-26.md"
-  ],
-  "updated_at": "2027-01-01T01:07:23Z"
+  "status": "idle",
+  "locked_files": [],
+  "updated_at": "2027-01-01T01:07:50Z"
 }
