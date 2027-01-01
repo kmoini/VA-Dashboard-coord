@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "resources/ai-prompts/voice-command.context.companies.txt",
-    "app/Services/AiPrompts/AiPromptCatalog.php"
+    "app/Services/AiPrompts/AiPromptCatalog.php",
+    "app/Services/Gemini/VoiceCommandInterpreter.php"
   ],
-  "updated_at": "2027-01-01T01:03:20Z"
+  "updated_at": "2027-01-01T01:03:26Z"
 }
