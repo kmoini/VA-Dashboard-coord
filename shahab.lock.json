@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/Email/InboundEmailService.php",
-    "app/Services/Email/TeamsReplyUpdater.php"
+    "app/Services/Email/TeamsReplyUpdater.php",
+    "tests/Feature/Email/TeamsReplyTest.php"
   ],
-  "updated_at": "2027-01-01T03:49:03Z"
+  "updated_at": "2027-01-01T03:49:11Z"
 }
