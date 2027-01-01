@@ -2,7 +2,8 @@
   "owner": "Shahab",
   "status": "active",
   "locked_files": [
-    "resources/ai-prompts/voice-command.context.companies.txt"
+    "resources/ai-prompts/voice-command.context.companies.txt",
+    "app/Services/AiPrompts/AiPromptCatalog.php"
   ],
-  "updated_at": "2027-01-01T01:03:09Z"
+  "updated_at": "2027-01-01T01:03:20Z"
 }
