@@ -3,7 +3,8 @@
   "status": "active",
   "locked_files": [
     "app/Services/Knowledge/Tools/ContactsLookup.php",
-    "app/Services/Knowledge/Tools/QuickBooksSyncLookup.php"
+    "app/Services/Knowledge/Tools/QuickBooksSyncLookup.php",
+    "app/Services/Knowledge/LookupWords.php"
   ],
-  "updated_at": "2027-01-01T05:25:48Z"
+  "updated_at": "2027-01-01T05:28:19Z"
 }
